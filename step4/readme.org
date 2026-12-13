@@ -433,6 +433,26 @@ other side is an attested headword -- no further guessing.
   12 DONE cpd_hub   (TODO 5667 -> 5655)
 todo_report.py classifies what still blocks the remaining TODO records.
 
+* TODO analysis, 13-12-2026 (5655 left)
+The buckets from todo_report.py, and what each one needs:
+ 1639 tail_absent            the second part is no headword at all
+ 1071 no_parent              no parent record was identified
+  883 hub_no_parent_match    a hub boundary exists, the parent is inside it
+  824 parent_not_substantive the parent is a VERB/ICF/SEE record
+  522 hub_tail_unresolved    parent resolves at the hub, the rest does not
+  497 stem_variant           parent is not a prefix (agni vs agnI-)
+  181 boundary_mismatch      parent is a prefix, boundary misplaced (aMhas/aMhasas)
+   38 tail_verb_only         the second part exists only as a VERB record
+Interventions measured against this taxonomy (all on the same oracle):
+ - hub boundary, strict rule (cpd_hub)                     12 rows  SHIPPED
+ - sandhi-engine parent match at the boundary (ScharfSandhi) 23 rows, but 0
+   of them have a resolvable second part -- not worth a step
+ - inflected second part, reusing inflected_form()           74 raw hits, and
+   inflected_form()'s loose rules (e.g. 'sti' -> 'stAt') make part of them
+   false positives -- needs linguistic review before it can be a step
+Each remaining row needs a linguistic decision, not more code: the code has
+no cheap win left in this pool.
+
 * -------------------------------
 * analysis: test
 python analysis.py test analysis.txt
