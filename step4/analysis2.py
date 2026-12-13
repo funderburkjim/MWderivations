@@ -808,6 +808,36 @@ presandhi_hash["e"] = (("a","i"),("a","I"),("A","i"),("A","I"))
 presandhi_hash["O"] = (("a","o"),("a","O"),("A","o"),("A","O"))
 presandhi_hash["E"] = (("a","e"),("a","E"),("A","e"),("A","E"))
 
+def analysis2_cpd_infl(rec):
+  """ uses parent.  The second part of the compound is an inflected form of
+      a substantive headword (antaH-pade: pade is the locative of pada).
+      Runs after every other step: inside cpd1 it would preempt analyses
+      that the analyze_rec_* wrappers already solve, and normalize them
+      differently (akAla-hIna vs akAla-hInam).
+  """
+  parentRec = rec.parent
+  if (not parentRec) or (not parentRec.substantiveP()):
+   return
+  parentKeys = [parentRec.key1]
+  for r in parentRec.childrena:
+   parentKeys.append(r.key1)
+  parts = re.split(r'-',rec.key2)
+  nparts = len(parts)
+  for ipart in range(1,nparts):
+   firstpart = re.sub(r'[~@-]','',''.join(parts[0:ipart]))
+   if firstpart not in parentKeys:
+    continue
+   lastpart = re.sub(r'[~@-]','',''.join(parts[ipart:]))
+   infl = inflected_substantives(lastpart)
+   if not infl:
+    continue
+   # success
+   rec.analysis = "%s-%s" %(firstpart,lastpart)
+   rec.status = 'DONE'
+   stems = ','.join(['%s(case %s)'%(b,g) for (b,g) in infl])
+   rec.note = 'cpd_infl:%s<-%s'%(lastpart,stems)
+   return
+
 def analysis2_cpd_hub(rec):
   """ uses parent.  A 'hub' in key2 ('@' for a single-replacement-sandhi
       vowel, '~' for an implied word) marks a boundary that the '-'-based
@@ -1364,6 +1394,41 @@ def inflected_form(b,a,lexb,lexa):
   return 'wsfx-tas'  # not inflected form. Only a few
  return None
 
+# Endings tried by inflected_substantives, paired with the stem-final vowel
+# that the ending replaces.  Only endings whose stem shape is unambiguous are
+# listed: inflected_form() alone is too loose to be tried on any ending
+# (e.g. it reads 'stAt' as an ablative of 'sti').
+inflected_endings = (('ena','a'),('eRa','a'),('Aya','a'),('At','a'),('asya','a'),
+                     ('e','a'),('ezu','a'),('yA','i'),('O','i'),('O','u'))
+
+def inflected_substantives(a):
+  """Return [(stem,case)] for each substantive headword 'a' may inflect.
+     A candidate stem is accepted only if it is a known headword AND
+     inflected_form() confirms the case.  The lex of the stem record is
+     used; 'a' itself has no record, so a neutral 'm' is passed for it.
+  """
+  drec = hwcpd_dict
+  candidates = []
+  if a.endswith('m'):  # accusative: b+m
+   candidates.append(a[0:-1])
+  for (end,vowel) in inflected_endings:
+   if not a.endswith(end):
+    continue
+   b = a[0:-len(end)]+vowel
+   if len(b) >= 3:  # a 2-letter stem matches by accident
+    candidates.append(b)
+  hits = []
+  for b in candidates:
+   if b not in drec:
+    continue
+   rec = drec[b]
+   if isinstance(rec,list):  # participle stems
+    rec = rec[0]
+   g = inflected_form(b,a,rec.lex,'m')
+   if g:
+    hits.append((b,g))
+  return hits
+
 def analysis2_inflected(rec):
   H = rec.H
   if H[-1]!='C':
@@ -1643,6 +1708,10 @@ def analysis_all(recs):
   # '-'-based splitting never sees.  Kept out of 'options' on purpose:
   # inside the wrappers above it would preempt analyses they already solve.
   analysis2_cpd_hub(rec)
+  if rec.status != 'TODO': # we solved it
+   continue
+  # the second part is an inflected form of a substantive (antaH-pade)
+  analysis2_cpd_infl(rec)
 
 if __name__ == "__main__":
  option = sys.argv[1]

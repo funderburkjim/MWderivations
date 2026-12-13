@@ -7568,7 +7568,7 @@
 3	7991.2	antaHkrOrya	antaH-krOrya	n	antaH-krOrya	DONE	cpd1
 3	7992	antaHpawa	antaH-pawa	m:n	antaH-pawa	DONE	cpd1
 3	7993	antaHpadam	antaH-padam	ind	antaH-pada	DONE	cpd1:+m
-3	7994	antaHpade	antaH-pade	ind		TODO	init:parent=antaH
+3	7994	antaHpade	antaH-pade	ind	antaH-pade	DONE	cpd_infl:pade<-pada(case 7)
 3	7995	antaHpariDAna	antaH-pariDAna	n	antaH-pariDAna	DONE	cpd1
 3	7996	antaHpariDi	antaH-pariDi	ind	antaH-pariDi	DONE	cpd1
 3	7996.1	antaHparimArjana	antaH-parimArjana	n	antaH-parimArjana	DONE	cpd1
@@ -14931,7 +14931,7 @@
 3B	15859.1	arTakAma	arTa-kAma	m:f:n	arTakAma	DONE	gender:m of arTakAma
 3	15859.11	arTakAmya	arTakAmya	VERB:N		NTD	init
 3	15860	arTakAraka	arTa-kAraka	m	arTa-kAraka	DONE	cpd1
-3	15861	arTakAraRAt	arTa-kAraRAt	ind		TODO	init:parent=arTa
+3	15861	arTakAraRAt	arTa-kAraRAt	ind	arTa-kAraRAt	DONE	cpd_infl:kAraRAt<-kAraRa(case 5)
 3	15861.1	arTakArin	arTa-kArin	m:f:n	arTa-kArin	DONE	cpd1
 3	15862	arTakArSya	arTa-kArSya	n	arTa-kArSya	DONE	cpd1
 3	15863	arTakASin	arTa-kASin	m:f:n	arTa-kASin	DONE	cpd1
@@ -15054,7 +15054,7 @@
 3	15979	arTavyaya	arTa-vyaya	m	arTa-vyaya	DONE	cpd1
 4	15980	arTavyayasaha	arTa-vyaya-saha	m:f:n	arTavyaya-saha	DONE	cpd1
 3	15980.1	arTavyavahAra	arTa-vyavahAra	m	arTa-vyavahAra	DONE	cpd1
-3	15981	arTaSabdO	arTa-SabdO	INFLECTID=m1d,STEM=arTaSabda		TODO	init:parent=arTa
+3	15981	arTaSabdO	arTa-SabdO	INFLECTID=m1d,STEM=arTaSabda	arTa-SabdO	DONE	cpd_infl:SabdO<-Sabdi(case 7)
 3	15982	arTaSAlin	arTa-SAlin	m:f:n	arTa-SAlin	DONE	cpd1
 3B	15983	arTaSAlin	arTa-SAlin	m	arTaSAlin	DONE	gender:m of arTaSAlin
 3	15984	arTaSAstra	arTa-SAstra	n	arTa-SAstra	DONE	cpd1
@@ -15287,7 +15287,7 @@
 3	16229	arDamAtrika	arDa-mAtrika	m:f:n	arDa-mAtrika	DONE	cpd1
 3B	16230	arDamAtrikA	arDa-mAtrikA	f	arDamAtrikA	DONE	gender:f of arDamAtrika
 3	16230.1	arDamAyUrI	arDa-mAyUrI	f	arDa-mAyUrI	DONE	cpd1
-3	16231	arDamArge	arDa-mArge	ind		TODO	init:parent=arDa
+3	16231	arDamArge	arDa-mArge	ind	arDa-mArge	DONE	cpd_infl:mArge<-mArga(case 7)
 3	16232	arDamAsa	arDa-mAsa	m	arDa-mAsa	DONE	cpd1
 4	16233	arDamAsatama	arDa-mAsa-tama	m:f:n	arDamAsa-tama	DONE	wsfx:tama:w1242
 4	16234	arDamAsaSas	arDa-mAsa-Sas	ind	arDamAsa-Sas	DONE	wsfx:Sas:w1106
@@ -18863,8 +18863,8 @@
 3	20145.2	aSvisuta	aSvi-suta	m	aSvi-suta	DONE	cpd1
 3	20146	aSvinakfta	aSvina-kfta	m:f:n		TODO	init:parent=aSvin
 3	20147	aSvinIkumAra	aSvinI-kumAra	m	aSvinI-kumAra	DONE	cpd1:*
-3	20148	aSvinIputrO	aSvinI-putrO	INFLECTID=m1d,STEM=aSvinIputra		TODO	init:parent=aSvin
-3	20149	aSvinIsutO	aSvinI-sutO	INFLECTID=m1d,STEM=aSvinIsuta		TODO	init:parent=aSvin
+3	20148	aSvinIputrO	aSvinI-putrO	INFLECTID=m1d,STEM=aSvinIputra	aSvinI-putrO	DONE	cpd_infl:putrO<-putri(case 7)
+3	20149	aSvinIsutO	aSvinI-sutO	INFLECTID=m1d,STEM=aSvinIsuta	aSvinI-sutO	DONE	cpd_infl:sutO<-suti(case 7)
 3	20150	aSvimat	aSvi-mat	m:f:n	aSvi-mat	DONE	cpd1
 2	20151	aSviya	aSviya	n	aSviya	DONE	noparts
 2	20152	aSvIya	aSvIya	VERB:N		NTD	init
@@ -22231,7 +22231,7 @@
 3	23914	Adityagati	Aditya-gati	f	Aditya-gati	DONE	cpd1
 3	23915	AdityagarBa	Aditya-garBa	m	Aditya-garBa	DONE	cpd1
 3	23916	Adityagraha	Aditya-graha	m	Aditya-graha	DONE	cpd1
-3	23917	AdityacandrO	Aditya-candrO	INFLECTID=m1d,STEM=Adityacandra		TODO	init:parent=Aditya
+3	23917	AdityacandrO	Aditya-candrO	INFLECTID=m1d,STEM=Adityacandra	Aditya-candrO	DONE	cpd_infl:candrO<-candri(case 7)
 3	23918	AdityajUta	Aditya-jUta	m:f:n	Aditya-jUta	DONE	cpd1
 3	23919	Adityajyotis	Aditya-jyotis	m:f:n	Aditya-jyotis	DONE	cpd1
 3	23920	AdityatIrTa	Aditya-tIrTa	n	Aditya-tIrTa	DONE	cpd1
@@ -34417,7 +34417,7 @@
 3	39577	ekavAda	eka-vAda	m	eka-vAda	DONE	cpd1
 3	39579	ekavAdyA	eka-vAdyA	f	eka-vAdyA	DONE	cpd1
 3	39580	ekavAram	eka-vAram	ind	eka-vAra	DONE	cpd1:+m
-3	39581	ekavAre	eka-vAre	ind		TODO	init:parent=eka
+3	39581	ekavAre	eka-vAre	ind	eka-vAre	DONE	cpd_infl:vAre<-vAra(case 7)
 3	39582	ekavAsa	eka-vAsa	m:f:n	eka-vAsa	DONE	cpd1
 3	39583	ekavAsas	eka-vAsas	m:f:n	eka-vAsas	DONE	cpd1
 3	39584	ekaviMSa	eka-viMSa	m:f#I:n	eka-viMSa	DONE	cpd1
@@ -51418,7 +51418,7 @@
 3	60973	KawvANgaka	KawvA@~Ngaka	m	KawvA+aNgaka,KawvA+ANgaka	DONE	srs2?
 3	60974	KawvANgin	KawvA@~Ngin	m:f:n	KawvA+aNgin	DONE	srs2
 3B	60974.1	KawvANgin	KawvA@~Ngin	m	KawvANgin	DONE	gender:m of KawvANgin
-3	60975	KawvAtale	KawvA-tale	ind		TODO	init:parent=KawvA
+3	60975	KawvAtale	KawvA-tale	ind	KawvA-tale	DONE	cpd_infl:tale<-tala(case 7)
 3	60976	KawvApluta	KawvA@~pluta	m:f:n	KawvA+Apluta	DONE	srs2
 3	60977	KawvABAra	KawvA-BAra	m	KawvA-BAra	DONE	cpd1
 3	60978	KawvArUQa	KawvA@~rUQa	m:f:n	KawvA+ArUQa	DONE	srs2
@@ -52669,7 +52669,7 @@
 1	62515	gaqola	gaqola	m	gaqola	DONE	noparts
 1	62517	gaqqArikA	gaqqArikA	f	gaqqArikA	DONE	noparts
 2	62519	gaqqAlikA	gaqqAlikA	f	gaqqAlikA	DONE	noparts
-3	62520	gaqqAlikApravAheRa	gaqqAlikA-pravAheRa	ind		TODO	init:parent=gaqqAlikA
+3	62520	gaqqAlikApravAheRa	gaqqAlikA-pravAheRa	ind	gaqqAlikA-pravAheRa	DONE	cpd_infl:pravAheRa<-pravAha(case 3)
 1	62521	gaqquka	gaqquka	SEE		NTD	init
 1	62522	gaQAdeSa	gaQA-deSa	m		TODO	init
 1	62523	gaR	gaR	VERB:V		NTD	init
@@ -62876,7 +62876,7 @@
 3	75493	CadmatApasa	Cadma-tApasa	m	Cadma-tApasa	DONE	cpd1
 3	75494	CadmadyUta	Cadma-dyUta	n	Cadma-dyUta	DONE	cpd1
 3	75495	CadmarUpin	Cadma-rUpin	m:f:n	Cadma-rUpin	DONE	cpd1
-3	75496	CadmarUpeRa	Cadma-rUpeRa	ind		TODO	init:parent=Cadma
+3	75496	CadmarUpeRa	Cadma-rUpeRa	ind	Cadma-rUpeRa	DONE	cpd_infl:rUpeRa<-rUpa(case 3)
 3	75497	CadmavallaBa	Cadma-vallaBa	m	Cadma-vallaBa	DONE	cpd1
 3	75498	Cadmaveza	Cadma-veza	m	Cadma-veza	DONE	cpd1
 3	75499	Cadmavezin	Cadma-vezin	m:f:n	Cadma-vezin	DONE	cpd1
@@ -63594,7 +63594,7 @@
 3	76448	jaGanyatas	jaGanya-tas	ind	jaGanya-tas	DONE	wsfx:tas:w1098
 3	76449	jaGanyapraBava	jaGanya-praBava	m:f:n	jaGanya-praBava	DONE	cpd1
 3	76450	jaGanyaBAva	jaGanya-BAva	m	jaGanya-BAva	DONE	cpd1
-3	76451	jaGanyarAtre	jaGanya-rAtre	ind		TODO	init:parent=jaGanya
+3	76451	jaGanyarAtre	jaGanya-rAtre	ind	jaGanya-rAtre	DONE	cpd_infl:rAtre<-rAtra(case 7)
 3	76452	jaGanyaSAyin	jaGanya-SAyin	m:f:n	jaGanya-SAyin	DONE	cpd1
 3	76453	jaGanyasaMveSin	jaGanya-saMveSin	m:f:n	jaGanya-saMveSin	DONE	cpd1
 3	76454	jaGanyAyus	jaGanyA@yus	m:f:n	jaGanya+Ayus	DONE	srs2
@@ -64775,7 +64775,7 @@
 3	78011	jalamarkawa	jala-markawa	m	jala-markawa	DONE	cpd1
 3	78012	jalamasi	jala-masi	m	jala-masi	DONE	cpd1
 3	78012.1	jalamAtaNga	jala-mAtaNga	m		TODO	init:parent=jala
-3	78013	jalamAtreRa	jala-mAtreRa	ind		TODO	init:parent=jala
+3	78013	jalamAtreRa	jala-mAtreRa	ind	jala-mAtreRa	DONE	cpd_infl:mAtreRa<-mAtra(case 3)
 3	78014	jalamAnuza	jala-mAnuza	m	jala-mAnuza	DONE	cpd1
 3B	78016	jalamAnuzI	jala-mAnuzI	f	jalamAnuzI	DONE	gender:f of jalamAnuza
 3	78017	jalamArga	jala-mArga	m	jala-mArga	DONE	cpd1
@@ -66595,7 +66595,7 @@
 3	80347	jYAtatA	jYAta-tA	f	jYAta-tA	DONE	wsfx:tA:w1237
 3	80348	jYAtanandana	jYAta-nandana	m	jYAta-nandana	DONE	cpd1
 3	80349	jYAtaputra	jYAta-putra	m	jYAta-putra	DONE	cpd1
-3	80350	jYAtamAtre	jYAta-mAtre	ind		TODO	init:parent=jYAta
+3	80350	jYAtamAtre	jYAta-mAtre	ind	jYAta-mAtre	DONE	cpd_infl:mAtre<-mAtra(case 7)
 3	80351	jYAtasarvasva	jYAta-sarvasva	m:f:n	jYAta-sarvasva	DONE	cpd1
 3	80352	jYAtasidDAnta	jYAta-sidDA@nta	m:f:n	jYAta-sidDAnta	DONE	cpd1
 3	80353	jYAtADarmakaTA	jYAtA-Darma-kaTA	f	jYAtA+DarmakaTA	DONE	cpd1a:jYAtA<-jYAta
@@ -67896,7 +67896,7 @@
 4	81940	tatpraTamatas	tat-praTama-tas	ind	tatpraTama-tas	DONE	wsfx:tas:w1098
 4	81941	tatpraTamataram	tat-praTama-taram	ind	tat-praTamataram	DONE	cpd5
 3	81941.1	tatpraDAna	tat-praDAna	m:f:n	tat-praDAna	DONE	cpd1
-3	81942	tatpraBAte	tat-praBAte	ind		TODO	init:parent=tat
+3	81942	tatpraBAte	tat-praBAte	ind	tat-praBAte	DONE	cpd_infl:praBAte<-praBAta(case 7)
 3	81943	tatpraBfti	tat-praBfti	m:f:n	tat-praBfti	DONE	cpd1
 3	81944	tatpravaravat	tat-pravara-vat	m:f:n	tat-pravaravat	DONE	cpd1
 3	81945	tatprepsu	tat-pre@psu	m	tat-prepsu	DONE	cpd1
@@ -73567,7 +73567,7 @@
 2	88934	tvakam	tvakam	NONE		NTD	init
 2	88935	tvat	tvat	ICF:tva		NTD	init
 3	88936	tvatkfta	tvat-kfta	m:f:n	tvat-kfta	DONE	cpd1
-3	88938	tvattanAt	tvat-tanAt	ind		TODO	init:parent=tvat
+3	88938	tvattanAt	tvat-tanAt	ind	tvat-tanAt	DONE	cpd_infl:tanAt<-tana(case 5)
 3	88939	tvattara	tvat-tara	m:f:n	tvat-tara	DONE	wsfx:tara:w1242
 3	88940	tvattas	tvat-tas	NONE		NTD	init
 3	88941	tvatpitf	tvat-pitf	m:f:n	tvat-pitf	DONE	cpd1
@@ -80871,7 +80871,7 @@
 3	97353.1	dyusTa	dyu-sTa	m:f:n	dyu-sTa	DONE	cpd1
 2	97354	dyAmpAta	dyAm-pAta	m		TODO	init:parent=dyu
 2	97355	dyAvA	dyAvA	NONE		NTD	init
-3	97356	dyAvAkzame	dyAvA-kzame	INFLECTID=f1d,STEM=dyAvAkzamA		TODO	init:parent=dyAvA
+3	97356	dyAvAkzame	dyAvA-kzame	INFLECTID=f1d,STEM=dyAvAkzamA	dyAvA-kzame	DONE	cpd_infl:kzame<-kzama(case 7)
 3	97357	dyAvAkzAmA	dyAvA-kzAmA	INFLECTID=f1d,STEM=dyAvAkzam	dyAvA-kzAmA	DONE	cpd1
 3	97358	dyAvApfTivI	dyAvA-pfTivI	f	dyAvA-pfTivI	DONE	cpd1
 4	97358.1	dyAvApfTivIvat	dyAvA-pfTivI-vat	m:f:n	dyAvApfTivI-vat	DONE	wsfx:vat:w1233
@@ -91046,7 +91046,7 @@
 4	109014	nimezadyut	ni~meza-dyut	m	nimeza-dyut	DONE	cpd1
 4	109014.1	nimezaruc	ni~meza-ruc	m	nimeza-ruc	DONE	cpd1
 4	109015	nimezamAtra	ni~meza-mAtra	n	nimeza-mAtra	DONE	cpd1
-4	109016	nimezamAtreRa	nimeza-mAtr~eRa	ind		TODO	init:parent=nimeza
+4	109016	nimezamAtreRa	nimeza-mAtr~eRa	ind	nimeza-mAtreRa	DONE	cpd_infl:mAtreRa<-mAtra(case 3)
 4	109017	nimezAntara	ni~me~zA@ntara	n	nimeza+antara,nimeza+Antara	DONE	srs2?
 4	109018	nimezArDAt	ni~me~zA@rDAt	ind		TODO	init:parent=nimeza
 3	109019	nimezaka	ni~mezaka	m	ni+mezaka	DONE	pfx2:ni
@@ -102257,7 +102257,7 @@
 3	122018	pAdaharza	pAda-harza	m	pAda-harza	DONE	cpd1
 3	122019	pAdahAraka	pAda-hAraka	m:f:n	pAda-hAraka	DONE	cpd1
 3B	122020	pAdahAraka	pAda-hAraka	m	pAdahAraka	DONE	gender:m of pAdahAraka
-3	122021	pAdahInAt	pAda-hInAt	ind		TODO	init:parent=pAda
+3	122021	pAdahInAt	pAda-hInAt	ind	pAda-hInAt	DONE	cpd_infl:hInAt<-hIna(case 5)
 3	122022	pAdAMSika	pAdA@MSika	m:f:n	pAda+aMSi+ka	DONE	srs2:+wsfx:ka
 3	122023	pAdAkulaka	pAdA@kulaka	n	pAda+akulaka	DONE	srs2
 3	122024	pAdAgra	pAdA@gra	n	pAda+agra	DONE	srs2
@@ -108334,7 +108334,7 @@
 3	129200	pEluvaha	pElu-vaha	NONE		NTD	init
 3	129201	pEluvahaka	pElu-va~haka	NONE		NTD	init
 3	129202	pEluSIrzi	pElu-SIrzi	m	pElu-SIrzi	DONE	cpd1
-3	129203	pEluSIrzyA	pElu-SIrzyA	f		TODO	init:parent=pElu
+3	129203	pEluSIrzyA	pElu-SIrzyA	f	pElu-SIrzyA	DONE	cpd_infl:SIrzyA<-SIrzi(case 4)
 1	129204	pElya	pElya	m	pElya	DONE	noparts
 1	129205	pEllya	pEllya	n	pEllya	DONE	noparts
 1	129206	pElva	pElva	m	pElva	DONE	noparts
@@ -110537,7 +110537,7 @@
 3	131884	pratiSukrabuDa	prati-Sukra-buDa	NONE		NTD	init
 3	131885	pratiSukram	prati-Sukram	ind	prati-Sukra	DONE	cpd1:+m
 3	131886	pratiSulka	prati-Sulka	NONE		NTD	init
-3	131887	pratiSfNgeRa	prati-SfNgeRa	ind		TODO	init:parent=prati
+3	131887	pratiSfNgeRa	prati-SfNgeRa	ind	prati-SfNgeRa	DONE	cpd_infl:SfNgeRa<-SfNga(case 3)
 3	131888	pratiSrotas	prati-Srotas	ind	prati-Srotas	DONE	cpd1
 3	131889	pratiSloka	prati-Sloka	m	prati-Sloka	DONE	cpd1
 3C	131890	pratiSlokam	prati-Slokam	ind	pratiSlokam	DONE	inflected:case 2 of pratiSloka
@@ -110660,7 +110660,7 @@
 4	132016	pratyantaparvata	praty-anta-parvata	m	pratyanta-parvata	DONE	cpd1
 4	132017	pratyantavAsa	praty-anta-vAsa	n	pratyanta-vAsa	DONE	cpd1
 3	132018	pratyantarIBU	pratyantarIBU	VERB:K		NTD	init
-3	132019	pratyantAt	praty-antAt	ind		TODO	init:parent=praty
+3	132019	pratyantAt	praty-antAt	ind	praty-antAt	DONE	cpd_infl:antAt<-anta(case 5)
 3	132020	pratyantika	praty-antika	m:f:n	praty-antika	DONE	cpd1
 3	132021	pratyantima	praty-antima	m:f:n	praty-antima	DONE	cpd1
 3	132022	pratyanDakAra	praty-anDakAra	m:f:n	praty-anDakAra	DONE	cpd1
@@ -111280,7 +111280,7 @@
 4	132793	pratiBAmuKa	prati~BA-muKa	m:f:n	pratiBA-muKa	DONE	cpd1
 4	132794	pratiBAvat	prati~BA-vat	m:f:n	pratiBA-vat	DONE	wsfx:vat:w1233
 4B	132796	pratiBAvat	prati~BA-vat	m	pratiBAvat	DONE	gender:m of pratiBAvat
-4	132797	pratiBAvaSAt	prati~BA-vaSAt	ind		TODO	init:parent=pratiBA
+4	132797	pratiBAvaSAt	prati~BA-vaSAt	ind	pratiBA-vaSAt	DONE	cpd_infl:vaSAt<-vaSa(case 5)
 4	132798	pratiBAvilAsa	prati~BA-vilAsa	m	pratiBA-vilAsa	DONE	cpd1
 4	132799	pratiBAhAni	prati~BA-hAni	f	pratiBA-hAni	DONE	cpd1
 3	132801	pratiBAta	prati~BAta	n	prati+BAta	DONE	pfx2:prati
@@ -112081,7 +112081,7 @@
 4	133807.1	pratyakzaKaRqavyAKyA	praty-akza-KaRqa-vyAKyA	f	pratyakzaKaRqa-vyAKyA	DONE	cpd1
 3	133808	pratyakzacArin	praty-akza-cArin	m:f:n	pratyakza-cArin	DONE	cpd1
 3	133809	pratyakzajYAna	praty-akza-jYAna	n	pratyakza-jYAna	DONE	cpd1
-3	133810	pratyakzatamAt	praty-akza-tamAt	ind		TODO	init:parent=pratyakza
+3	133810	pratyakzatamAt	praty-akza-tamAt	ind	pratyakza-tamAt	DONE	cpd_infl:tamAt<-tama(case 5)
 3	133811	pratyakzatamAm	praty-akza-tamAm	ind	pratyakza-tamAm	DONE	cpd1
 3	133812	pratyakzatas	praty-akza-tas	ind	pratyakza-tas	DONE	wsfx:tas:w1098
 3	133813	pratyakzatA	praty-akza-tA	f	pratyakza-tA	DONE	wsfx:tA:w1237
@@ -115222,7 +115222,7 @@
 3	137784	prasaNgaratnAkara	pra-saNga-ratnA@kara	m	prasaNga-ratnAkara	DONE	cpd1
 3	137784.1	prasaNgaratnAvalI	pra-saNga-ratnA@valI	f	prasaNga-ratnAvalI	DONE	cpd1
 3	137785	prasaNgavat	pra-saNga-vat	m:f:n	prasaNga-vat	DONE	wsfx:vat:w1233
-3	137786	prasaNgavaSAt	pra-saNga-vaSAt	ind		TODO	init:parent=prasaNga
+3	137786	prasaNgavaSAt	pra-saNga-vaSAt	ind	prasaNga-vaSAt	DONE	cpd_infl:vaSAt<-vaSa(case 5)
 3	137787	prasaNgavinivftti	pra-saNga-vinivftti	f	prasaNga-vinivftti	DONE	cpd1
 3	137788	prasaNgasama	pra-saNga-sama	m	prasaNga-sama	DONE	cpd1
 3	137789	prasaNgAnusaNgena	pra-saN~gA@nusaNgena	ind		TODO	init:parent=prasaNga
@@ -123994,7 +123994,7 @@
 3	147954	BagnamanoraTa	Bagna-manoraTa	m:f#A:n	Bagna-manoraTa	DONE	cpd1
 3	147955	BagnamAna	Bagna-mAna	m:f:n	Bagna-mAna	DONE	cpd1
 3	147956	BagnayAcYa	Bagna-yAcYa	m:f#A:n	Bagna+yAcYa	DONE	cpd1a:last:yAcYa<-yAcYA
-3	147957	Bagnayuge	Bagna-yuge	ind		TODO	init:parent=Bagna
+3	147957	Bagnayuge	Bagna-yuge	ind	Bagna-yuge	DONE	cpd_infl:yuge<-yuga(case 7)
 3	147958	BagnavizARaka	Bagna-vizARaka	m:f:n	Bagna-vizARaka	DONE	cpd1
 3	147959	Bagnavrata	Bagna-vrata	m:f:n	Bagna-vrata	DONE	cpd1
 3	147960	BagnaSakti	Bagna-Sakti	m:f:n	Bagna-Sakti	DONE	cpd1
@@ -124900,7 +124900,7 @@
 3	149118	Bavaduttaram	Bavad-uttaram	ind	Bavad-uttaram	DONE	cpd1
 3	149119	Bavaddeva	Bavad-deva	m	Bavad-deva	DONE	cpd1
 3	149120	BavadBI	Bavad-BI	m:f:n	Bavad-BI	DONE	cpd1
-3	149121	BavadBUtaBavye	Bavad-BUta-Bavye	ind		TODO	init:parent=Bavad
+3	149121	BavadBUtaBavye	Bavad-BUta-Bavye	ind	Bavad-BUtaBavye	DONE	cpd_infl:BUtaBavye<-BUtaBavya(case 7)
 3	149122	Bavadvacana	Bavad-vacana	n	Bavad-vacana	DONE	cpd1
 3	149123	Bavadvasu	Bavad-vasu	m:f:n	Bavad-vasu	DONE	cpd1
 3	149124	BavadviDa	Bavad-viDa	m:f:n	Bavad-viDa	DONE	cpd1
@@ -125371,7 +125371,7 @@
 3	149684	BAgyarkza	BAgya-rkza	n	BAgya+fkza	DONE	cpd1:+a-r
 3	149685	BAgyavat	BAgya-vat	m:f:n	BAgya-vat	DONE	wsfx:vat:w1233
 4	149686	BAgyavattA	BAgya-vat-tA	f	BAgyavat-tA	DONE	wsfx:tA:w1237
-3	149687	BAgyavaSAt	BAgya-vaSAt	ind		TODO	init:parent=BAgya
+3	149687	BAgyavaSAt	BAgya-vaSAt	ind	BAgya-vaSAt	DONE	cpd_infl:vaSAt<-vaSa(case 5)
 3	149688	BAgyaviparyaya	BAgya-viparyaya	m	BAgya-viparyaya	DONE	cpd1
 3	149689	BAgyaviplava	BAgya-viplava	m	BAgya-viplava	DONE	cpd1
 3	149690	BAgyavftti	BAgya-vftti	f	BAgya-vftti	DONE	cpd1
@@ -126686,7 +126686,7 @@
 3	151355	BuktapUrvin	Bukta-pUrvin	m:f:n	Bukta-pUrvin	DONE	cpd1
 3	151356	BuktaBoga	Bukta-Boga	m:f#A:n	Bukta-Boga	DONE	cpd1
 3	151358	BuktaBogya	Bukta-Bogya	m:f#A:n	Bukta-Bogya	DONE	cpd1
-3	151359	BuktamAtre	Bukta-mAtre	ind		TODO	init:parent=Bukta
+3	151359	BuktamAtre	Bukta-mAtre	ind	Bukta-mAtre	DONE	cpd_infl:mAtre<-mAtra(case 7)
 3	151360	Buktavat	Bukta-vat	m:f:n	Bukta-vat	DONE	wsfx:vat:w1233
 4	151361	Buktavajjane	Bukta-vaj-jane	ind		TODO	init:parent=Buktavat
 3	151362	BuktaviBukta	Bukta-viBukta	m:f:n	Bukta-viBukta	DONE	cpd1
@@ -129805,7 +129805,7 @@
 3	155268	matpUrva	mat-pUrva	m:f:n	mat-pUrva	DONE	cpd1
 3B	155269	matpUrva	mat-pUrva	m	matpUrva	DONE	gender:m of matpUrva
 3	155270	matprasUta	mat-prasUta	m:f:n	mat-prasUta	DONE	cpd1
-3	155271	matsakASe	mat-sakASe	ind		TODO	init:parent=mat
+3	155271	matsakASe	mat-sakASe	ind	mat-sakASe	DONE	cpd_infl:sakASe<-sakASa(case 7)
 3	155272	matsaKi	mat-saKi	m	mat-saKi	DONE	cpd1
 3	155273	matsaMsTA	mat-saMsTA	f	mat-saMsTA	DONE	cpd1
 3	155274	matsaMdeSa	mat-saMdeSa	m	mat-saMdeSa	DONE	cpd1
@@ -142133,7 +142133,7 @@
 3	169830	yaTAprastAvam	yaTA-prastAvam	ind	yaTA-prastAva	DONE	cpd1:+m
 3	169831	yaTAprastutam	yaTA-prastutam	ind	yaTA-prastuta	DONE	cpd1:+m
 3	169832	yaTAprARam	yaTA-prA@Ram	ind	yaTA-prARa	DONE	cpd1:+m
-3	169833	yaTAprARena	yaTA-prA@~Rena	ind		TODO	init:parent=yaTA
+3	169833	yaTAprARena	yaTA-prA@~Rena	ind	yaTA-prARena	DONE	cpd_infl:prARena<-prARa(case 3)
 3	169834	yaTAprApta	yaTA-prA@pta	m:f#A:n	yaTA-prApta	DONE	cpd1
 3C	169837	yaTAprAptam	yaTA-prA@ptam	ind	yaTAprAptam	DONE	inflected:case 2 of yaTAprApta
 4	169838	yaTAprAptasvara	yaTA-prA@p~ta-svara	m	yaTAprApta-svara	DONE	cpd1
@@ -142279,16 +142279,16 @@
 3	169947	yaTAvidyam	yaTA-vidyam	ind	yaTA-vidya	DONE	cpd1:+m
 3	169948	yaTAviDa	yaTA-viDa	m:f:n	yaTA-viDa	DONE	cpd1
 3	169950	yaTAviDAnam	yaTA-viDAnam	NONE		NTD	init
-3	169951	yaTAviDAnena	yaTA-viDA~nena	ind		TODO	init:parent=yaTA
+3	169951	yaTAviDAnena	yaTA-viDA~nena	ind	yaTA-viDAnena	DONE	cpd_infl:viDAnena<-viDAna(case 3)
 3	169952	yaTAviDi	yaTA-viDi	ind	yaTA-viDi	DONE	cpd1
 3	169953	yaTAviniyogam	yaTA-viniyogam	ind	yaTA-viniyoga	DONE	cpd1:+m
 3	169954	yaTAviBava	yaTA-viBava	NONE		NTD	init
 4	169954.1	yaTAviBavatas	yaTA-viBava-tas	ind	yaTAviBava-tas	DONE	wsfx:tas:w1098
-4	169954.2	yaTAviBavamAnena	yaTA-viBava-mAnena	ind		TODO	init:parent=yaTAviBava
+4	169954.2	yaTAviBavamAnena	yaTA-viBava-mAnena	ind	yaTAviBava-mAnena	DONE	cpd_infl:mAnena<-mAna(case 3)
 4	169954.3	yaTAviBavavistaram	yaTA-viBava-vistaram	ind	yaTAviBava-vistara	DONE	cpd1:+m
 4	169954.4	yaTAviBavavistarEs	yaTA-viBava-vistarEs	ind		TODO	init:parent=yaTAviBava
 4	169954.5	yaTAviBavavistAram	yaTA-viBava-vistAram	ind	yaTAviBava-vistAra	DONE	cpd1:+m
-4	169954.6	yaTAviBavasamBavAt	yaTA-viBava-samBavAt	ind		TODO	init:parent=yaTAviBava
+4	169954.6	yaTAviBavasamBavAt	yaTA-viBava-samBavAt	ind	yaTAviBava-samBavAt	DONE	cpd_infl:samBavAt<-samBava(case 5)
 3	169955	yaTAviBavam	yaTA-viBavam	ind	yaTA-viBava	DONE	cpd1:+m
 3	169956	yaTAviBAgam	yaTA-viBAgam	ind	yaTA-viBAga	DONE	cpd1:+m
 3	169957	yaTAvizayam	yaTA-vizayam	ind	yaTA-vizaya	DONE	cpd1:+m
@@ -142492,7 +142492,7 @@
 1	170148	yad	yad	LEXID=pron,STEM=yad	yad	DONE	noparts
 1B	170148.1	yad	yad	m	yad	DONE	noparts
 3	170149	yadanna	yad-anna	m:f:n	yad-anna	DONE	cpd1
-3	170150	yadaBAve	yad-aBAve	ind		TODO	init:parent=yad
+3	170150	yadaBAve	yad-aBAve	ind	yad-aBAve	DONE	cpd_infl:aBAve<-aBAva(case 7)
 3	170151	yadarTa	yad-arTa	m:f:n	yad-arTa	DONE	cpd1
 3C	170152	yadarTam	yad-arTam	ind	yadarTam	DONE	inflected:case 2 of yadarTa
 3C	170153	yadarTe	yad-arTe	ind	yadarTe	DONE	inflected:case 7 of yadarTa
@@ -143750,7 +143750,7 @@
 3	171591	yAvajjanma	yAvaj-janma	ind	yAvaj-janma	DONE	cpd1
 3	171592	yAvajjIva	yAvaj-jIva	ind	yAvaj-jIva	DONE	cpd1
 3	171593	yAvajjIvam	yAvaj-jI~vam	ind	yAvaj-jIva	DONE	cpd1:+m
-3	171594	yAvajjIvena	yAvaj-jI~vena	ind		TODO	init:parent=yAvaj
+3	171594	yAvajjIvena	yAvaj-jI~vena	ind	yAvaj-jIvena	DONE	cpd_infl:jIvena<-jIva(case 3)
 3	171595	yAvajjIvika	yAvaj-jIvika	m:f:n	yAvaj+jIvika	DONE	cpd1a:last:jIvika<-jIvikA
 4	171596	yAvajjIvikatA	yAvaj-jIvika-tA	f	yAvajjIvika-tA	DONE	wsfx:tA:w1237
 2	171597	yAvatiTa	yAvatiTa	m:f:n	yAvatiTa	DONE	noparts
@@ -143759,7 +143759,7 @@
 3	171599	yAvadaNgIna	yAvad-aNgIna	m:f:n	yAvad-aNgI+na	DONE	cpd1:+wsfx:na
 3	171600	yAvadaDyayanam	yAvad-aDyayanam	ind	yAvad-aDyayana	DONE	cpd1:+m
 3	171601	yAvadantam	yAvad-antam	ind	yAvad-antam	DONE	cpd1
-3	171602	yAvadantAya	yAvad-an~tAya	ind		TODO	init:parent=yAvad
+3	171602	yAvadantAya	yAvad-an~tAya	ind	yAvad-antAya	DONE	cpd_infl:antAya<-anta(case 4)
 3	171603	yAvadantya	yAvad-antya	m:f:n	yAvad-antya	DONE	cpd1
 3	171604	yAvadaBIkzRam	yAvad-aBIkzRam	ind	yAvad-aBIkzRam	DONE	cpd1
 3	171605	yAvadamatram	yAvad-amatram	ind	yAvad-amatra	DONE	cpd1:+m
@@ -151768,7 +151768,7 @@
 2	181442	lABa	lABa	m	lABa	DONE	noparts
 3	181448	lABakara	lABa-kara	m:f:n	lABa-kara	DONE	cpd1
 3	181449	lABakft	lABa-kft	m:f:n	lABa-kft	DONE	cpd1
-3	181450	lABakAraRAt	lABa-kAraRAt	ind		TODO	init:parent=lABa
+3	181450	lABakAraRAt	lABa-kAraRAt	ind	lABa-kAraRAt	DONE	cpd_infl:kAraRAt<-kAraRa(case 5)
 3	181451	lABatAs	lABa-tAs	ind		TODO	init:parent=lABa
 3	181452	lABalipsA	lABa-lipsA	f	lABa-lipsA	DONE	cpd1
 3	181453	lABavat	lABa-vat	m:f:n	lABa-vat	DONE	wsfx:vat:w1233
@@ -152840,7 +152840,7 @@
 3	182841	lIlAmanuzya	lIlA-manuzya	m	lIlA-manuzya	DONE	cpd1
 3	182842	lIlAmandira	lIlA-mandira	n	lIlA-mandira	DONE	cpd1
 3	182843	lIlAmaya	lIlA-maya	m:f:n	lIlA-maya	DONE	cpd1
-3	182844	lIlAmAtreRa	lIlA-mAtreRa	ind		TODO	init:parent=lIlA
+3	182844	lIlAmAtreRa	lIlA-mAtreRa	ind	lIlA-mAtreRa	DONE	cpd_infl:mAtreRa<-mAtra(case 3)
 3	182845	lIlAmAnuzavigraha	lIlA-mAnuza-vigraha	m:f:n	lIlA-mAnuza-vigraha	DONE	cpd3
 3	182846	lIlAmbuja	lIlA@~mbuja	n	lIlA+ambuja	DONE	srs2
 3	182847	lIlAyuDa	lIlA@~yuDa	m	lIlA+ayuDa,lIlA+AyuDa	DONE	srs2?
@@ -156006,7 +156006,7 @@
 2	186770	varUTinI	varUTinI	f	varUTinI	DONE	noparts
 3	186771	varUTinIpati	varUTinI-pati	m	varUTinI-pati	DONE	cpd1
 2	186772	varUTya	varUTya	m:f:n	varUTya	DONE	noparts
-3	186773	varUTyadeSe	varUTya-deSe	ind		TODO	init:parent=varUTya
+3	186773	varUTyadeSe	varUTya-deSe	ind	varUTya-deSe	DONE	cpd_infl:deSe<-deSa(case 7)
 2	186774	vartave	vartave	NONE		NTD	init
 2	186775	vartu	vartu	SEE		NTD	init
 2	186776	vartf	vartf	m:f:n	vartf	DONE	noparts
@@ -163808,7 +163808,7 @@
 3B	196503	viDAtf	vi~DAtf	m	viDAtf	DONE	gender:m of viDAtf
 3B	196511	viDAtrI	vi~DAtrI	f	vi-DAtrI	DONE	cpd5:+fauxcpd
 4	196512	viDAtfBU	vi~DAtf-BU	m	viDAtf-BU	DONE	cpd1
-4	196513	viDAtfvaSAt	vi~DAtf-vaSAt	ind		TODO	init:parent=viDAtf
+4	196513	viDAtfvaSAt	vi~DAtf-vaSAt	ind	viDAtf-vaSAt	DONE	cpd_infl:vaSAt<-vaSa(case 5)
 4	196514	viDAtrAyus	vi~DA~tr-Ayus	m	viDAtf-Ayus	DONE	cpd3:viDAtr<-viDAtf(sandhi)
 3	196515	viDAtfkA	vi~DAtfkA	f	vi-DAtfkA	DONE	cpd5:+fauxcpd
 3	196516	viDAtrI	vi~DAtrI	f	vi-DAtrI	DONE	cpd5:+fauxcpd
@@ -163884,7 +163884,7 @@
 3	196613	viDilopaka	viDi-lopaka	m:f:n	viDi-lopaka	DONE	cpd1
 3	196614	viDivat	viDi-vat	ind	viDi-vat	DONE	wsfx:vat:w1233
 3	196615	viDivaDU	viDi-vaDU	f	viDi-vaDU	DONE	cpd1
-3	196616	viDivaSAt	viDi-vaSAt	ind		TODO	init:parent=viDi
+3	196616	viDivaSAt	viDi-vaSAt	ind	viDi-vaSAt	DONE	cpd_infl:vaSAt<-vaSa(case 5)
 3	196617	viDivAda	viDi-vAda	m	viDi-vAda	DONE	cpd1
 4	196618	viDivAdavicAra	viDi-vA~da-vicAra	m	viDivAda-vicAra	DONE	cpd1
 4	196619	viDivAdArTa	viDi-vA~dA@rTa	m	viDivAda+arTa,viDivAda+ArTa	DONE	srs2?
@@ -166383,7 +166383,7 @@
 1	199915	vivakzase	vi-vakzase	NONE		NTD	init
 1	199916	vivakzA	vivakzA	f	vivakzA	DONE	noparts
 3	199921	vivakzArTam	viva~kzA@rTam	ind	vivakzA+arTam	DONE	srs2
-3	199922	vivakzAvaSAt	vivakzA-vaSAt	ind		TODO	init:parent=vivakzA
+3	199922	vivakzAvaSAt	vivakzA-vaSAt	ind	vivakzA-vaSAt	DONE	cpd_infl:vaSAt<-vaSa(case 5)
 3	199923	vivakzita	vi~vakzita	m:f:n	vi-vakzita	DONE	cpd5:+fauxcpd
 3B	199927	vivakzita	vi~vakzita	n	vivakzita	DONE	gender:n of vivakzita
 3B	199929	vivakzitA	vi~vakzitA	f	vivakzitA	DONE	gender:f of vivakzita
@@ -173108,7 +173108,7 @@
 1	208088	vEsargika	vEsargika	m:f:n	vEsargika	DONE	noparts
 2	208089	vEsarjana	vEsarjana	n	vEsarjana	DONE	noparts
 3	208090	vEsarjanatva	vEsarjana-tva	n	vEsarjana-tva	DONE	wsfx:tva:w1239
-3	208091	vEsarjanahomAya	vEsarjana-homAya	m:f:n		TODO	init:parent=vEsarjana
+3	208091	vEsarjanahomAya	vEsarjana-homAya	m:f:n	vEsarjana-homAya	DONE	cpd_infl:homAya<-homa(case 4)
 2	208092	vEsarjanIya	vEsarjanIya	n	vEsarjanIya	DONE	noparts
 2	208093	vEsarjina	vEsarjina	n	vEsarjina	DONE	noparts
 1	208094	vEsarpa	vEsarpa	m:f:n	vEsarpa	DONE	noparts
@@ -174776,7 +174776,7 @@
 1	210201	vyutpad	vyutpad	VERB:K		NTD	init
 2	210202	vyutpatti	vy-utpatti	f	vy-utpatti	DONE	pfx1:vy
 3	210205	vyutpattidIpikA	vy-utpatti-dIpikA	f	vyutpatti-dIpikA	DONE	cpd1
-3	210206	vyutpattipakze	vy-utpatti-pakze	ind		TODO	init:parent=vyutpatti
+3	210206	vyutpattipakze	vy-utpatti-pakze	ind	vyutpatti-pakze	DONE	cpd_infl:pakze<-pakza(case 7)
 3	210207	vyutpattimat	vy-utpatti-mat	m:f:n	vyutpatti-mat	DONE	wsfx:mat:w1235
 3	210208	vyutpattiratnAkara	vy-utpatti-ratnA@kara	m	vyutpatti-ratnAkara	DONE	cpd1
 3	210208.1	vyutpattirahasya	vy-utpatti-rahasya	n	vyutpatti-rahasya	DONE	cpd1
@@ -201927,7 +201927,7 @@
 2	242680	sAmrARija	sAmrARi-ja	n		TODO	init:parent=sAmrARikardama
 1	242681	sAya	sAya	n	sAya	DONE	noparts
 1C	242683	sAyam	sAyam	ind	sAyam	DONE	noparts
-3	242684	sAyatare	sAya-tare	ind		TODO	init:parent=sAya
+3	242684	sAyatare	sAya-tare	ind	sAya-tare	DONE	cpd_infl:tare<-tara(case 7)
 3	242685	sAyaDUrta	sAya-DUrta	m	sAya-DUrta	DONE	cpd1
 3	242686	sAyamaRqana	sAya-maRqana	n	sAya-maRqana	DONE	cpd1
 3	242687	sAyAramBa	sAyA@ramBa	m:f:n	sAya+AramBa	DONE	srs2
@@ -204546,7 +204546,7 @@
 3	245815	suKasAgara	suKa-sAgara	m	suKa-sAgara	DONE	cpd1
 3	245816	suKasADana	suKa-sADana	n	suKa-sADana	DONE	cpd1
 3	245817	suKasADya	suKa-sADya	m:f:n	suKa-sADya	DONE	cpd1
-3	245820	suKasuKena	suKa-suKena	ind		TODO	init:parent=suKa
+3	245820	suKasuKena	suKa-suKena	ind	suKa-suKena	DONE	cpd_infl:suKena<-suKa(case 3)
 3	245821	suKasupta	suKa-supta	m:f:n	suKa-supta	DONE	cpd1
 3	245822	suKasupti	suKa-supti	f	suKa-supti	DONE	cpd1
 4	245823	suKasuptipraboDita	suKa-supti-praboDita	m	suKasupti-praboDita	DONE	cpd1
@@ -214311,7 +214311,7 @@
 4	258008.4	svaprakASavAdArTa	sva-prakASa-vAdA@rTa	m	svaprakASa-vAdArTa	DONE	cpd1
 3	258009	svapratikara	sva-pratikara	NONE		NTD	init
 3	258010	svapratiniDi	sva-pratiniDi	m	sva-pratiniDi	DONE	cpd1
-4	258010.1	svapratiniDitvena	sva-pratiniDi-tvena	ind		TODO	init:parent=svapratiniDi
+4	258010.1	svapratiniDitvena	sva-pratiniDi-tvena	ind	svapratiniDi-tvena	DONE	cpd_infl:tvena<-tva(case 3)
 3	258011	svapratizWa	sva-pratizWa	m:f:n	sva-pratizWa	DONE	cpd1
 3B	258012	svapratizWa	sva-pratizWa	m	svapratizWa	DONE	gender:m of svapratizWa
 3	258013	svapraDAna	sva-praDAna	m:f:n	sva-praDAna	DONE	cpd1
@@ -214320,7 +214320,7 @@
 3	258017	svapraButA	sva-praButA	f	sva-praButA	DONE	cpd1
 3C	258017.1	svapraButayA	sva-praButayA	ind	svapraButayA	DONE	inflected:case 4 of svapraButA
 3	258018	svapramARAnurUpa	sva-pramARA@nurUpa	m:f:n	sva-pramARAnurUpa	DONE	cpd1
-3	258019	svaprayogAt	sva-prayogAt	ind		TODO	init:parent=sva
+3	258019	svaprayogAt	sva-prayogAt	ind	sva-prayogAt	DONE	cpd_infl:prayogAt<-prayoga(case 5)
 3	258020	svaprayojanavaSa	sva-prayojana-vaSa	m	sva-prayojana-vaSa	DONE	cpd3
 3	258021	svaprasAra	sva-prasAra	m	sva-prasAra	DONE	cpd1
 3	258022	svabanDu	sva-banDu	m	sva-banDu	DONE	cpd1
@@ -214377,7 +214377,7 @@
 3	258080	svamanIzikA	sva-manIzikA	f	sva-manIzikA	DONE	cpd1
 3	258082	svamanoboDavAkya	sva-mano-boDa-vAkya	n	sva-mano-boDa-vAkya	DONE	cpd3
 3	258083	svamAMsa	sva-mAMsa	n	sva-mAMsa	DONE	cpd1
-3	258084	svamAtreRa	sva-mAtreRa	ind		TODO	init:parent=sva
+3	258084	svamAtreRa	sva-mAtreRa	ind	sva-mAtreRa	DONE	cpd_infl:mAtreRa<-mAtra(case 3)
 3	258085	svamAyA	sva-mAyA	f	sva-mAyA	DONE	cpd1
 3	258086	svamArgamarmavivaraRa	sva-mArga-marma-vivaraRa	n	sva-mArga-marma-vivaraRa	DONE	cpd3
 3	258087	svayata	sva-yata	m:f:n	sva-yata	DONE	cpd1
@@ -215418,7 +215418,7 @@
 3	259219	svargastrI	svarga-strI	f	svarga-strI	DONE	cpd1
 3	259220	svargasTa	svarga-sTa	m:f:n	svarga-sTa	DONE	cpd1
 3	259221	svargasTita	svarga-sTita	m:f:n	svarga-sTita	DONE	cpd1
-3	259223	svargahetO	svarga-hetO	ind		TODO	init:parent=svarga
+3	259223	svargahetO	svarga-hetO	ind	svarga-hetO	DONE	cpd_infl:hetO<-heti(case 7),hetu(case 7)
 3	259224	svargahvAya	svarga-hvAya	m:f:n	svarga-hvAya	DONE	cpd1
 3	259225	svargApagA	svargA@pagA	f	svarga+apagA,svarga+ApagA	DONE	srs2?
 3	259226	svargApavarga	svargA@pavarga	m	svarga+apavarga	DONE	srs2
