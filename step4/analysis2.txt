@@ -26327,7 +26327,7 @@
 3	29148	indrastut	indra-stut	m	indra-stut	DONE	cpd1
 3	29150	indrastoma	indra-stoma	m	indra-stoma	DONE	cpd1
 3	29152	indrasTAna	indra-sTAna	n	indra-sTAna	DONE	cpd1
-3	29153	indrasvat	indra~s-vat	m:f:n		TODO	init:parent=indra
+3	29153	indrasvat	indra~s-vat	m:f:n	indra-svat	DONE	cpd_hub
 3	29154	indrahava	indra-hava	m	indra-hava	DONE	cpd1
 3	29155	indrahasta	indra-hasta	m	indra-hasta	DONE	cpd1
 3	29156	indrahU	indra-hU	m	indra-hU	DONE	cpd1
@@ -26468,7 +26468,7 @@
 3	29310	iBapa	iBa-pa	m	iBa-pa	DONE	cpd1
 3	29311	iBapAlaka	iBa-pAlaka	m	iBa-pAlaka	DONE	cpd1
 3	29312	iBapowA	iBa-powA	f	iBa-powA	DONE	cpd1
-3	29313	iBamAcala	iBa~m-Acala	m		TODO	init:parent=iBa
+3	29313	iBamAcala	iBa~m-Acala	m	iBa-mAcala	DONE	cpd_hub
 3	29314	iBayuvati	iBa-yuvati	f	iBa-yuvati	DONE	cpd1
 3	29315	iBAKya	iBA@Kya	m	iBa+AKya	DONE	srs2
 3	29316	iBAri	iBA@ri	m	iBa+ari	DONE	srs2
@@ -31302,7 +31302,7 @@
 2	35751	upavastf	upa-vastf	m	upa-vastf	DONE	pfx1:upa
 3	35752	upavastrAdi	upavastr-Adi	m	upavastf-Adi	DONE	cpd3:upavastr<-upavastf(sandhi)
 2	35753	upavAsa	upa-vAsa	m:n	upa-vAsa	DONE	pfx1:upa
-3	35758	upavAsavratin	upa-vAsa~vratin	m:f:n		TODO	init:parent=upavAsa
+3	35758	upavAsavratin	upa-vAsa~vratin	m:f:n	upavAsa-vratin	DONE	cpd_hub
 2	35759	upavAsaka	upavAsaka	m:f:n	upavAsaka	DONE	noparts
 2	35760	upavAsin	upavAsin	m:f:n	upavAsin	DONE	noparts
 2	35761	upozaRa	upo@zaRa	n	upozaRa	DONE	pfxderiv:upa+vas
@@ -39252,7 +39252,7 @@
 3	45399	karmavat	karma-vat	m:f:n	karma-vat	DONE	wsfx:vat:w1233
 3	45400	karmavaSa	karma-vaSa	m	karma-vaSa	DONE	cpd1
 3B	45401	karmavaSa	karma-vaSa	m:f:n	karmavaSa	DONE	gender:m of karmavaSa
-3	45402	karmavaSitA	karma~vaSi-tA	m:f:n		TODO	init:parent=karma
+3	45402	karmavaSitA	karma~vaSi-tA	m:f:n	karma-vaSitA	DONE	cpd_hub
 3	45403	karmavAwI	karma-vAwI	f	karma-vAwI	DONE	cpd1
 3	45403.1	karmavAda	karma-vAda	m	karma-vAda	DONE	cpd1
 3	45404	karmaviGna	karma-viGna	m	karma-viGna	DONE	cpd1
@@ -71148,7 +71148,7 @@
 3	86150	tulAyazwi	tulA-yazwi	f	tulA-yazwi	DONE	cpd1
 3	86151	tulAvat	tulA-vat	m:f:n	tulA-vat	DONE	wsfx:vat:w1233
 3	86152	tulAvarArDa	tulA~varA@rDa	m:f:n		TODO	init:parent=tulA
-3	86153	tulAvarArDya	tulA~varA@r~Dya	m:f:n		TODO	init:parent=tulA
+3	86153	tulAvarArDya	tulA~varA@r~Dya	m:f:n	tulA-varArDya	DONE	cpd_hub
 3	86154	tulAsUtra	tulA-sUtra	n	tulA-sUtra	DONE	cpd1
 3	86155	tulita	tulita	m:f:n	tulita	DONE	noparts
 2	86157	tulima	tulima	m:f:n	tulima	DONE	noparts
@@ -81197,7 +81197,7 @@
 3	97764	drAkzAprasTa	drAkzA-prasTa	n	drAkzA-prasTa	DONE	cpd1
 3	97765	drAkzAmat	drAkzA-mat	m:f:n	drAkzA-mat	DONE	wsfx:mat:w1235
 3	97766	drAkzArasa	drAkzA-rasa	m	drAkzA-rasa	DONE	cpd1
-3	97767	drAkzArAmeSvara	drAkzA@~rAme@Svara	m		TODO	init:parent=drAkzA
+3	97767	drAkzArAmeSvara	drAkzA@~rAme@Svara	m	drAkzA-rAmeSvara	DONE	cpd_hub
 3	97768	drAkzArizwa	drAkzA-rizwa	m	drAkzA-rizwa	DONE	cpd1
 3	97769	drAkzAlatA	drAkzA-latA	f	drAkzA-latA	DONE	cpd1
 3	97770	drAkzAvana	drAkzA-vana	n	drAkzA-vana	DONE	cpd1
@@ -86698,7 +86698,7 @@
 4	104211	narendrAcArya	nare@n~drA@cArya	m	narendra+AcArya	DONE	srs2
 4	104212	narendrAditya	nare@n~drA@ditya	m	narendra+Aditya	DONE	srs2
 4	104213	narendrAhva	nare@n~drA@hva	n	narendra+Ahva	DONE	srs2
-4	104213.2	narendraraja	na~re@ndra~raja	m		TODO	init:parent=narendra
+4	104213.2	narendraraja	na~re@ndra~raja	m	narendra-raja	DONE	cpd_hub
 3	104214	nareSa	nare@Sa	m	nara+ISa	DONE	srs2
 3	104215	nareSvara	nare@Svara	m	nara+ISvara	DONE	srs2
 4	104217	nareSvaraparIkzA	nare@Svara-parI@kzA	f	nareSvara-parIkzA	DONE	cpd1
@@ -115778,7 +115778,7 @@
 2	138573	prajahita	pra-jahita	m:f:n	pra-jahita	DONE	pfx1:pra
 2	138574	prahA	pra-hA	f	pra-hA	DONE	pfx1:pra
 3	138575	prahAvat	pra-hA-vat	m:f:n	prahA-vat	DONE	wsfx:vat:w1233
-3	138576	prahARa	pra-hA~Ra	n		TODO	init:parent=prahA
+3	138576	prahARa	pra-hA~Ra	n	prahA-Ra	DONE	cpd_hub
 3	138579	prahARi	pra~hARi	f		TODO	init:parent=prahA
 3	138581	prahAtavya	pra~hAtavya	m:f:n	pra+hAtavya	DONE	pfx2:pra
 3	138582	prahAna	pra~hAna	NONE		NTD	init
@@ -130859,7 +130859,7 @@
 3	156554	maDyamANguli	maDyamA@Nguli	m	maDyama+aNguli	DONE	srs2
 3	156555	maDyamAtreya	maDyamA@treya	m	maDyama+Atreya	DONE	srs2
 3	156556	maDyamAdi	maDyamA@di	m	maDyama+Adi	DONE	srs2
-3	156557	maDyamAdI	maDyamA@~dI	f		TODO	init:parent=maDyama
+3	156557	maDyamAdI	maDyamA@~dI	f	maDyamA-dI	DONE	cpd_hub
 3	156558	maDyamADikAra	maDyamA@DikAra	m	maDyama+aDikAra	DONE	srs2
 3	156559	maDyamAharaRa	maDyamA@haraRa	n	maDyama+AharaRa	DONE	srs2
 3	156560	maDyameSvara	maDyame@Svara	m	maDyama+ISvara	DONE	srs2
@@ -137475,7 +137475,7 @@
 3	164374	miTyAdarSana	miTyA-darSana	n	miTyA-darSana	DONE	cpd1
 3	164375.1	miTyAdUta	miTyA-dUta	m	miTyA-dUta	DONE	cpd1
 3	164376	miTyAdfzwi	miTyA-dfzwi	f	miTyA-dfzwi	DONE	cpd1
-3	164377	miTyADita	miTyA@~Dita	n		TODO	init:parent=miTyA
+3	164377	miTyADita	miTyA@~Dita	n	miTyA-Dita	DONE	cpd_hub
 3	164378	miTyADyavasiti	miTyA@~Dyavasiti	f	miTyA+aDyavasiti	DONE	srs2
 3	164379	miTyAnirasana	miTyA-nirasana	n	miTyA-nirasana	DONE	cpd1
 3	164380	miTyApaRqita	miTyA-paRqita	m:f#A:n	miTyA-paRqita	DONE	cpd1
@@ -175790,7 +175790,7 @@
 2	211432	SaNkanIya	SaNkanIya	m:f:n	SaNkanIya	DONE	noparts
 2	211434	SaNkA	SaNkA	f:f#A	SaNkA	DONE	noparts
 3	211439	SaNkAkula	SaNkA@~kula	m:f:n	SaNkA+akula,SaNkA+Akula	DONE	srs2?
-3	211440	SaNkAtaNkita	SaNkA@~taNkita	m:f:n		TODO	init:parent=SaNkA
+3	211440	SaNkAtaNkita	SaNkA@~taNkita	m:f:n	SaNkA-taNkita	DONE	cpd_hub
 3	211441	SaNkAnvita	SaNkA@~nvita	m:f:n	SaNkA+anvita	DONE	srs2
 3	211442	SaNkABiyoga	SaNkA@~Biyoga	m:f:n	SaNkA+aBiyoga	DONE	srs2
 3	211443	SaNkAmaya	SaNkA-maya	m:f#I:n	SaNkA-maya	DONE	cpd1
@@ -189884,7 +189884,7 @@
 3	228681	saMgrAhita	saM~grAhita	m:f:n	saM+grAhita	DONE	pfx2:saM
 3	228682	saMgrAhin	saM~grAhin	m:f:n	saM+grAhin	DONE	pfx2:saM
 3B	228685	saMgrAhin	saM~grAhin	m	saMgrAhin	DONE	gender:m of saMgrAhin
-3	228686	saMgrAhagrAhya	saM-grAha~grAhya	m:f:n		TODO	init:parent=saMgrAha
+3	228686	saMgrAhagrAhya	saM-grAha~grAhya	m:f:n	saMgrAha-grAhya	DONE	cpd_hub
 1	228691	saMgrAm	saMgrAm	VERB:KV		NTD	init
 2	228692	saMgrAma	saM-grAma	m:n	saM-grAma	DONE	pfx1:saM
 3	228695	saMgrAmakarman	saM-grAma-karman	n	saMgrAma-karman	DONE	cpd1

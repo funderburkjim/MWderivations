@@ -808,6 +808,47 @@ presandhi_hash["e"] = (("a","i"),("a","I"),("A","i"),("A","I"))
 presandhi_hash["O"] = (("a","o"),("a","O"),("A","o"),("A","O"))
 presandhi_hash["E"] = (("a","e"),("a","E"),("A","e"),("A","E"))
 
+def analysis2_cpd_hub(rec):
+  """ uses parent.  A 'hub' in key2 ('@' for a single-replacement-sandhi
+      vowel, '~' for an implied word) marks a boundary that the '-'-based
+      splitting of cpd1 never sees (e.g. aMSA@Msi, parent aMSa).
+      Accept only when the parent is matched exactly on one side and the
+      other side is an attested headword: no further guessing.
+  """
+  drec = hwcpd_dict
+  parentRec = rec.parent
+  if (not parentRec) or (not parentRec.substantiveP()):
+   return
+  parentKeys = [parentRec.key1]
+  for r in parentRec.childrena:
+   parentKeys.append(r.key1)
+  candidates = [] # (firstpart,lastpart)
+  # '~' is itself the boundary: nothing is elided on either side
+  for m in re.finditer(r'~',rec.key2):
+   i = m.start()
+   candidates.append((re.sub(r'[~@-]','',rec.key2[:i]),
+                      re.sub(r'[~@-]','',rec.key2[i+1:])))
+  # '@' : the vowel before the hub is the joint result of the two vowels,
+  #  so try each pre-sandhi pair
+  for m in re.finditer(r'@',rec.key2):
+   i = m.start()
+   pre = re.sub(r'[~@-]','',rec.key2[:i])
+   post = re.sub(r'[~@-]','',rec.key2[i+1:])
+   if (not pre) or (pre[-1] not in presandhi_hash):
+    continue
+   for (end,beg) in presandhi_hash[pre[-1]]:
+    candidates.append((pre[0:-1]+end,beg+post))
+  for (firstpart,lastpart) in candidates:
+   if firstpart not in parentKeys:
+    continue
+   if lastpart not in drec:
+    continue
+   # success
+   rec.analysis = "%s-%s" %(firstpart,lastpart)
+   rec.status = 'DONE'
+   rec.note = 'cpd_hub'
+   return
+
 def floating_srs(key2):
   # key2 is a 'fragment' of some record's key2
   # returns a list of analyses of key2 as an srs-compound.
@@ -1596,6 +1637,12 @@ def analysis_all(recs):
   # see if the word ends with a known suffix (e.g. 'ka','Iya', etc.)
   # and try to analyze without this suffix
   analyze_rec_removesfx(rec,wrecs,zipped,unimplemented)
+  if rec.status != 'TODO': # we solved it
+   continue
+  # last resort: a hub ('@','~') in key2 marks a boundary that the
+  # '-'-based splitting never sees.  Kept out of 'options' on purpose:
+  # inside the wrappers above it would preempt analyses they already solve.
+  analysis2_cpd_hub(rec)
 
 if __name__ == "__main__":
  option = sys.argv[1]

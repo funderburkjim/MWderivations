@@ -5,6 +5,8 @@ step4  Revise H-codes to help with analysis.
    python3 analysis2.py all all.txt analysis2.txt
  To check a run against the committed analysis2.txt:
    python3 check_analysis.py        # exit 0 only if the output is identical
+ To see what still blocks the remaining TODO records:
+   python3 todo_report.py -n 3
  The data-preparation scripts (normkey2.py, mw_extract.py, merge.py,
  all_revise.py) still require Python 2.
 
@@ -418,6 +420,18 @@ which are duplicative (in both key1 and lex)
   6488 DONE wsfx
    583 DONE wsfx1
   9174 TODO init
+
+* -------------------------------
+* analysis: cpd_hub (2026)
+Last resort, after every other step of analysis_all.
+A '@' (single-replacement sandhi) or '~' (implied word) in key2 marks a
+boundary that cpd1's '-' splitting cannot see, e.g.
+  aMSA@Msi      parent aMSa
+  indra~s-vat   parent indra
+Accepts only when the parent matches exactly on one side of the hub and the
+other side is an attested headword -- no further guessing.
+  12 DONE cpd_hub   (TODO 5667 -> 5655)
+todo_report.py classifies what still blocks the remaining TODO records.
 
 * -------------------------------
 * analysis: test
