@@ -1,5 +1,8 @@
 # Useful files that should not be copied
 prev_*
+# Python bytecode
+__pycache__/
+*.pyc
 # EMACS backup files
 *~
 # Temporary files

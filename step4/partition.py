@@ -21,7 +21,7 @@ def partition(x):
  #if len(x) <=1:
  # return ans
  # now for the 'proper' partitions of x
- for j in xrange(1,len(x)):
+ for j in range(1,len(x)):
   p0 = x[0:j] # list of the first j elements of x
   qs = partition(x[j:]) # partitions of rest of list
   for q in qs:
@@ -36,10 +36,10 @@ if __name__ == "__main__":
  x = range(1,n+1)
  x = 'abcdefg'[0:n]
  p = partition(x)
- print "partitions of",x
+ print("partitions of",x)
  q = ['%s'%v for v in p]
  pstr=' : '.join(q)
- print "p=",pstr
- for i in xrange(0,len(p)):
-  print i+1,p[i]
+ print("p=",pstr)
+ for i in range(0,len(p)):
+  print(i+1,p[i])
 

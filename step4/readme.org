@@ -1,5 +1,13 @@
 step4  Revise H-codes to help with analysis.
 
+* Running the analysis
+ analysis2.py (with scharfsandhi.py and partition.py) runs under Python 3:
+   python3 analysis2.py all all.txt analysis2.txt
+ To check a run against the committed analysis2.txt:
+   python3 check_analysis.py        # exit 0 only if the output is identical
+ The data-preparation scripts (normkey2.py, mw_extract.py, merge.py,
+ all_revise.py) still require Python 2.
+
 
 * lexnorm-all.txt - referenced from MWlexnorm/step1b/
  From funderburkjim/MWlexnorm/step1b repository in directory step1b

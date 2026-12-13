@@ -226,7 +226,7 @@ sktupadhmaniya = "V"
 #sktroot = "§" #{opt v}
 
 cantamax = 27
-CAntaPadary = ["" for x in xrange(0,cantamax+1)]
+CAntaPadary = ["" for x in range(0,cantamax+1)]
 CAntaPadary[1] = "aqac"
 CAntaPadary[2] = "Awac"
 CAntaPadary[3] = "Alac"
@@ -257,7 +257,7 @@ CAntaPadary[27] = "zWac"
 
 # Pradi array of strings: prefixes
 pradimax = 27
-Pradi = [" " for x in xrange(0,27+1)]
+Pradi = [" " for x in range(0,27+1)]
 Pradi[1] = "pra"
 Pradi[2] = "parA"
 Pradi[3] = "apa"
@@ -415,8 +415,8 @@ maxsthana = 5
 # Soundary is 2-dimensional array of strings of dimension
 # (1+maxsthana) (by 1+maxyatna)
 Soundary = []
-for i in xrange(0,1+maxsthana):
- Soundary.append(['' for j in xrange(0,1+maxyatna)])
+for i in range(0,1+maxsthana):
+ Soundary.append(['' for j in range(0,1+maxyatna)])
 # constants for first coord of Soundary
 ikanthya = 1
 italavya = 2
@@ -2086,12 +2086,12 @@ class ScharfSandhi(object):
   # PMS: the first character in Linary should not be a word boundary
   if (False): # dbg
    j0=-1
-   print "Linary=",self.Linary
-   for j in xrange(0,len(self.Linary)):
+   print("Linary=",self.Linary)
+   for j in range(0,len(self.Linary)):
     if self.Linary[j]!=' ':
      j0=j
      break
-   print "sandhimain, j0=",j0
+   print("sandhimain, j0=",j0)
   # find first Padbound, by searching Linary starting at index 2.
   # ejf.  Initialize self.Index to 1, so that, in the while loop,
   # the first call to nxtposary will have '2' as 2nd parameter.
@@ -2262,7 +2262,7 @@ class ScharfSandhi(object):
    Accept string argument, to which sandhi is to be applied.
    return a string argument as the answer
    return a blank string if there is an error
-   print an informative message if there is an error.
+   print(an informative message if there is an error.)
    Two special values of 's' are related to debugging: 'dbg' and 'off'
   """
 
