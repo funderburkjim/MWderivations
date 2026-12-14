@@ -430,6 +430,19 @@ def init_hwcpd_dict(recs):
  print(n,"new participle words added to drec")
  return drec
 
+def init_verbdict(recs):
+ """ verbdict is a dictionary with 'key1' as key, for the records whose
+     type is VERB.  hwcpd_dict excludes these (substantiveP), but a
+     compound's second member may be a verbal kft formation (-vfD).
+ """
+ drec = {}
+ for rec in recs:
+  if rec.type != 'VERB':
+   continue
+  if rec.key1 not in drec:
+   drec[rec.key1] = rec
+ return drec
+
 
 vowels = 'aAiIuUfFxXeEoO'
 soft_consonants = 'gGNjJYqQRdDnbBmyrlv'
@@ -807,6 +820,36 @@ presandhi_hash["o"] = (("a","u"),("a","U"),("A","u"),("A","U"))
 presandhi_hash["e"] = (("a","i"),("a","I"),("A","i"),("A","I"))
 presandhi_hash["O"] = (("a","o"),("a","O"),("A","o"),("A","O"))
 presandhi_hash["E"] = (("a","e"),("a","E"),("A","e"),("A","E"))
+
+def analysis2_cpd_verb(rec):
+  """ uses parent.  The second part of the compound is a verbal record
+      (a root with a kft suffix: -vfD, -dA, -Scyut).  substantiveP() keeps
+      those out of hwcpd_dict, so they are looked up in verbdict.
+      Only the standard root category (VERB:V) is accepted.
+  """
+  parentRec = rec.parent
+  if (not parentRec) or (not parentRec.substantiveP()):
+   return
+  parentKeys = [parentRec.key1]
+  for r in parentRec.childrena:
+   parentKeys.append(r.key1)
+  parts = re.split(r'-',rec.key2)
+  nparts = len(parts)
+  for ipart in range(1,nparts):
+   firstpart = re.sub(r'[~@-]','',''.join(parts[0:ipart]))
+   if firstpart not in parentKeys:
+    continue
+   lastpart = re.sub(r'[~@-]','',''.join(parts[ipart:]))
+   if lastpart not in verbdict:
+    continue
+   vrec = verbdict[lastpart]
+   if not vrec.lex.startswith('VERB:V'):
+    continue
+   # success
+   rec.analysis = "%s-%s" %(firstpart,lastpart)
+   rec.status = 'DONE'
+   rec.note = 'cpd_verb:%s<-%s'%(lastpart,vrec.lex)
+   return
 
 def analysis2_cpd_infl(rec):
   """ uses parent.  The second part of the compound is an inflected form of
@@ -1712,6 +1755,10 @@ def analysis_all(recs):
    continue
   # the second part is an inflected form of a substantive (antaH-pade)
   analysis2_cpd_infl(rec)
+  if rec.status != 'TODO': # we solved it
+   continue
+  # the second part is a verbal record (-vfD), excluded from hwcpd_dict
+  analysis2_cpd_verb(rec)
 
 if __name__ == "__main__":
  option = sys.argv[1]
@@ -1724,6 +1771,7 @@ if __name__ == "__main__":
  init_parents(recs)
  init_parentsa(recs)
  hwcpd_dict = init_hwcpd_dict(recs) 
+ verbdict = init_verbdict(recs)
 
  if option == 'init':
   fileout = sys.argv[3]

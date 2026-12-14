@@ -25661,7 +25661,7 @@
 2	28366	AhutI	AhutI	ICF:Ahuti		NTD	init
 3	28367	AhutIkf	AhutIkf	VERB:K		NTD	init
 3	28368	AhutIBU	AhutIBU	VERB:K		NTD	init
-3	28369	AhutIvfD	AhutI-vfD	m:f:n		TODO	init:parent=AhutI
+3	28369	AhutIvfD	AhutI-vfD	m:f:n	AhutI-vfD	DONE	cpd_verb:vfD<-VERB:V
 1	28370	Ahuka	Ahuka	m	Ahuka	DONE	noparts
 1B	28371	AhukI	AhukI	f	AhukI	DONE	noparts
 1	28373	Ahulya	Ahulya	n	Ahulya	DONE	noparts
@@ -33916,7 +33916,7 @@
 1	38926	fdUdara	fdU@dara	m:f:n	fdU+udara	DONE	srs3
 2	38927	fdU	fdU	ICF:fdu		NTD	init
 3	38928	fdUpA	fdU-pA	m:f:n	fdU-pA	DONE	cpd1
-3	38929	fdUvfD	fdU-vfD	m:f:n		TODO	init:parent=fdU
+3	38929	fdUvfD	fdU-vfD	m:f:n	fdU-vfD	DONE	cpd_verb:vfD<-VERB:V
 1	38930	fD	fD	VERB:V		NTD	init
 2	38931	fdDa	fdDa	m:f:n	fdDa	DONE	noparts
 2B	38933	fdDa	fdDa	n	fdDa	DONE	noparts
@@ -49752,7 +49752,7 @@
 3	58848	kzatravfdDa	kzatra-vfdDa	m	kzatra-vfdDa	DONE	cpd1
 3	58849	kzatravfdDi	kzatra-vfdDi	f	kzatra-vfdDi	DONE	cpd1
 3B	58850	kzatravfdDi	kzatra-vfdDi	m	kzatravfdDi	DONE	gender:m of kzatravfdDi
-3	58851	kzatravfD	kzatra-vfD	m		TODO	init:parent=kzatra
+3	58851	kzatravfD	kzatra-vfD	m	kzatra-vfD	DONE	cpd_verb:vfD<-VERB:V
 3	58852	kzatraveda	kzatra-veda	m	kzatra-veda	DONE	cpd1
 3	58853	kzatraSrI	kzatra-SrI	f	kzatra-SrI	DONE	cpd1
 3	58854	kzatrasaMgrahItf	kzatra-saMgrahItf	m	kzatra-saMgrahItf	DONE	cpd1
@@ -51821,7 +51821,7 @@
 3	61480	KariMDama	KariM-Dama	m:f:n	KariM-Dama	DONE	cpd1
 3	61481	KariMDaya	KariM-Daya	m:f:n	KariM-Daya	DONE	cpd1
 2	61482	KarI	KarI	f	KarI	DONE	noparts
-3	61483	KarIKan	KarI-Kan	m		TODO	init:parent=KarI
+3	61483	KarIKan	KarI-Kan	m	KarI-Kan	DONE	cpd_verb:Kan<-VERB:V
 3	61484	KarIjaNGa	KarI-jaNGa	m	KarI-jaNGa	DONE	cpd1
 3	61485	KarIvAtsalya	KarI-vAtsalya	n	KarI-vAtsalya	DONE	cpd1
 3	61486	KarIvizARa	KarI-vizARa	n	KarI-vizARa	DONE	cpd1
@@ -54604,7 +54604,7 @@
 3	65072	girvAhas	gir-vAhas	m:f:n	gir-vAhas	DONE	cpd1
 2	65073	gira	gira	f	gira	DONE	noparts
 2	65074	girA	girA	NONE		NTD	init
-3	65075	girAvfD	girA-vfD	m:f:n		TODO	init:parent=girA
+3	65075	girAvfD	girA-vfD	m:f:n	girA-vfD	DONE	cpd_verb:vfD<-VERB:V
 3	65076	girOkas	girO@kas	NONE		NTD	init
 2	65077	giri	giri	NONE		NTD	init
 3	65078	girijA	giri-jA	SEE		NTD	init
@@ -58505,7 +58505,7 @@
 3	70012	Gftavrata	Gfta-vrata	m:f:n	Gfta-vrata	DONE	cpd1
 3	70013	GftaScut	Gfta-Scut	m:f:n	Gfta-Scut	DONE	cpd1
 4	70014	GftaScunniDana	Gfta~Scun-niDana	n	GftaScut-niDana	DONE	cpd3:GftaScun<-GftaScut(sandhi)
-3	70015	GftaScyut	Gfta-Scyut	m:f:n		TODO	init:parent=Gfta
+3	70015	GftaScyut	Gfta-Scyut	m:f:n	Gfta-Scyut	DONE	cpd_verb:Scyut<-VERB:V
 4	70016	GftaScyunniDana	Gfta~Scyun-niDana	n	GftaScyut-niDana	DONE	cpd3:GftaScyun<-GftaScyut(sandhi)
 3	70017	GftaSrI	Gfta-SrI	m:f:n	Gfta-SrI	DONE	cpd1
 3	70018	Gftasad	Gfta-sad	m:f:n	Gfta-sad	DONE	cpd1
@@ -58537,7 +58537,7 @@
 3	70047	GftAbDi	GftA@bDi	m	Gfta+abDi	DONE	srs2
 3	70048	GftArcis	GftA@rcis	m	Gfta+arcis	DONE	srs2
 3	70050	GftAvani	GftA@vani	f	Gfta+avani	DONE	srs2
-3	70051	GftAvfD	GftA-vfD	m:f:n		TODO	init:parent=Gfta
+3	70051	GftAvfD	GftA-vfD	m:f:n	GftA-vfD	DONE	cpd_verb:vfD<-VERB:V
 3	70052	GftAsuti	GftA@suti	m:f:n	Gfta+Asuti	DONE	srs2
 3	70053	GftAhavana	GftA@havana	m:f:n	Gfta+Ahavana	DONE	srs2
 3	70054	GftAhuta	GftA@huta	m:f:n	Gfta+ahuta,Gfta+Ahuta	DONE	srs2?
@@ -66570,7 +66570,7 @@
 1	80313	jOhotyAdika	jOhotyAdika	m:f:n	jOhotyAdika	DONE	noparts
 1	80314	jYa	jYa	SEE		NTD	init
 2	80315	jYu	jYu	NONE		NTD	init
-3	80316	jYubAD	jYu-bAD	m:f:n		TODO	init:parent=jYu
+3	80316	jYubAD	jYu-bAD	m:f:n	jYu-bAD	DONE	cpd_verb:bAD<-VERB:V
 1	80317	jYa	jYa	SEE		NTD	init
 1	80318	jYA	jYA	VERB:V		NTD	init
 2	80319	jYa	jYa	m:f#A:n	jYa	DONE	noparts
@@ -68718,7 +68718,7 @@
 3	82994	tamovikAra	tamo-vikAra	m	tamo-vikAra	DONE	cpd1
 3	82994.1	tamoviSAla	tamo-viSAla	m:f:n	tamo-viSAla	DONE	cpd1
 3	82995	tamovfta	tamo-vfta	m:f:n	tamo-vfta	DONE	cpd1
-3	82997	tamovfD	tamo-vfD	m:f:n		TODO	init:parent=tamo
+3	82997	tamovfD	tamo-vfD	m:f:n	tamo-vfD	DONE	cpd_verb:vfD<-VERB:V
 3	82998	tamovErin	tamo-vErin	m	tamo-vErin	DONE	cpd1
 3	82999	tamohan	tamo-han	m:f:n	tamo-han	DONE	cpd1
 3B	83000	tamohan	tamo-han	m	tamohan	DONE	gender:m of tamohan
@@ -70798,7 +70798,7 @@
 3	85736	tugriya	tugriya	NONE		NTD	init
 2	85737	tugrya	tugrya	m	tugrya	DONE	noparts
 2B	85738	tugryA	tugryA	f	tugryA	DONE	noparts
-3	85739	tugryAvfD	tugryA-vfD	m:f:n		TODO	init:parent=tugrya
+3	85739	tugryAvfD	tugryA-vfD	m:f:n	tugryA-vfD	DONE	cpd_verb:vfD<-VERB:V
 1	85740	tugvan	tugvan	n	tugvan	DONE	noparts
 1	85741	tuNga	tuNga	m:f#A:n	tuNga	DONE	noparts
 1B	85744	tuNga	tuNga	m	tuNga	DONE	noparts
@@ -73895,7 +73895,7 @@
 4	89363	dakzayajYaviDvaMsana	dakza-yajYa-viDvaMsana	n	dakzayajYa-viDvaMsana	DONE	cpd1
 4	89364	dakzayajYavinASinI	dakza-yajYa-vinASinI	f	dakzayajYa-vinASinI	DONE	cpd1
 3	89366	dakzavihitA	dakza-vihitA	f	dakza-vihitA	DONE	cpd1
-3	89367	dakzavfD	dakza-vfD	m:f:n		TODO	init:parent=dakza
+3	89367	dakzavfD	dakza-vfD	m:f:n	dakza-vfD	DONE	cpd_verb:vfD<-VERB:V
 3	89368	dakzaSApa	dakza-SApa	m	dakza-SApa	DONE	cpd1
 3	89369	dakzasADana	dakza-sADana	m:f:n	dakza-sADana	DONE	cpd1
 3	89370	dakzasAvarRa	dakza-sAvarRa	m	dakza-sAvarRa	DONE	cpd1
@@ -79880,7 +79880,7 @@
 3	96254	devAvasaTa	devA@vasaTa	m	deva+avasaTa,deva+AvasaTa	DONE	srs2?
 3	96255	devAvAsa	devA@vAsa	m	deva+AvAsa	DONE	srs2
 3	96257	devAvI	devA-vI	NONE		NTD	init
-3	96258	devAvfD	devA-vfD	m:f:n		TODO	init:parent=deva
+3	96258	devAvfD	devA-vfD	m:f:n	devA-vfD	DONE	cpd_verb:vfD<-VERB:V
 3B	96258.1	devAvfD	devA-vfD	m	devAvfD	DONE	gender:m of devAvfD
 3	96259	devAvfDa	devA-vfDa	m		TODO	init:parent=deva
 3	96261	devASva	devA@Sva	m	deva+aSva,deva+ASva	DONE	srs2?
@@ -81067,7 +81067,7 @@
 2	97618	draviRIya	draviRIya	VERB:N		NTD	init
 2	97619	draviRo	draviRo	ICF:draviRas		NTD	init
 3	97620	draviRoda	draviRo-da	m:f:n	draviRo-da	DONE	cpd1
-3	97621	draviRodas	draviRo-das	m:f:n		TODO	init:parent=draviRo
+3	97621	draviRodas	draviRo-das	m:f:n	draviRo-das	DONE	cpd_verb:das<-VERB:V
 3	97622	draviRodA	draviRo-dA	m:f:n	draviRo-dA	DONE	cpd1
 3	97623	draviRovid	draviRo-vid	m:f:n	draviRo-vid	DONE	cpd1
 2	97624	dravitf	dravitf	m	dravitf	DONE	noparts
@@ -86410,7 +86410,7 @@
 3	103876	namovAka	namo-vAka	m	namo-vAka	DONE	cpd1
 3	103877	namovfkti	namo-vfkti	f	namo-vfkti	DONE	cpd1
 4	103877.1	namovfktivat	namo-vfkti-vat	m:f:n	namovfkti-vat	DONE	wsfx:vat:w1233
-3	103878	namovfD	namo-vfD	m:f:n		TODO	init:parent=namo
+3	103878	namovfD	namo-vfD	m:f:n	namo-vfD	DONE	cpd_verb:vfD<-VERB:V
 3	103879	namovfDa	namo-vfDa	m:f:n		TODO	init:parent=namo
 2	103880	namya	namya	m:f:n	namya	DONE	noparts
 2B	103882	namyA	namyA	f	namyA	DONE	noparts
@@ -97156,7 +97156,7 @@
 3	115996	payolatA	payo-latA	f	payo-latA	DONE	cpd1
 3	115997	payovAha	payo-vAha	m	payo-vAha	DONE	cpd1
 3	115998	payovidArikA	payo-vidArikA	f	payo-vidArikA	DONE	cpd1
-3	115999	payovfD	payo-vfD	m:f:n		TODO	init:parent=payo
+3	115999	payovfD	payo-vfD	m:f:n	payo-vfD	DONE	cpd_verb:vfD<-VERB:V
 3	116000	payovrata	payo-vrata	n	payo-vrata	DONE	cpd1
 3B	116002	payovrata	payo-vrata	m:f#A:n	payovrata	DONE	gender:m of payovrata
 4	116003	payovratatA	payo-vra~ta-tA	f	payovrata-tA	DONE	wsfx:tA:w1237
@@ -130471,7 +130471,7 @@
 3	156092	maDuSukta	maDu-Sukta	n	maDu-Sukta	DONE	cpd1
 3	156093	maDuSeza	maDu-Seza	n	maDu-Seza	DONE	cpd1
 3	156094	maDuScut	maDu-Scut	m:f:n	maDu-Scut	DONE	cpd1
-3	156095	maDuScyut	maDu-Scyut	m:f:n		TODO	init:parent=maDu
+3	156095	maDuScyut	maDu-Scyut	m:f:n	maDu-Scyut	DONE	cpd_verb:Scyut<-VERB:V
 4	156096	maDuScyunniDana	maDu~Scyun-niDana	n	maDuScyut-niDana	DONE	cpd3:maDuScyun<-maDuScyut(sandhi)
 3	156097	maDuScyuta	maDu-Scyuta	m:f:n		TODO	init:parent=maDu
 3	156098	maDuSrava	maDu-Srava	NONE		NTD	init
@@ -135038,7 +135038,7 @@
 3B	161410	mahimat	mahi-mat	m	mahimat	DONE	gender:m of mahimat
 3	161411	mahimati	mahi-mati	m:f:n	mahi-mati	DONE	cpd1
 3	161412	mahiratna	mahi-ratna	m:f:n	mahi-ratna	DONE	cpd1
-3	161413	mahivfD	mahi-vfD	m:f:n		TODO	init:parent=mahi
+3	161413	mahivfD	mahi-vfD	m:f:n	mahi-vfD	DONE	cpd_verb:vfD<-VERB:V
 3	161414	mahivrata	mahi-vrata	m:f:n	mahi-vrata	DONE	cpd1
 3	161415	mahizvani	mahi-zvani	m:f:n	mahi+svani	DONE	cpd1:+z
 2	161416	mahi	mahi	ICF:mahI		NTD	init
@@ -141680,7 +141680,7 @@
 3	169386	yajYavIrya	yajYa-vIrya	m	yajYa-vIrya	DONE	cpd1
 3	169387	yajYavfkza	yajYa-vfkza	m	yajYa-vfkza	DONE	cpd1
 3	169388	yajYavfdDa	yajYa-vfdDa	m:f:n	yajYa-vfdDa	DONE	cpd1
-3	169389	yajYavfD	yajYa-vfD	m:f:n		TODO	init:parent=yajYa
+3	169389	yajYavfD	yajYa-vfD	m:f:n	yajYa-vfD	DONE	cpd_verb:vfD<-VERB:V
 3	169390	yajYavedi	yajYa-vedi	f	yajYa-vedi	DONE	cpd1
 3	169391	yajYavedI	yajYa-vedI	f	yajYa-vedI	DONE	cpd1
 3	169392	yajYaveSasa	yajYa-veSasa	n	yajYa-veSasa	DONE	cpd1
@@ -146715,7 +146715,7 @@
 3	175274	rayimat	rayi-mat	m:f:n	rayi-mat	DONE	wsfx:mat:w1235
 3	175276	rayivat	rayi-vat	m:f:n	rayi-vat	DONE	wsfx:vat:w1233
 3	175277	rayivid	rayi-vid	m:f:n	rayi-vid	DONE	cpd1
-3	175278	rayivfD	rayi-vfD	m:f:n		TODO	init:parent=rayi
+3	175278	rayivfD	rayi-vfD	m:f:n	rayi-vfD	DONE	cpd_verb:vfD<-VERB:V
 3	175279	rayizac	rayi-zac	m:f:n	rayi+sac	DONE	cpd1:+z
 3	175280	rayizah	rayi-zah	m:f:n	rayi+sah	DONE	cpd1:+z
 3	175281	rayizWA	rayi-zWA	m:f:n	rayi-zWA	DONE	cpd1
@@ -155857,7 +155857,7 @@
 3	186553	vayovidyA	vayo-vidyA	f	vayo-vidyA	DONE	cpd1
 3	186554	vayoviSeza	vayo-viSeza	m	vayo-viSeza	DONE	cpd1
 3	186555	vayovfdDa	vayo-vfdDa	m:f:n	vayo-vfdDa	DONE	cpd1
-3	186556	vayovfD	vayo-vfD	m:f:n		TODO	init:parent=vayo
+3	186556	vayovfD	vayo-vfD	m:f:n	vayo-vfD	DONE	cpd_verb:vfD<-VERB:V
 3	186557	vayohARi	vayo-hARi	f		TODO	init:parent=vayo
 1	186558	vayovaNga	vayovaNga	n	vayovaNga	DONE	noparts
 1	186559	vayya	vayya	m	vayya	DONE	noparts
@@ -164534,7 +164534,7 @@
 2	197420	vipa	vipa	m	vipa	DONE	noparts
 2B	197421	vipA	vipA	f	vipA	DONE	noparts
 2	197422	vipaS	vipaS	ICF:vipas		NTD	init
-3	197423	vipaSci	vipaS-ci	m:f:n		TODO	init:parent=vipaS
+3	197423	vipaSci	vipaS-ci	m:f:n	vipaS-ci	DONE	cpd_verb:ci<-VERB:V
 3	197424	vipaScit	vipaS-cit	m:f:n	vipaS-cit	DONE	cpd1
 3B	197425	vipaScit	vipaS-cit	m	vipaScit	DONE	gender:m of vipaScit
 3	197428	vipaScita	vipaS-cita	m:f:n	vipaS-cita	DONE	cpd1
@@ -167271,7 +167271,7 @@
 3	201040	viSvagarBa	viSva-garBa	m:f#A:n	viSva-garBa	DONE	cpd1
 3B	201040.1	viSvagarBa	viSva-garBa	m	viSvagarBa	DONE	gender:m of viSvagarBa
 3	201041	viSvaguRAdarSa	viSva-guRA@darSa	m	viSva-guRa+adarSa,viSva-guRa+AdarSa,viSva-guRA+adarSa,viSva-guRA+AdarSa	DONE	cpd1:srs
-3	201042	viSvaguD	viSva-guD	m:f:n		TODO	init:parent=viSva
+3	201042	viSvaguD	viSva-guD	m:f:n	viSva-guD	DONE	cpd_verb:guD<-VERB:V
 3	201043	viSvaguru	viSva-guru	m	viSva-guru	DONE	cpd1
 3	201044	viSvagUrRa	viSva-gUrRa	NONE		NTD	init
 3	201045	viSvagUrta	viSva-gUrta	m:f:n	viSva-gUrta	DONE	cpd1
@@ -183224,7 +183224,7 @@
 3	220564	SfNgavarjita	SfNga-varjita	m	SfNga-varjita	DONE	cpd1
 3	220565	SfNgavAdya	SfNga-vAdya	n	SfNga-vAdya	DONE	cpd1
 4	220566	SfNgavAdyapriya	SfNga-vAdya-priya	m	SfNgavAdya-priya	DONE	cpd1
-3	220567	SfNgavfz	SfNga-vfz	m		TODO	init:parent=SfNga
+3	220567	SfNgavfz	SfNga-vfz	m	SfNga-vfz	DONE	cpd_verb:vfz<-VERB:V
 3	220568	SfNgavera	SfNga-vera	m	SfNga-vera	DONE	cpd1
 4	220571	SfNgaverakalka	SfNga-vera-kalka	m	SfNgavera-kalka	DONE	cpd1
 4	220572	SfNgaveracUrRa	SfNga-vera-cUrRa	n	SfNgavera-cUrRa	DONE	cpd1
@@ -190996,7 +190996,7 @@
 3	230052	satyavftta	satya-vftta	n	satya-vftta	DONE	cpd1
 3B	230053	satyavftta	satya-vftta	m:f:n	satyavftta	DONE	gender:m of satyavftta
 3	230054	satyavftti	satya-vftti	m:f:n	satya-vftti	DONE	cpd1
-3	230055	satyavfD	satya-vfD	m:f:n		TODO	init:parent=satya
+3	230055	satyavfD	satya-vfD	m:f:n	satya-vfD	DONE	cpd_verb:vfD<-VERB:V
 3	230056	satyavyavasTA	satya-vyavasTA	f	satya-vyavasTA	DONE	cpd1
 3	230057	satyavrata	satya-vrata	n	satya-vrata	DONE	cpd1
 3B	230058	satyavrata	satya-vrata	m:f#A:n	satyavrata	DONE	gender:m of satyavrata
@@ -191213,7 +191213,7 @@
 3	230271	sadgraha	sad-graha	m	sad-graha	DONE	cpd1
 3B	230272	sadgraha	sad-graha	m:f:n	sadgraha	DONE	gender:m of sadgraha
 3	230273	sadGana	sad-Gana	m	sad-Gana	DONE	cpd1
-3	230274	sadDan	sad-Dan	m		TODO	init:parent=sad
+3	230274	sadDan	sad-Dan	m	sad-Dan	DONE	cpd_verb:Dan<-VERB:V
 3	230275	sadDana	sad-Dana	n	sad-Dana	DONE	cpd1
 3	230276	sadDarma	sad-Darma	m	sad-Darma	DONE	cpd1
 4	230278	sadDarmacandrodaya	sad-Darma-candro@daya	m	sadDarma-candrodaya	DONE	cpd1
@@ -191849,7 +191849,7 @@
 4	230946	sadyoyajYasaMsTA	sadyo-yajYa-saMsTA	f	sadyoyajYa-saMsTA	DONE	cpd1
 3	230947	sadyovarza	sadyo-varza	m	sadyo-varza	DONE	cpd1
 3	230948	sadyovarzaRa	sadyo-varzaRa	n	sadyo-varzaRa	DONE	cpd1
-3	230949	sadyovfD	sadyo-vfD	m:f:n		TODO	init:parent=sadyo
+3	230949	sadyovfD	sadyo-vfD	m:f:n	sadyo-vfD	DONE	cpd_verb:vfD<-VERB:V
 3	230950	sadyovfzwi	sadyo-vfzwi	f	sadyo-vfzwi	DONE	cpd1
 4	230952	sadyovfzwilakzaRa	sadyo-vfzwi-lakzaRa	n	sadyovfzwi-lakzaRa	DONE	cpd1
 3	230953	sadyovraRa	sadyo-vraRa	m	sadyo-vraRa	DONE	cpd1
@@ -193030,7 +193030,7 @@
 3	232376	saprahAsam	sa-prahAsam	ind	sa-prahAsa	DONE	cpd1:+m
 3	232377	saprARa	sa-prA@Ra	m:f:n	sa-prARa	DONE	cpd1
 3	232378	saprAya	sa-prA@ya	m:f:n	sa-prAya	DONE	cpd1
-3	232379	sapru	sa-pru	m:f:n		TODO	init:parent=sa
+3	232379	sapru	sa-pru	m:f:n	sa-pru	DONE	cpd_verb:pru<-VERB:V
 3	232380	saprema	sa-prema	m:f#A:n	sa-prema	DONE	cpd1
 3	232381	sapreman	sa-preman	m:f:n	sa-preman	DONE	cpd1
 3	232382	saprezya	sa-pre@zya	m:f:n	sa-prezya	DONE	cpd1
@@ -193541,7 +193541,7 @@
 3	232827	sabali	sa-bali	m:f:n	sa-bali	DONE	cpd1
 3B	232829	sabali	sa-bali	m	sabali	DONE	gender:m of sabali
 3	232830	sabahumAnam	sa-bahumAnam	ind	sa-bahumAna	DONE	cpd1:+m
-3	232831	sabAD	sa-bAD	m:f:n		TODO	init:parent=sa
+3	232831	sabAD	sa-bAD	m:f:n	sa-bAD	DONE	cpd_verb:bAD<-VERB:V
 3	232832	sabADa	sa-bADa	m:f:n	sa-bADa	DONE	cpd1
 3	232833	sabADas	sa-bADas	m:f:n		TODO	init:parent=sa
 3B	232834	sabADas	sa-bADas	ind	sabADas	DONE	gender:same of sabADas
@@ -198380,7 +198380,7 @@
 3B	238760	sarvavrata	sarva-vrata	m:f:n	sarvavrata	DONE	gender:m of sarvavrata
 4	238761	sarvavratodyApana	sarva-vra~to@dyApana	n	sarvavrata+udyApana	DONE	srs2
 4	238761.1	sarvavratodyApanaprayoga	sarva-vra~to@dyApana-prayoga	m	sarvavrata+udyApana-prayoga	DONE	srs2
-3	238762	sarvaSak	sarva-Sak	m:f:n		TODO	init:parent=sarva
+3	238762	sarvaSak	sarva-Sak	m:f:n	sarva-Sak	DONE	cpd_verb:Sak<-VERB:V
 3	238763	sarvaSakti	sarva-Sakti	f	sarva-Sakti	DONE	cpd1
 3C	238764.1	sarvaSaktyA	sarva-SaktyA	ind	sarvaSaktyA	DONE	inflected:case 4 of sarvaSakti
 3	238766	sarvaSaNkA	sarva-SaNkA	f	sarva-SaNkA	DONE	cpd1
@@ -199192,7 +199192,7 @@
 3	239609	savfttika	sa-vfttika	m:f:n	sa-vfttika	DONE	cpd1
 4	239609.1	savfttikatA	sa-vfttika-tA	f	savfttika-tA	DONE	wsfx:tA:w1237
 3	239610	savfdDika	sa-vfdDika	m:f:n	sa-vfdDi+ka	DONE	cpd1:+wsfx:ka
-3	239611	savfD	sa-vfD	m:f:n		TODO	init:parent=sa
+3	239611	savfD	sa-vfD	m:f:n	sa-vfD	DONE	cpd_verb:vfD<-VERB:V
 3	239613	savfzaRa	sa-vfzaRa	m:f#A:n	sa-vfzaRa	DONE	cpd1
 3	239615	savfzwika	sa-vfzwika	m:f:n	sa-vfzwi+ka	DONE	cpd1:+wsfx:ka
 3	239616	savega	sa-vega	m:f:n	sa-vega	DONE	cpd1
@@ -199621,7 +199621,7 @@
 3	240063	sahoBari	saho-Bari	m:f:n	saho-Bari	DONE	cpd1
 3	240064	sahorayizWIya	saho-rayizWIya	n	saho-rayizWa+Iya	DONE	cpd1:+wsfx:Iya
 3	240065	sahovan	saho-van	m:f:n	saho-van	DONE	cpd1
-3	240066	sahovfD	saho-vfD	m:f:n		TODO	init:parent=saho
+3	240066	sahovfD	saho-vfD	m:f:n	saho-vfD	DONE	cpd_verb:vfD<-VERB:V
 2	240067	sahya	sahya	m:f:n	sahya	DONE	noparts
 2B	240071	sahya	sahya	m	sahya	DONE	noparts
 2B	240074	sahya	sahya	m:n	sahya	DONE	noparts
@@ -200473,7 +200473,7 @@
 2	240963	sAkaM	sAkaM	ICF:sAkam		NTD	init
 3	240964	sAkaMyuj	sAkaM-yuj	m:f:n	sAkaM-yuj	DONE	cpd1
 3	240965	sAkaMvft	sAkaM-vft	m:f:n	sAkaM-vft	DONE	cpd1
-3	240966	sAkaMvfD	sAkaM-vfD	m:f:n		TODO	init:parent=sAkaM
+3	240966	sAkaMvfD	sAkaM-vfD	m:f:n	sAkaM-vfD	DONE	cpd_verb:vfD<-VERB:V
 3	240967	sAkaMgarBa	sAkaM-garBa	m:f:n	sAkaM-garBa	DONE	cpd1
 3	240968	sAkaMja	sAkaM-ja	m:f:n	sAkaM-ja	DONE	cpd1
 1	240969	sAkaruRqa	sAkaruRqa	NONE		NTD	init
@@ -204676,7 +204676,7 @@
 3	245958	sugevfD	suge-vfD	m:f:n		TODO	init:parent=suga
 1	245959	suga	su-ga	m:f:n	su-ga	DONE	pfx1:su
 2	245960	su	su	NONE		NTD	init
-3	245961	sugaR	su-gaR	m:f:n		TODO	init:parent=su
+3	245961	sugaR	su-gaR	m:f:n	su-gaR	DONE	cpd_verb:gaR<-VERB:V
 3	245962	sugaRa	su-gaRa	m:f:n	su-gaRa	DONE	cpd1
 3B	245963	sugaRa	su-gaRa	m	sugaRa	DONE	gender:m of sugaRa
 3B	245964	sugaRA	su-gaRA	f	sugaRA	DONE	gender:f of sugaRa
@@ -205057,7 +205057,7 @@
 3B	246439	sutuNga	su-tuNga	m	sutuNga	DONE	gender:m of sutuNga
 3	246442	sutumula	su-tumula	m:f#A:n	su-tumula	DONE	cpd1
 3	246443	sutuzwa	su-tuzwa	m:f:n	su-tuzwa	DONE	cpd1
-3	246444	sutus	su-tus	m:f:n		TODO	init:parent=su
+3	246444	sutus	su-tus	m:f:n	su-tus	DONE	cpd_verb:tus<-VERB:V
 3	246445	sutUlikA	su-tUlikA	f	su-tUlikA	DONE	cpd1
 3	246446	sutUlI	su-tUlI	f	su-tUlI	DONE	cpd1
 3	246447	sutfRa	su-tfRa	n	su-tfRa	DONE	cpd1
@@ -205182,7 +205182,7 @@
 4	246626	sudArumUla	su-dAru-mUla	m	sudAru-mUla	DONE	cpd1
 3	246627	sudAruRa	su-dAruRa	m:f#A:n	su-dAruRa	DONE	cpd1
 3	246628	sudAvan	su-dAvan	m:f:n	su-dAvan	DONE	cpd1
-3	246629	sudAs	su-dAs	m:f:n		TODO	init:parent=su
+3	246629	sudAs	su-dAs	m:f:n	su-dAs	DONE	cpd_verb:dAs<-VERB:V
 3B	246630	sudAs	su-dAs	m	sudAs	DONE	gender:m of sudAs
 3	246631	sudAsa	su-dAsa	m	su-dAsa	DONE	cpd1
 3	246638	suditi	su-diti	m:f:n	su-diti	DONE	cpd1
@@ -205731,7 +205731,7 @@
 3	247340	supattrita	su-pattrita	m:f:n	su-pattrita	DONE	cpd1
 3	247341	supattrin	su-pattrin	m:f:n	su-pattrin	DONE	cpd1
 3	247342	supatnI	su-patnI	f	su-patnI	DONE	cpd1
-3	247343	supaT	su-paT	m		TODO	init:parent=su
+3	247343	supaT	su-paT	m	su-paT	DONE	cpd_verb:paT<-VERB:V
 3	247344	supaTa	su-paTa	m:n	su-paTa	DONE	cpd1
 3B	247346	supaTa	su-paTa	m:f:n	supaTa	DONE	gender:m of supaTa
 3B	247347	supaTa	su-paTa	m	supaTa	DONE	gender:m of supaTa
@@ -205870,7 +205870,7 @@
 3	247529	supippala	su-pippala	m:f#A:n	su-pippala	DONE	cpd1
 3	247530	supiS	su-piS	m:f:n	su-piS	DONE	cpd1
 3	247531	supizwa	su-pizwa	m	su-pizwa	DONE	cpd1
-3	247533	supis	su-pis	m:f:n		TODO	init:parent=su
+3	247533	supis	su-pis	m:f:n	su-pis	DONE	cpd_verb:pis<-VERB:V
 3	247534	supihitavat	su-pihita-vat	m:f:n	su-pihita-vat	DONE	cpd3
 3	247535	supIqana	su-pIqana	n	su-pIqana	DONE	cpd1
 3	247536	supIqita	su-pIqita	m:f:n	su-pIqita	DONE	cpd1
@@ -206973,7 +206973,7 @@
 3B	248920	suvarman	su-varman	m	suvarman	DONE	gender:m of suvarman
 3	248921	suvarza	su-varza	m:f#A:n	su-varza	DONE	cpd1
 3B	248922	suvarza	su-varza	m	suvarza	DONE	gender:m of suvarza
-3	248924	suvalg	su-valg	m:f:n		TODO	init:parent=su
+3	248924	suvalg	su-valg	m:f:n	su-valg	DONE	cpd_verb:valg<-VERB:V
 3	248925	suvallarI	su-vallarI	f	su-vallarI	DONE	cpd1
 3	248926	suvalli	su-valli	f	su-valli	DONE	cpd1
 3B	248927	suvallI	su-vallI	f	su-vallI	DONE	pfx1:su
@@ -207172,7 +207172,7 @@
 3	249182	suvftti	su-vftti	f	su-vftti	DONE	cpd1
 3	249184	suvfdDa	su-vfdDa	m:f:n	su-vfdDa	DONE	cpd1
 3B	249185	suvfdDa	su-vfdDa	m	suvfdDa	DONE	gender:m of suvfdDa
-3	249186	suvfD	su-vfD	m:f:n		TODO	init:parent=su
+3	249186	suvfD	su-vfD	m:f:n	su-vfD	DONE	cpd_verb:vfD<-VERB:V
 3	249187	suvfDa	su-vfDa	m:f:n		TODO	init:parent=su
 3	249188	suvfSc	su-vfSc	m:f:n		TODO	init:parent=su
 3	249189	suvfzaBa	su-vfzaBa	m	su-vfzaBa	DONE	cpd1

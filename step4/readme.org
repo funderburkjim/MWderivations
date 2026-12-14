@@ -433,16 +433,16 @@ other side is an attested headword -- no further guessing.
   12 DONE cpd_hub   (TODO 5667 -> 5655)
 todo_report.py classifies what still blocks the remaining TODO records.
 
-* TODO analysis, 13-12-2026 (5604 left)
+* TODO analysis, 13-12-2026 (5565 left)
 The buckets from todo_report.py, and what each one needs:
  1590 tail_absent            the second part is no headword at all
  1071 no_parent              no parent record was identified
   883 hub_no_parent_match    a hub boundary exists, the parent is inside it
   824 parent_not_substantive the parent is a VERB/ICF/SEE record
   522 hub_tail_unresolved    parent resolves at the hub, the rest does not
-  497 stem_variant           parent is not a prefix (agni vs agnI-)
+  494 stem_variant           parent is not a prefix (agni vs agnI-)
   179 boundary_mismatch      parent is a prefix, boundary misplaced (aMhas/aMhasas)
-   38 tail_verb_only         the second part exists only as a VERB record
+    2 tail_verb_only         the second part exists only as a non-root VERB record
 Interventions measured against this taxonomy (all on the same oracle):
  - hub boundary, strict rule (cpd_hub)                    12 rows  SHIPPED
  - inflected second part, restricted endings (cpd_infl)   51 rows  SHIPPED
@@ -450,6 +450,7 @@ Interventions measured against this taxonomy (all on the same oracle):
    'sti' -> 'stAt') are false positives; only endings whose stem shape is
    unambiguous are tried (see inflected_endings), and every hit is still
    confirmed by inflected_form().
+ - verbal second part, root category only (cpd_verb)      39 rows  SHIPPED
  - sandhi-engine parent match at the boundary (ScharfSandhi) 23 rows, but 0
    of them have a resolvable second part -- not worth a step
 Each remaining row needs a linguistic decision, not more code: the code has
@@ -469,6 +470,19 @@ them differently (akAla-hIna vs akAla-hInam).
   51 DONE cpd_infl   (TODO 5655 -> 5604)
 The case in the note is inflected_form()'s label; for a few records the stem
 is right but the label is not (putrO is a nominative, not a locative).
+
+* analysis: cpd_verb (2026)
+Runs after cpd_infl, as the last step of the per-record chain.
+The second part of the compound is a verbal record -- a root with a kft
+suffix.  substantiveP() keeps VERB records out of hwcpd_dict, so they are
+looked up in verbdict instead:
+  AhutIvfD   vfD   bearing oblations
+  GftaScyut  Scyut fallen from the hand
+  tamovfD    vfD   tamas (tamo-) + vfD
+Only the standard root category (VERB:V) is accepted; VERB:K and VERB:N were
+left out (nir-Asu, prA-vareya looked wrong).  The note records the verb lex,
+so a reviewer can filter the family.
+  39 DONE cpd_verb   (TODO 5604 -> 5565)
 
 * -------------------------------
 * analysis: test
