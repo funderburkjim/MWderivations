@@ -441,46 +441,41 @@ same resolvers as cpd_verb/cpd_infl), recorded in the note as
 cpd_hub:verb / cpd_hub:infl -- 6 and 17 of the 35.
 todo_report.py classifies what still blocks the remaining TODO records.
 
-* TODO analysis, 13-12-2026 (5475 left)
-The buckets from todo_report.py, and what each one needs:
+* TODO analysis, 14-12-2026 (5475 left)
+Buckets from todo_report.py:
  1590 tail_absent            the second part is no headword at all
  1071 no_parent              no parent record was identified
   870 hub_no_parent_match    a hub boundary exists, the parent is inside it
   812 parent_not_substantive the parent is a VERB/ICF/SEE record
   499 hub_tail_unresolved    parent resolves at the hub, the rest does not
-  494 stem_variant           parent is not a prefix (agni vs agnI-)
+  452 stem_variant           parent is not a prefix (agni vs agnI-)
   179 boundary_mismatch      parent is a prefix, boundary misplaced (aMhas/aMhasas)
     2 tail_verb_only         the second part exists only as a non-root VERB record
-Interventions measured against this taxonomy (all on the same oracle):
- - hub boundary, strict rule (cpd_hub)                    12 rows  SHIPPED
- - inflected second part, restricted endings (cpd_infl)   51 rows  SHIPPED
-   inflected_form() alone gives 74 raw hits, but its loose rules (e.g.
-   'sti' -> 'stAt') are false positives; only endings whose stem shape is
-   unambiguous are tried (see inflected_endings), and every hit is still
-   confirmed by inflected_form().
- - verbal second part, root category only (cpd_verb)      39 rows  SHIPPED
- - sandhi-engine parent match at the boundary (ScharfSandhi) 23 rows, but 0
-   of them have a resolvable second part -- not worth a step
- - verbal parent by prefix (parent_not_substantive): pfx1_main(), the prefix
-   logic that ignores the parent entirely, resolves 0 of them.  Matching the
-   first member against the root by prefix gives 91 rows where the member
-   merely starts with the root, 32 with a lengthened final vowel, 24 where the
-   root starts with the member -- none of those is a compound relation, so
-   none was shipped.
- - verbal parent by Whitney derivative (cpd_rootderiv)     12 rows  SHIPPED
-   deriv.txt links a root to its verbal derivatives, so kama-dyU (parent kam)
-   is attestable rather than a string coincidence.  Only 12 of the bucket.
- - sandhi-engine parent match, re-measured after cpd_infl/cpd_verb
-   enriched the second-part resolvers                     1 row -- not a step
-boundary_mismatch (179) was measured next: the parent is a prefix but the
-boundary falls elsewhere.  There is no dominant family -- the extension of the
-first member beyond the parent is ka 7, i 7, AM 6, as 5, t 4, rI 4, s 4, aH 3,
-Am 3, r 3, n 3, aM 3, kI 3, la 3, ... and 76 rows match none of them with a
-resolvable second part.  Each extension is its own morphological rule (genitive
-plural of a consonant stem, neuter -t before a consonant, denominal -rI, ...)
-worth 3-9 rows.  Not shipped as one heuristic.
+Shipped against this pool (5667 -> 5475 = 192 rows, each verified as
+TODO -> DONE with no other record changed):
+ - cpd_hub         41   hub boundary: exact parent 12, sandhi parent 6,
+                        inflected second part 17, verbal second part 6
+ - cpd_infl        51   second part is an inflected case form of a headword
+ - cpd_verb        39   second part is a VERB:V record (-vfD)
+ - cpd_rootderiv   12   first part is a Whitney derivative of the parent root
+ - cpd_longvowel   49   first part is the parent with a lengthened final vowel
+Measured and NOT shipped (same oracle, so a future session need not redo them):
+ - sandhi-engine parent match at the boundary: 23 parent matches, 0 with a
+   resolvable second part (1 after cpd_infl/cpd_verb).
+ - verbal parent by prefix: 91 rows where the member merely starts with the
+   root, 32 with a lengthened vowel, 24 where the root starts with the member;
+   pfx1_main() resolves 0 of the 824.  None is a compound relation.
+ - parent spanning the hub boundary: 14 rows (dar~man, parent darma) -- the
+   split is right, the parent relation is coincidental.
+ - inflected_form() without an ending restriction: 74 raw hits, part of them
+   false positives ('stAt' as an ablative of 'sti').
+ - boundary_mismatch extensions: 15 small families (ka 7, i 7, AM 6, as 5,
+   t 4, rI 4, ...), each its own morphological rule worth 3-9 rows; 76 rows
+   match none of them with a resolvable second part.
+ - no_parent: a parenta (H xB/xC sibling) exists for only 103 of the 1071, and
+   2 of those resolve; 968 have neither parent nor parenta.
 Each remaining row needs a linguistic decision, not more code: the code has
-no cheap win left in this pool.
+no cheap win left in this pool.  The morphological design is H8948.
 
 * analysis: cpd_infl (2026)
 Runs after cpd_hub, as the last step of the per-record chain.
