@@ -8,7 +8,17 @@ step4  Revise H-codes to help with analysis.
  To see what still blocks the remaining TODO records:
    python3 todo_report.py -n 3
  The data-preparation scripts (normkey2.py, mw_extract.py, merge.py,
- all_revise.py) still require Python 2.
+ all_revise.py, init_icf.py) also run under Python 3 now; redo.sh uses
+ python3.  Verification for the port, 14-12-2026:
+   init_icf.py   byte-identical to auxiliary/icf.txt
+   all_revise.py byte-identical to all.txt
+   merge.py      byte-identical to all.txt (after all_revise), and its log
+                 matches except for path names and the order of UNUSED lines
+   mw_extract.py mechanical diff only -- NOT oracle-verified: it needs the
+   normkey2.py   2016 vintage of mwxml/mw.xml, which is not on this machine
+                 (the local copies yield 238933 / 239171 / 187745 records
+                 written, the committed file has 202644)
+ step3/ still has its own Python 2 copies.
 
 
 * lexnorm-all.txt - referenced from MWlexnorm/step1b/

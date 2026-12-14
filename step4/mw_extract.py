@@ -31,9 +31,9 @@ def init_mw(filein):
   m = re.search(r'^<H([^>]*?)>.*?<key1>(.*?)</key1>.*?<key2>(.*?)</key2>.*?<L[^>]*?>(.*?)</L>',x)
   if not m:
    nmiss=nmiss+1
-   print "MW SKIP:",x.encode('utf-8')
+   print("MW SKIP:",x.encode('utf-8'))
    if nmiss>10:
-    print "MW skipping too many. ERROR"
+    print("MW skipping too many. ERROR")
     exit(1)
    continue
   H = m.group(1)
@@ -46,7 +46,7 @@ def init_mw(filein):
     continue
    else:
     # print warning, and keep this record
-    print "WARNING: %s,%s,%s has different key1 than previous:%s" %(H,key1,L,prevkey1)
+    print("WARNING: %s,%s,%s has different key1 than previous:%s" %(H,key1,L,prevkey1))
   elif re.search('<lex type="inh">',x):
    continue # skip these inherited, even if not "<HxA"
   elif H.endswith('B') and (key1 == prevkey1): # ignore these
@@ -69,7 +69,7 @@ def init_mw(filein):
   rec = Mwrec(H,L,key1,key2,code)
   recs.append(rec)
  f.close()
- print nin,"records read from",filein
+ print(nin,"records read from",filein)
  return recs
 
 if __name__ == "__main__":
@@ -82,4 +82,4 @@ if __name__ == "__main__":
   out = '\t'.join(outar)
   fout.write('%s\n' % out)
  fout.close()
- print len(mwrecs),"records written to",fileout
+ print(len(mwrecs),"records written to",fileout)

@@ -19,7 +19,7 @@ class Lexdata(object):
 def init_lexdata(filein):
  with codecs.open(filein,"r","utf-8") as f:
   recs = [Lexdata(x) for x in f if (not x.startswith(';'))]
- print len(recs),"Lexdata records read from",filein
+ print(len(recs),"Lexdata records read from",filein)
  d = {}
  for rec in recs:
   d[rec.L] = rec
@@ -32,7 +32,7 @@ if __name__ == "__main__":
   fileout = filein1
  else:
   fileout = sys.argv[3]
- print "writing output to",fileout
+ print("writing output to",fileout)
  (recs,d) = init_lexdata(filein1)
  (recsadj,dadj) = init_lexdata(filein2)
  fout = codecs.open(fileout,"w","utf-8")
@@ -45,6 +45,6 @@ if __name__ == "__main__":
    rec = recadj
   fout.write('%s\n' % rec)
  fout.close()
- print len(recs),"records written to",fileout
- print nadj,"of these records adjusted from",filein2
+ print(len(recs),"records written to",fileout)
+ print(nadj,"of these records adjusted from",filein2)
  
