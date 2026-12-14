@@ -18,7 +18,7 @@ class Pfxverb(object):
 def init_pfxverb(filein):
  with codecs.open(filein,"r","utf-8") as f:
   recs = [Pfxverb(x) for x in f]
- print len(recs),"records read from",filein
+ print(len(recs),"records read from",filein)
  return recs
 
 class Deriv(object):
@@ -58,7 +58,7 @@ def pseudo_prefix_sandhi(prec,drec,deriv,sandhi):
 def init_deriv(filein):
  with codecs.open(filein,"r","utf-8") as f:
   recs = [Deriv(x) for x in f]
- print len(recs),"records read from",filein
+ print(len(recs),"records read from",filein)
  return recs
 
 if __name__ == "__main__":

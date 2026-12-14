@@ -19,7 +19,7 @@ class Lexdata(object):
 def init_lexdata(filein):
  with codecs.open(filein,"r","utf-8") as f:
   recs = [Lexdata(x) for x in f]
- print len(recs),"Lexdata records read from",filein
+ print(len(recs),"Lexdata records read from",filein)
  return recs
 
 def init_hwdict(hwrecs):
@@ -77,7 +77,7 @@ def init_mw(filein):
   d[L]=H
   n=n+1
  f.close()
- print n,"records from",filein
+ print(n,"records from",filein)
  return d
 
 if __name__ == "__main__":
@@ -97,10 +97,10 @@ if __name__ == "__main__":
    H = mwdict[rec.L]
   else:
    H = '?'
-   print "L not found in mw:",rec.L,rec.key1
+   print("L not found in mw:",rec.L,rec.key1)
   outarr = [H,rec.L,rec.key1,key2adj,rec.lex]
   out = '\t'.join(outarr)
   fout.write("%s\n" % out)
   
  fout.close()
- print len(recs),"records processed from",filein2
+ print(len(recs),"records processed from",filein2)

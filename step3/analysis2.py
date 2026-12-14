@@ -40,15 +40,15 @@ class Analysis(object):
   elif (option != 'init') and (nparts == 8):
    pass
   else:
-   print "Analysis ERROR. %s and %s inconsistent" %(option,nparts)
-   print "line=",line.encode('utf-8')
+   print("Analysis ERROR. %s and %s inconsistent" %(option,nparts))
+   print("line=",line.encode('utf-8'))
    exit(1)
   (self.H,self.L,self.key1,self.key2,self.lex) = parts[0:5]
   # use self.lex to get self.type (type of record)
   m = re.search(r'^(m|f|n|ind|LEXID|INFLECTID|LOAN|NONE|VERB|ICF|SEE)',self.lex)
   if not m:
-   print "Analysis. UNEXPECTED lex:",self.lex.encode('utf-8')
-   print "  line=",line.encode('utf-8')
+   print("Analysis. UNEXPECTED lex:",self.lex.encode('utf-8'))
+   print("  line=",line.encode('utf-8'))
    exit(1)
   code=m.group(1)
   if code in ('m','f','n','ind'):
@@ -67,9 +67,9 @@ class Analysis(object):
   elif nparts == 8:
    (self.analysis,self.status,self.note) = parts[5:]
   else:
-   print "Analysis, INTERNAL ERROR:",nparts
-   print "Should be either 5 or 8 tab-delimited parts"
-   print "line=",line.encode('utf-8')
+   print("Analysis, INTERNAL ERROR:",nparts)
+   print("Should be either 5 or 8 tab-delimited parts")
+   print("line=",line.encode('utf-8'))
    exit(1)
   self.parent = None  # determined by init_parents. 
   self.parenta = None # determined by init_parentsa.
@@ -93,7 +93,7 @@ class Analysis(object):
 def init_analysis(filein,option):
  with codecs.open(filein,"r","utf-8") as f:
   recs = [Analysis(x,option) for x in f]
- print len(recs),"records read from",filein
+ print(len(recs),"records read from",filein)
  return recs
 
 def init_parents(recs):
@@ -116,7 +116,7 @@ def init_parents(recs):
   rec.parent = parentRec
   if h!= -1:
    parentHdata[h]=rec
-   for i in xrange(h+1,4):
+   for i in range(h+1,4):
     parentHdata[i] = None
 
 def init_parentsa(recs):
@@ -124,7 +124,7 @@ def init_parentsa(recs):
      parent may be None.  If rec.H is x[ABC], then this
      parent is the previous rec0 with rec0.H==x
  """
- for irec in xrange(0,len(recs)):
+ for irec in range(0,len(recs)):
   rec=recs[irec]
   #if rec.status != 'TODO':
   # continue
@@ -202,7 +202,7 @@ class Whitney_sfx(object):
 def init_Whitney_sfx(filein):
  with codecs.open(filein,"r","utf-8") as f:
   recs = [Whitney_sfx(x) for x in f if (not x.startswith(';'))]
- print len(recs),"records read from",filein
+ print(len(recs),"records read from",filein)
  return recs
 
 class Whitney_deriv(object):
@@ -220,7 +220,7 @@ class Whitney_deriv(object):
 def init_Whitney_deriv(filein):
  with codecs.open(filein,"r","utf-8") as f:
   recs = [Whitney_deriv(x) for x in f if (not x.startswith(';'))]
- print len(recs),"records read from",filein
+ print(len(recs),"records read from",filein)
  return recs
 
 def gender_form(key1,lex):
@@ -384,7 +384,7 @@ def analysis2_cpd3(rec):
   parts = re.split(r'-',rec.key2)
   nparts = len(parts)
   parentKey = parentRec.key1
-  for ipart in xrange(1,nparts):
+  for ipart in range(1,nparts):
    firstpart = ''.join(parts[0:ipart])   
    firstpart = re.sub(r'[~@-]','',firstpart)
    #if (firstpart != parentKey):
@@ -432,7 +432,7 @@ def analysis2_cpd4(rec):
    return
   parts = re.split(r'-',rec.key2)
   okparts=[]
-  for ipart in xrange(0,len(parts)):
+  for ipart in range(0,len(parts)):
    part = parts[ipart]
    part = re.sub('~@','',part)
    if part not in drec:
@@ -453,7 +453,7 @@ def previous_analysis2_cpd1(rec):
   parentKey = parentRec.key1
   parts = re.split(r'-',rec.key2)
   nparts = len(parts)
-  for ipart in xrange(1,nparts):
+  for ipart in range(1,nparts):
    firstpart = ''.join(parts[0:ipart])
    lastpart = ''.join(parts[ipart:])
    firstpart = re.sub(r'[~@-]','',firstpart)
@@ -505,7 +505,7 @@ def analysis2_cpd1(rec):
  # There may be more than 1 such point:
  #   viDu-M-tuda  parent = viDu.
  firstparts=[]
- for ipart in xrange(1,nparts):
+ for ipart in range(1,nparts):
   firstpart = ''.join(parts[0:ipart])
   lastpart = ''.join(parts[ipart:])
   firstpart = re.sub(r'[~@-]','',firstpart)
@@ -568,7 +568,7 @@ def analysis2_cpd1a(rec):
   parentkey1=parentRec.key1
   parts = re.split(r'-',rec.key2)
   nparts = len(parts)
-  for ipart in xrange(1,nparts):
+  for ipart in range(1,nparts):
    firstpart = ''.join(parts[0:ipart])
    lastpart = ''.join(parts[ipart:])
    firstpart = re.sub(r'[~@-]','',firstpart)
@@ -636,7 +636,7 @@ def floating_srs(key2):
   firstpart0 = firstpart[0:-1] # all but last character, which is the sandhi
   c0 = firstpart[-1] # last character
   if c0 not in presandhi_hash:
-   print "DBG: floating_srs anomaly",c0,key2
+   print("DBG: floating_srs anomaly",c0,key2)
    return None
   presandhi = presandhi_hash[c0]
   srsparts=[]
@@ -657,7 +657,7 @@ def previ_floating_compounds(lastpart,allowOne=False):
  lastanswers=[]
  lparts = re.split(r'-',lastpart)
  lpartitions = partition(lparts)
- for ipartition in xrange(0,len(lpartitions)):
+ for ipartition in range(0,len(lpartitions)):
   if (ipartition == 0) and (not allowOne):
    continue
   lpartition = lpartitions[ipartition]
@@ -682,7 +682,7 @@ def floating_compounds(lastpart,allowOne=False):
  lpartitions0 = partition(lparts)
  # sort this way so lpartitions[0] == lparts
  lpartitions = sorted(lpartitions0,key=lambda p: len(p), reverse=True)
- for ipartition in xrange(0,len(lpartitions)):
+ for ipartition in range(0,len(lpartitions)):
   lpartition = lpartitions[ipartition]
   if (len(lpartition) == 1) and (not allowOne):
    continue
@@ -740,7 +740,7 @@ def analysis2_srs2(rec):
   return
  # There may be more than one '@' part. Get the one matching parent
  ipart=None
- for i in xrange(1,len(parts)):
+ for i in range(1,len(parts)):
   part = ''.join(parts[0:i])
   part = re.sub(r'[~-]','',part)
   if part[0:-1]==parentRec.key1[0:-1]:
@@ -785,7 +785,7 @@ def analysis2_srs2(rec):
   """
   lparts = re.split(r'-',lastpart)
   lpartitions = partition(lparts)
-  for ipartition in xrange(0,len(lpartitions)):
+  for ipartition in range(0,len(lpartitions)):
    lpartition = lpartitions[ipartition]
    subwords=[''.join(subseq) for subseq in lpartition]
    okwords = [subword for subword in subwords if subword in drec]
@@ -1052,7 +1052,7 @@ def analyze_rec_removesfx(recorig,wrecs,zipped,unimplemented):
  suffixes = [sfx for sfx in Whitney_sfx.d if key1.endswith(sfx)]
  if len(suffixes) != 1:
   if len(suffixes) > 1:  # currently never happens (Feb 9, 2016)
-   print "DBG: removesfx:",key1,suffixes
+   print("DBG: removesfx:",key1,suffixes)
   return
  sfx = suffixes[0]
  key1 = re.sub("%s$"%sfx,'',key1)
@@ -1173,19 +1173,19 @@ def analysis_all(recs):
  for option in options:
   fcnname = "analysis2_%s" % option
   if option in unimplemented:
-   print option,"not yet implemented"
+   print(option,"not yet implemented")
    functions.append(None)
    continue
   try:
    functions.append(localdict[fcnname])
   except:
-   print "analysis_all. Unknown option:",option, fcnname
+   print("analysis_all. Unknown option:",option, fcnname)
    exit(1)
 
  wrecs = init_Whitney_sfx('auxiliary/wsfx.txt')
  wderivs = init_Whitney_deriv('auxiliary/pfxderiv.txt')
 
- zipped = zip(options,functions)
+ zipped = list(zip(options,functions))
  for rec in recs:
   if rec.status != 'TODO': # only try analyis of those marked 'TODO'
    continue
@@ -1232,10 +1232,10 @@ if __name__ == "__main__":
   if option == 'all':
    analysis_all(recs)
   else:
-   print "option must be 'all'"
+   print("option must be 'all'")
    exit(1)
  if option.startswith('test'):
-  print fileout,"not changed for option=",option
+  print(fileout,"not changed for option=",option)
   exit(0)
 
  fout = codecs.open(fileout,"w","utf-8")
@@ -1251,6 +1251,6 @@ if __name__ == "__main__":
   note = re.sub(r'[?]$','',note)
   x = "%4s %s" %(rec.status,note)
   c[x]+=1
- #for x,n in c.iteritems():
+ #for x,n in c.items():
  for x in sorted(c.keys()):
-  print "%6d %s" %(c[x],x)
+  print("%6d %s" %(c[x],x))

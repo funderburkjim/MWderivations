@@ -24,7 +24,7 @@ class Lexdata(object):
 def init_lexdata(filein):
  with codecs.open(filein,"r","utf-8") as f:
   recs = [Lexdata(x) for x in f]
- print len(recs),"Lexdata records read from",filein
+ print(len(recs),"Lexdata records read from",filein)
  d = {}
  for rec in recs:
   d[rec.L] = rec
@@ -50,7 +50,7 @@ def init_mw(filein):
  with codecs.open(filein,"r","utf-8") as f:
   recs=[Mwrec(line) for line in f]
 
- print len(recs),"records from",filein
+ print(len(recs),"records from",filein)
  return recs
 
 class Verb(object):
@@ -66,7 +66,7 @@ class Verb(object):
 def init_verb(filein):
  with codecs.open(filein,"r","utf-8") as f:
   recs = [Verb(x) for x in f]
- print len(recs),"records read from",filein
+ print(len(recs),"records read from",filein)
  d = {}
  for rec in recs:
   d[rec.L] = rec
@@ -78,7 +78,7 @@ class Icf(Lexdata):
 def init_icf(filein):
  with codecs.open(filein,"r","utf-8") as f:
   recs = [Icf(x) for x in f]
- print len(recs),"records read from",filein
+ print(len(recs),"records read from",filein)
  d = {}
  for rec in recs:
   d[rec.L] = rec
@@ -121,19 +121,19 @@ if __name__ == "__main__":
   rec = dlex[L]
   if not rec.used:
    x = rec.line
-   print filein2,"UNUSED:",x.encode('utf-8')
+   print(filein2,"UNUSED:",x.encode('utf-8'))
 
  filein3 = re.sub(r'auxiliary/','',filein3)
  for L in dverb.keys():
   rec = dverb[L]
   if not rec.used:
    x = rec.line
-   print filein3,"UNUSED:",x.encode('utf-8')
+   print(filein3,"UNUSED:",x.encode('utf-8'))
 
  filein4 = re.sub(r'auxiliary/','',filein4)
  for L in dicf.keys():
   rec = dicf[L]
   if not rec.used:
    x = rec.line
-   print filein4,"UNUSED:",x.encode('utf-8')
+   print(filein4,"UNUSED:",x.encode('utf-8'))
 

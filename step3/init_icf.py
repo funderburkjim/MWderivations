@@ -131,13 +131,13 @@ class Icf(object):
   # additional adjustment
   refkey = adjust_refkey(self.key1,refkey)
   if not re.search(r'~?[a-zA-Z-]+$',refkey):
-   print "ICF: WARNING (%s), line=%s" %(refkey0,line)
+   print("ICF: WARNING (%s), line=%s" %(refkey0,line))
   self.code = "ICF:%s" % refkey
 
 def init_icf(filein):
  with codecs.open(filein,"r","utf-8") as f:
   recs = [Icf(x) for x in f if re.search('\tOK ',x)]
- print len(recs),"records read from",filein
+ print(len(recs),"records read from",filein)
  return recs
 
 if __name__ == "__main__":

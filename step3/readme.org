@@ -415,5 +415,21 @@ example: [x,y,z,w] -> [[xyzw], [x,yzw], [x,y,zw], [x,y,z,w],[x,yz,w],
 * pfxderiv.txt
 In auxiliary directory, (see readme.txt therein).
 python pfxderiv.py deriv.txt verb-prep4-gati2-complete.out pfxderiv.txt
+* -------------------------------
+* Python 3 (14-12-2026)
+The live scripts of this stage run under Python 3 now (analysis2.py,
+scharfsandhi.py, partition.py, init_icf.py, merge.py, mw_extract.py,
+normkey2.py, auxiliary/pfxderiv.py) and redo.sh calls python3.  The py2-era
+.pyc files next to them are inert and were left in place; old/ and unused/
+were not touched.
+Verified on real data:
+  analysis2.py  byte-identical to analysis2.txt (220248 records, 9095 TODO)
+  init_icf.py   byte-identical to auxiliary/icf.txt
+  merge.py      byte-identical to all.txt
+  mw_extract.py and normkey2.py are a mechanical diff only: they need the
+  2016 vintage of mwxml/mw.xml, which is not on this machine.
+analysis2.py needed the same one-line semantic fix as step4: in analysis_all,
+  zipped = list(zip(options,functions))
+(py2 zip returned a reusable list, py3 returns a one-shot iterator).
 * The End
 
