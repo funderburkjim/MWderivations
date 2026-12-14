@@ -6,18 +6,30 @@
 """
 import sys,re,codecs
 
+# --- Precompiled patterns (per-record loops; string patterns re-resolve the re cache per call)
+SUB_T = re.compile(r'~')
+AK_DASHES = re.compile(r'-+')
+AK_SR = re.compile(r'<sr1?/>')      # <sr/>, <sr1/>
+AK_SRS = re.compile(r'<srs1?/>')    # <srs/>, <srs1/>
+AK_SHORTLONG = re.compile(r'<shortlong/>')
+AK_ROOT = re.compile(r'</?root>')   # <root>, </root>
+AK_ACCENTS = re.compile(r'[/\^]')
+AK_TILDE = re.compile(r'-?~-?')     # leave ~, but remove neighboring '-'
+SUB_BRACKETH = re.compile(r'[<>H]')
+
+
 class Lexdata(object):
  def __init__(self,line):
   line = line.rstrip('\r\n')
   self.line = line
-  (self.H,self.L,self.key1,self.key2,self.lex) = re.split('\t',line)
+  (self.H,self.L,self.key1,self.key2,self.lex) = line.split('\t')
   self.used=False # for later use
  def __repr__(self):
   vals = (self.H,self.L,self.key1,self.key2,self.lex)
   return '\t'.join(vals)
 
 def init_lexdata(filein):
- with codecs.open(filein,"r","utf-8") as f:
+ with open(filein,encoding="utf-8",newline='') as f:
   recs = [Lexdata(x) for x in f if (not x.startswith(';'))]
  print(len(recs),"Lexdata records read from",filein)
  d = {}
@@ -35,7 +47,7 @@ if __name__ == "__main__":
  print("writing output to",fileout)
  (recs,d) = init_lexdata(filein1)
  (recsadj,dadj) = init_lexdata(filein2)
- fout = codecs.open(fileout,"w","utf-8")
+ fout = open(fileout,"w",encoding="utf-8",newline='')
  nadj = 0
  for rec in recs:
   L = rec.L

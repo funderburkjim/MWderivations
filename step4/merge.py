@@ -10,19 +10,31 @@
 
 
 """
-import codecs,re,sys
+import re,sys
 from collections import Counter
+
+# --- Precompiled patterns (per-record loops; string patterns re-resolve the re cache per call)
+SUB_T = re.compile(r'~')
+AK_DASHES = re.compile(r'-+')
+AK_SR = re.compile(r'<sr1?/>')      # <sr/>, <sr1/>
+AK_SRS = re.compile(r'<srs1?/>')    # <srs/>, <srs1/>
+AK_SHORTLONG = re.compile(r'<shortlong/>')
+AK_ROOT = re.compile(r'</?root>')   # <root>, </root>
+AK_ACCENTS = re.compile(r'[/\^]')
+AK_TILDE = re.compile(r'-?~-?')     # leave ~, but remove neighboring '-'
+SUB_BRACKETH = re.compile(r'[<>H]')
+
 
 
 class Lexdata(object):
  def __init__(self,line):
   line = line.rstrip('\r\n')
   self.line = line
-  (self.H,self.L,self.key1,self.key2,self.lex) = re.split('\t',line)
+  (self.H,self.L,self.key1,self.key2,self.lex) = line.split('\t')
   self.used=False # for later use
 
 def init_lexdata(filein):
- with codecs.open(filein,"r","utf-8") as f:
+ with open(filein,encoding="utf-8",newline='') as f:
   recs = [Lexdata(x) for x in f]
  print(len(recs),"Lexdata records read from",filein)
  d = {}
@@ -31,23 +43,23 @@ def init_lexdata(filein):
  return d
 
 def adjust_key2(x):
- x = re.sub(r'-+','-',x)
- x = re.sub(r'<sr1?/>','~',x) # <sr/>, <sr1/>
- x = re.sub(r'<srs1?/>','@',x) # <srs/>, <srs1/>
- x = re.sub(r'<shortlong/>','',x)
- x = re.sub(r'</?root>','',x) # <root>, </root>
- x = re.sub(r'[/\^]','',x) # accents
- #x = re.sub(r'~','',x)  # remove entirely. This is done for step1/all.txt
- x = re.sub(r'-?~-?','~',x)  # leave ~, but remove neighboring '-'
+ x = AK_DASHES.sub('-',x)
+ x = AK_SR.sub('~',x)
+ x = AK_SRS.sub('@',x)
+ x = AK_SHORTLONG.sub('',x)
+ x = AK_ROOT.sub('',x)
+ x = AK_ACCENTS.sub('',x)
+ #x = SUB_T.sub('',x)
+ x = AK_TILDE.sub('~',x)
  return x
 
 class Mwrec(object):
  def __init__(self,line):
   line = line.rstrip('\r\n')
-  (self.H,self.L,self.key1,self.key2,self.lex) = re.split('\t',line)
+  (self.H,self.L,self.key1,self.key2,self.lex) = line.split('\t')
 
 def init_mw(filein):
- with codecs.open(filein,"r","utf-8") as f:
+ with open(filein,encoding="utf-8",newline='') as f:
   recs=[Mwrec(line) for line in f]
 
  print(len(recs),"records from",filein)
@@ -57,14 +69,14 @@ class Verb(object):
  def __init__(self,line):
   line = line.rstrip('\r\n')
   self.line = line
-  (self.key1,self.L,H,code,dummy,self.info) = re.split(':',line)
+  (self.key1,self.L,H,code,dummy,self.info) = line.split(':')
   self.key2 = self.key1
-  self.H = re.sub(r'[<>H]','',H)  # H is like <H1>. Simplify to '1'
+  self.H = SUB_BRACKETH.sub('',H)  # H is like <H1>. Simplify to '1'
   self.lex= "VERB:%s" % code
   self.used=False # for later analysis
 
 def init_verb(filein):
- with codecs.open(filein,"r","utf-8") as f:
+ with open(filein,encoding="utf-8",newline='') as f:
   recs = [Verb(x) for x in f]
  print(len(recs),"records read from",filein)
  d = {}
@@ -76,7 +88,7 @@ class Icf(Lexdata):
  pass
 
 def init_icf(filein):
- with codecs.open(filein,"r","utf-8") as f:
+ with open(filein,encoding="utf-8",newline='') as f:
   recs = [Icf(x) for x in f]
  print(len(recs),"records read from",filein)
  d = {}
@@ -90,7 +102,7 @@ if __name__ == "__main__":
  filein3 = sys.argv[3] # auxiliary/verb_step0a.txt
  filein4 = sys.argv[4] # auxiliary/icf.txt
  fileout = sys.argv[5] # all.txt
- fout = codecs.open(fileout,"w","utf-8")
+ fout = open(fileout,"w",encoding="utf-8",newline='')
  mwrecs = init_mw(filein1) #
 
  dlex = init_lexdata(filein2) # dictionary of allnom.txt

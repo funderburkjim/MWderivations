@@ -246,6 +246,8 @@ for vowel_sign in vowel_signs:
  vowel_sign1 = to_unicode(vowel_sign)
  vowel_signs_unicode.append(vowel_sign1)
 
+_transcoder_memo = {}   # (fromto, line) -> transcoded line; pure function of the loaded tables
+
 def transcoder_processString(line,from1,to) :
  global transcoder_dir,transcoder_fsmarr
  if (from1 == to) :
@@ -259,6 +261,10 @@ def transcoder_processString(line,from1,to) :
    fsm = transcoder_fsmarr[fromto]
   else:
    return line
+ key = (fromto,line)
+ memo = _transcoder_memo.get(key)
+ if memo is not None:
+  return memo
  currentState=fsm['start']
  fsmentries = fsm['fsm']
  states = fsm['states']
@@ -307,7 +313,8 @@ def transcoder_processString(line,from1,to) :
    result += c
    currentState=fsm['start']
    n += 1
-  
+ 
+ _transcoder_memo[key] = result
  return result
 
 def transcoder_processString_match(line,n,m,fsmentry) :
