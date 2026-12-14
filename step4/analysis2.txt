@@ -2122,7 +2122,7 @@
 3	2325	aYjalikArikA	aYjali-kArikA	f	aYjali-kArikA	DONE	cpd1
 3	2327	aYjalipuwa	aYjali-puwa	m:n	aYjali-puwa	DONE	cpd1
 3	2328	aYjalibanDana	aYjali-banDana	n	aYjali-banDana	DONE	cpd1
-3	2329	aYjalIkfta	aYjalI-kfta	m:f:n		TODO	init:parent=aYjali
+3	2329	aYjalIkfta	aYjalI-kfta	m:f:n	aYjalI-kfta	DONE	cpd_longvowel:aYjalI<-aYjali
 2	2330	aYjalika	aYjalika	m:n	aYjalika	DONE	noparts
 2B	2331	aYjalikA	aYjalikA	f	aYjalikA	DONE	noparts
 1	2332	aYjika	aYjika	m	aYjika	DONE	noparts
@@ -4318,7 +4318,7 @@
 1B	4568	aDyakza	aDy-akza	m	aDyakza	DONE	gender:m of aDyakza
 1	4571	aDyakzaram	aDy-akzaram	ind	aDy-akzara	DONE	pfx1:aDy:+m
 1	4572	aDyagni	aDy-agni	ind	aDy-agni	DONE	pfx1:aDy
-3	4573	aDyagnIkfta	aDyagnI-kfta	n		TODO	init:parent=aDyagni
+3	4573	aDyagnIkfta	aDyagnI-kfta	n	aDyagnI-kfta	DONE	cpd_longvowel:aDyagnI<-aDyagni
 3	4574	aDyagnyupAgata	aDyagny-upAgata	n	aDyagny-upAgata	DONE	cpd1
 1	4575	aDyaYc	aDy-aYc	NONE		NTD	init
 1	4576	aDyaRqA	aDy-aRqA	f	aDy-aRqA	DONE	pfx1:aDy:aRqA<-aRqa
@@ -8155,7 +8155,7 @@
 3	8553.1	annABiruci	an~nA@Biruci	f	anna+aBiruci	DONE	srs2
 3	8554	annAyu	annA@yu	m	anna+Ayu	DONE	srs2
 3	8555	annArTin	annA@rTin	m:f:n	anna+arTin	DONE	srs2
-3	8556	annAvfD	annA-vfD	m:f:n		TODO	init:parent=anna
+3	8556	annAvfD	annA-vfD	m:f:n	annA-vfD	DONE	cpd_longvowel:annA<-anna
 3	8556.1	annASana	an~nA@Sana	n	an+nASana	DONE	pfx2:an
 3	8557	annAhArin	annA@hArin	m:f:n	anna+ahArin,anna+AhArin	DONE	srs2?
 2	8557.1	annikA	annikA	f	annikA	DONE	noparts
@@ -13343,9 +13343,9 @@
 3	14146	amIvahan	amIva-han	m:f:n	amIva-han	DONE	cpd1
 1	14147	amu	amu	LEXID=pron,STEM=adas	amu	DONE	noparts
 3	14148	amuvat	amu-vat	ind	amu-vat	DONE	wsfx:vat:w1233
-3	14149	amUdfkza	amU-dfkza	m:f:n		TODO	init:parent=amu
-3	14150	amUdfS	amU-dfS	m:f:n		TODO	init:parent=amu
-3	14151	amUdfSa	amU-dfSa	m:f:n		TODO	init:parent=amu
+3	14149	amUdfkza	amU-dfkza	m:f:n	amU-dfkza	DONE	cpd_longvowel:amU<-amu
+3	14150	amUdfS	amU-dfS	m:f:n	amU-dfS	DONE	cpd_longvowel:amU<-amu
+3	14151	amUdfSa	amU-dfSa	m:f:n	amU-dfSa	DONE	cpd_longvowel:amU<-amu
 2	14152	amuka	amuka	m:f#A:n	amuka	DONE	noparts
 2	14152.1	amukIya	amukIya	m:f:n	amukIya	DONE	noparts
 2	14153	amutas	amutas	ind	amutas	DONE	noparts
@@ -14409,7 +14409,7 @@
 3	15253	arAtinud	a-rAti-nud	m:f:n	arAti-nud	DONE	cpd1
 3	15254	arAtiBaNga	a-rAti-BaNga	m	arAti-BaNga	DONE	cpd1
 3	15255	arAtiha	a-rAti-ha	m:f:n	arAti-ha	DONE	cpd1
-3	15256	arAtIvan	arAtI-van	m:f:n		TODO	init:parent=arAti
+3	15256	arAtIvan	arAtI-van	m:f:n	arAtI-van	DONE	cpd_longvowel:arAtI<-arAti
 2	15257	arAtiya	arAtiya	VERB:N		NTD	init
 2	15258	arAtIya	arAtIya	VERB:N		NTD	init
 2	15259	arAtIyu	arAtIyu	m:f:n	arAtIyu	DONE	noparts
@@ -19067,7 +19067,7 @@
 1	20342	azwi	azwi	f	azwi	DONE	noparts
 2	20342.1	azwika	azwika	m:f:n	azwika	DONE	noparts
 2	20343	azWi	azWi	f	azWi	DONE	noparts
-3	20344	azWIvat	azWI-vat	m		TODO	init:parent=azWi
+3	20344	azWIvat	azWI-vat	m	azWI-vat	DONE	cpd_longvowel:azWI<-azWi
 4	20344.1	azWIvaddaGna	azWI~vad-daGna	m:f:n	azWIvat-daGna	DONE	cpd3:azWIvad<-azWIvat(sandhi)
 2	20345	azWIlA	azWIlA	f	azWIlA	DONE	noparts
 2B	20348	azWIla	azWIla	m:n	azWIla	DONE	noparts
@@ -21250,7 +21250,7 @@
 2	22804	AGAra	A-GAra	m	A-GAra	DONE	pfx1:A
 2	22805.1	AGAraRa	A-GAraRa	m	AGAraRa	DONE	pfxderiv:A+Gf
 1	22806	AGfRi	A-GfRi	m:f:n	A-GfRi	DONE	pfx1:A
-3	22807	AGfRIvasu	AGfRI-vasu	m:f:n		TODO	init:parent=AGfRi
+3	22807	AGfRIvasu	AGfRI-vasu	m:f:n	AGfRI-vasu	DONE	cpd_longvowel:AGfRI<-AGfRi
 1	22808	AGoza	A-Goza	SEE		NTD	init
 1	22809	AGnat	A-Gnat	SEE		NTD	init
 2	22810	AGnAna	A-GnAna	SEE		NTD	init
@@ -21642,8 +21642,8 @@
 2	23245	AwavI	AwavI	f	AwavI	DONE	noparts
 2	23246	Awavya	Awavya	m	Awavya	DONE	noparts
 1	23247	Awi	Awi	f	Awi	DONE	noparts
-3	23248	AwImuKa	AwI-muKa	n		TODO	init:parent=Awi
-3	23249	AwImeda	AwI-meda	m		TODO	init:parent=Awi
+3	23248	AwImuKa	AwI-muKa	n	AwI-muKa	DONE	cpd_longvowel:AwI<-Awi
+3	23249	AwImeda	AwI-meda	m	AwI-meda	DONE	cpd_longvowel:AwI<-Awi
 1	23249.1	Awika	Awika	m	Awika	DONE	noparts
 1	23250	AwikI	AwikI	f	AwikI	DONE	noparts
 1	23251	AwIkana	A-wIkana	n		TODO	init
@@ -25436,7 +25436,7 @@
 2	28039	Asuta	A-suta	n	A-suta	DONE	pfx1:A
 2	28041	Asuti	A-suti	f	A-suti	DONE	pfx1:A
 3	28043	Asutimat	A-suti-mat	m:f:n	Asuti-mat	DONE	wsfx:mat:w1235
-3	28044	AsutIvala	AsutI-vala	m		TODO	init:parent=Asuti
+3	28044	AsutIvala	AsutI-vala	m	AsutI-vala	DONE	cpd_longvowel:AsutI<-Asuti
 1	28045	Asuka	Asuka	n	Asuka	DONE	noparts
 1	28046	Asura	Asura	m:f#I:n	Asura	DONE	noparts
 1B	28050	Asura	Asura	m	Asura	DONE	noparts
@@ -26622,7 +26622,7 @@
 3	29490	izustrikARqA	izu~s-trikARqA	f		TODO	init:parent=izu
 3	29491	izuhata	izu-hata	m:f:n	izu-hata	DONE	cpd1
 3	29492	izuhasta	izu-hasta	m:f:n	izu-hasta	DONE	cpd1
-3	29492.1	izUguha	i~zU-guha	m:f:n		TODO	init:parent=izu
+3	29492.1	izUguha	i~zU-guha	m:f:n	izU-guha	DONE	cpd_longvowel:izU<-izu
 3	29493	izvagra	izv-agra	n	izv-agra	DONE	cpd1
 4	29494	izvagrIya	izv~agrIya	m:f:n	izvagra+Iya	DONE	+wsfx1:Iya
 3	29495	izvanIka	izv-anIka	n	izv-anIka	DONE	cpd1
@@ -27577,7 +27577,7 @@
 3	30638	uqurAj	uqu-rAj	m	uqu-rAj	DONE	cpd1
 3	30640	uqupaTa	uqu-paTa	m	uqu-paTa	DONE	cpd1
 3	30641	uquloman	uqu-loman	m	uqu-loman	DONE	cpd1
-3	30642	uqUpa	uqU-pa	m:n		TODO	init:parent=uqu
+3	30642	uqUpa	uqU-pa	m:n	uqU-pa	DONE	cpd_longvowel:uqU<-uqu
 3B	30643	uqUpa	uqU-pa	m	uqUpa	DONE	gender:m of uqUpa
 1	30644	uqumbara	uqumbara	m	uqumbara	DONE	noparts
 1B	30651	uqumbarI	uqumbarI	f	uqumbarI	DONE	noparts
@@ -33551,7 +33551,7 @@
 3	38497	ftAyus	ftA@yus	m	fta+Ayus	DONE	srs2
 3	38498	ftAvan	ftA-van	m:f#arI:n	ftA+van	DONE	cpd1a:ftA<-fta
 3	38500	ftAvasu	ftA-vasu	m:f:n	ftA+vasu	DONE	cpd1a:ftA<-fta
-3	38501	ftAvfD	ftA-vfD	m:f:n		TODO	init:parent=fta
+3	38501	ftAvfD	ftA-vfD	m:f:n	ftA-vfD	DONE	cpd_longvowel:ftA<-fta
 3	38502	ftAzah	ftA-zah	m:f:n	ftA+sah	DONE	cpd1a:ftA<-fta:+z
 3	38503	ftekarmam	fte-karmam	ind	fte+karma	DONE	cpd1a:fte<-fta:+m
 3	38504	ftejA	fte-jA	m:f:n	fte+jA	DONE	cpd1a:fte<-fta
@@ -34048,9 +34048,9 @@
 3	39113	fzistoma	fzi-stoma	m	fzi-stoma	DONE	cpd1
 3	39114	fzisvara	fzi-svara	m:f:n	fzi-svara	DONE	cpd1
 3	39115	fzisvADyAya	fzi-svADyAya	m	fzi-svADyAya	DONE	cpd1
-3	39116	fzIvat	fzI-vat	m:f:n		TODO	init:parent=fzi
+3	39116	fzIvat	fzI-vat	m:f:n	fzI-vat	DONE	cpd_longvowel:fzI<-fzi
 3B	39117	fzIvatI	fzI-vatI	f	fzIvatI	DONE	gender:f of fzIvat
-3	39118	fzIvaha	fzI-vaha	m:f:n		TODO	init:parent=fzi
+3	39118	fzIvaha	fzI-vaha	m:f:n	fzI-vaha	DONE	cpd_longvowel:fzI<-fzi
 2	39119	fzika	fzika	m	fzika	DONE	noparts
 2B	39121	fzika	fzika	m	fzika	DONE	noparts
 2B	39122	fzikA	fzikA	f	fzikA	DONE	noparts
@@ -48864,7 +48864,7 @@
 3	57706	kratuspfS	kratu-spfS	m:f:n	kratu-spfS	DONE	cpd1
 3	57707	kratuhaya	kratu-haya	m	kratu-haya	DONE	cpd1
 3	57708	kratUttama	kratU@ttama	m	kratu+uttama	DONE	srs2
-3	57709	kratUdakzO	kratU-dakzO	INFLECTID=m1d,STEM=kratUdakza		TODO	init:parent=kratu
+3	57709	kratUdakzO	kratU-dakzO	INFLECTID=m1d,STEM=kratUdakza	kratU-dakzO	DONE	cpd_longvowel:kratU<-kratu
 3	57710	kratvaNga	kratv-aNga	n	kratv-aNga	DONE	cpd1
 3	57711	kratvAmaGa	kratvA-maGa	m:f:n		TODO	init:parent=kratu
 2	57712	kratUya	kratUya	VERB:N		NTD	init
@@ -58568,7 +58568,7 @@
 2	70082	GfRAlu	GfRAlu	m:f:n	GfRAlu	DONE	noparts
 2	70083	GfRi	GfRi	m	GfRi	DONE	noparts
 2B	70092	GfRi	GfRi	m:f:n	GfRi	DONE	noparts
-3	70093	GfRIvat	GfRI-vat	m:f:n		TODO	init:parent=GfRi
+3	70093	GfRIvat	GfRI-vat	m:f:n	GfRI-vat	DONE	cpd_longvowel:GfRI<-GfRi
 3B	70094	GfRIvat	GfRI-vat	m	GfRIvat	DONE	gender:m of GfRIvat
 2	70095	GfRi	GfRi	ICF:GfRin		NTD	init
 3	70096	GfRitva	GfRi-tva	n	GfRi-tva	DONE	wsfx:tva:w1239
@@ -76223,7 +76223,7 @@
 2	92114	diDizu	diDizu	m:f:n	diDizu	DONE	noparts
 2B	92115	diDizu	diDizu	m	diDizu	DONE	noparts
 2B	92118	diDizu	diDizu	f#u:f#U	diDizu	DONE	noparts
-3	92119	diDizUpati	diDi~zU-pati	m		TODO	init:parent=diDizu
+3	92119	diDizUpati	diDi~zU-pati	m	diDizU-pati	DONE	cpd_longvowel:diDizU<-diDizu
 3	92120	diDizUpapati	diDi~zU@papati	m	diDizu+upapati	DONE	srs2
 2	92121	diDIzu	diDIzu	f	diDIzu	DONE	noparts
 1	92122	diDIrzA	diDIrzA	f	diDIrzA	DONE	noparts
@@ -80461,7 +80461,7 @@
 3	96890	dEvAnIka	dEvAnIka	n	dEvAnIka	DONE	noparts
 3	96891	dEvApa	dEvApa	m	dEvApa	DONE	noparts
 3	96893	dEvAripa	dEvAripa	m	dEvAripa	DONE	noparts
-3	96894	dEvAvfD	dEvA-vfD	n		TODO	init:parent=dEva
+3	96894	dEvAvfD	dEvA-vfD	n	dEvA-vfD	DONE	cpd_longvowel:dEvA<-dEva
 3	96895	dEvAvfDa	dEvA-vfDa	NONE		NTD	init
 3	96896	dEvAsura	dEvAsura	m:f#I:n	dEvAsura	DONE	noparts
 2	96900	dEvaka	dEvaka	m:f#I:n	dEvaka	DONE	noparts
@@ -84578,11 +84578,11 @@
 3	101714	DUlimuzwi	DUli-muzwi	m	DUli-muzwi	DONE	cpd1
 3	101715	DUliprakzepa	DUli-prakzepa	m	DUli-prakzepa	DONE	cpd1
 3	101716	DUlihastaya	DUlihastaya	VERB:N		NTD	init
-3	101717	DUlIkadamba	DU~lI-kadamba	m		TODO	init:parent=DUli
-3	101718	DUlIjaNGa	DU~lI-jaNGa	m		TODO	init:parent=DUli
+3	101717	DUlIkadamba	DU~lI-kadamba	m	DUlI-kadamba	DONE	cpd_longvowel:DUlI<-DUli
+3	101718	DUlIjaNGa	DU~lI-jaNGa	m	DUlI-jaNGa	DONE	cpd_longvowel:DUlI<-DUli
 3	101719	DUlIpatala	DU~lI-patala	n		TODO	init:parent=DUli
-3	101720	DUlImaya	DUlI-maya	m:f#I:n		TODO	init:parent=DUli
-3	101721	DUlIvarza	DU~lI-varza	m:n		TODO	init:parent=DUli
+3	101720	DUlImaya	DUlI-maya	m:f#I:n	DUlI-maya	DONE	cpd_longvowel:DUlI<-DUli
+3	101721	DUlIvarza	DU~lI-varza	m:n	DUlI-varza	DONE	cpd_longvowel:DUlI<-DUli
 2	101722	DUlaya	DUlaya	VERB:N		NTD	init
 3	101723	DUlana	DU~lana	n		TODO	init:parent=DUlaya:VERB
 3	101724	DUlita	DU~lita	m:f:n		TODO	init:parent=DUlaya:VERB
@@ -85004,7 +85004,7 @@
 2	102256	Drajati	Drajati	NONE		NTD	init
 2	102257	Drajas	Drajas	n	Drajas	DONE	noparts
 2	102258	Draji	Draji	NONE		NTD	init
-3	102259	DrajImat	DrajI-mat	m:f:n		TODO	init:parent=Draji
+3	102259	DrajImat	DrajI-mat	m:f:n	DrajI-mat	DONE	cpd_longvowel:DrajI<-Draji
 2	102260	DrAj	DrAj	f	DrAj	DONE	noparts
 3	102261	DrAja	DrAja	m	DrAja	DONE	noparts
 3	102262	DrAji	DrAji	f	DrAji	DONE	noparts
@@ -100629,7 +100629,7 @@
 3	120024	parvatAtmajA	parvatA@tmajA	f	parvata+AtmajA	DONE	srs2
 3	120025	parvatADArA	parvatA@DArA	f	parvata+ADArA*	DONE	srs2
 3	120026	parvatAri	parvatA@ri	m	parvata+ari	DONE	srs2
-3	120027	parvatAvfD	parvatA-vfD	m:f:n		TODO	init:parent=parvata
+3	120027	parvatAvfD	parvatA-vfD	m:f:n	parvatA-vfD	DONE	cpd_longvowel:parvatA<-parvata
 3	120028	parvatASaya	parvatA@Saya	m	parvata+ASaya	DONE	srs2
 3	120029	parvatASraya	parvatA@Sraya	m:f:n	parvata+ASraya	DONE	srs2
 3B	120030	parvatASraya	parvatA@Sraya	m	parvatASraya	DONE	gender:m of parvatASraya
@@ -100660,8 +100660,8 @@
 1	120082	parSu	parSu	m	parSu	DONE	noparts
 3	120083	parSupARi	parSu-pARi	m	parSu-pARi	DONE	cpd1
 3	120085	parSurAma	parSu-rAma	m	parSu-rAma	DONE	cpd1
-2	120086	parSUmat	parSU-mat	m:f:n		TODO	init:parent=parSu
-2	120087	parSUla	parSU-la	m:f:n		TODO	init:parent=parSu
+2	120086	parSUmat	parSU-mat	m:f:n	parSU-mat	DONE	cpd_longvowel:parSU<-parSu
+2	120087	parSUla	parSU-la	m:f:n	parSU-la	DONE	cpd_longvowel:parSU<-parSu
 2	120088	parSvaDa	parSvaDa	m	parSvaDa	DONE	noparts
 1	120089	parz	parz	VERB:V		NTD	init
 1	120090	parza	parza	m	parza	DONE	noparts
@@ -100984,7 +100984,7 @@
 2	120500.1	pavAruka	pavAruka	NONE		NTD	init
 1	120501	pavi	pavi	m	pavi	DONE	noparts
 3	120507	pavimat	pavi-mat	m:f:n	pavi-mat	DONE	wsfx:mat:w1235
-3	120508	pavInasa	pavI-nasa	m		TODO	init:parent=pavi
+3	120508	pavInasa	pavI-nasa	m	pavI-nasa	DONE	cpd_longvowel:pavI<-pavi
 2	120509	pavIra	pavIra	n	pavIra	DONE	noparts
 3	120510	pavIravat	pavIra-vat	m:f:n	pavIra-vat	DONE	wsfx:vat:w1233
 3B	120510.1	pavIravat	pavIra-vat	m:f:n	pavIravat	DONE	gender:m of pavIravat
@@ -109073,7 +109073,7 @@
 4	130094	prakftisTadarSana	pra-kfti-sTa-darSana	m:f:n	prakftisTa-darSana	DONE	cpd1
 3	130095	prakftisTita	pra-kfti-sTita	m:f:n	prakfti-sTita	DONE	cpd1
 3	130096	prakftihOtra	pra-kfti-hOtra	n	prakfti-hOtra	DONE	cpd1
-3	130097	prakftIjana	prakftI-jana	m		TODO	init:parent=prakfti
+3	130097	prakftIjana	prakftI-jana	m	prakftI-jana	DONE	cpd_longvowel:prakftI<-prakfti
 3	130098	prakftISa	prakftI@Sa	m	prakfti+ISa	DONE	srs2
 3	130099	prakftIzwinirRaya	prakftI@zwi-nirRaya	m	prakfti+izwi-nirRaya	DONE	srs2
 3	130100	prakftyfc	prakftyfc	f	prakftyfc	DONE	noparts
@@ -119110,7 +119110,7 @@
 4	142399.1	bawukArcanadIpikA	bawukA@rcana-dIpikA	f	bawukArcana-dIpikA	DONE	cpd1
 4	142399.2	bawukArcanaviDi	bawukA@rcana-viDi	m	bawukArcana-viDi	DONE	cpd1
 3	142400	bawukAzwaSatanAman	bawukA@zwaSata-nAman	n	bawuka+azwaSata-nAman	DONE	srs2
-2	142401	bawUkaraRa	bawU-karaRa	n		TODO	init:parent=bawu
+2	142401	bawUkaraRa	bawU-karaRa	n	bawU-karaRa	DONE	cpd_longvowel:bawU<-bawu
 1	142401.1	bawwa	bawwa	NONE		NTD	init
 1	142402	bawwalohaka	bawwa-lohaka	n	bawwa-lohaka	DONE	cpd4
 1	142403	bawwISIvrata	bawwISI-vrata	n		TODO	init
@@ -119456,7 +119456,7 @@
 3	142882	baBruvAha	baBru-vAha	m	baBru-vAha	DONE	cpd1
 3	142883	baBruvAhana	baBru-vAhana	m	baBru-vAhana	DONE	cpd1
 3	142884	baBrusmfti	baBru-smfti	f	baBru-smfti	DONE	cpd1
-2	142884.1	baBrUmUtra	baBrU-mUtra	n		TODO	init:parent=baBru
+2	142884.1	baBrUmUtra	baBrU-mUtra	n	baBrU-mUtra	DONE	cpd_longvowel:baBrU<-baBru
 2	142885	baBruka	baBruka	m:f:n	baBruka	DONE	noparts
 2B	142886	baBruka	baBruka	m	baBruka	DONE	noparts
 2	142888	baBruSa	baBruSa	m:f:n	baBruSa	DONE	noparts
@@ -119875,7 +119875,7 @@
 2	143406	balika	balika	m	balika	DONE	noparts
 2B	143407	balikA	balikA	f	balikA	DONE	noparts
 2B	143408	balika	balika	m:f:n	balika	DONE	noparts
-2	143409	balIkfta	balI-kfta	m:f:n		TODO	init:parent=bali
+2	143409	balIkfta	balI-kfta	m:f:n	balI-kfta	DONE	cpd_longvowel:balI<-bali
 1	143410	balivarda	balivarda	m	balivarda	DONE	noparts
 1B	143411	balivardI	balivardI	f	balivardI	DONE	noparts
 2	143412	balIvardin	balIvardin	m	balIvardin	DONE	noparts
@@ -121315,7 +121315,7 @@
 2B	145009.2	bAhuka	bAhuka	m	bAhuka	DONE	noparts
 2B	145009.45	bAhukA	bAhukA	f	bAhukA	DONE	noparts
 2	145010	bAhula	bAhula	n	bAhula	DONE	noparts
-2	145012	bAhUbAhavi	bAhU-bAhavi	ind		TODO	init:parent=bAhu
+2	145012	bAhUbAhavi	bAhU-bAhavi	ind	bAhU-bAhavi	DONE	cpd_longvowel:bAhU<-bAhu
 2	145013	bAhv	bAhv	ICF:bAhu		NTD	init
 3	145014	bAhvaNka	bAhv-aNka	m	bAhv-aNka	DONE	cpd1
 3	145015	bAhvojas	bAhv-ojas	n	bAhv-ojas	DONE	cpd1
@@ -123747,7 +123747,7 @@
 3	147737	BaktihaMsa	Bakti-haMsa	m	Bakti-haMsa	DONE	cpd1
 3	147738	BaktihIna	Bakti-hIna	m:f:n	Bakti-hIna	DONE	cpd1
 3	147739	BaktihetunirRaya	Bakti-hetu-nirRaya	m	Bakti-hetu-nirRaya	DONE	cpd3
-3	147740	BaktIdyAvApfTivI	BaktI-dyAvApfTivI	f		TODO	init:parent=Bakti
+3	147740	BaktIdyAvApfTivI	BaktI-dyAvApfTivI	f	BaktI-dyAvApfTivI	DONE	cpd_longvowel:BaktI<-Bakti
 4	147741	BaktIdyAvApfTivya	BaktI-dyAvApfTi~vya	m:f:n		TODO	init:parent=BaktIdyAvApfTivI
 3	147742	BaktyaDikaraRamAlA	Bakty-aDikaraRa-mAlA	f	Bakty-aDikaraRamAlA	DONE	cpd1:*
 3	147743	Baktyupakrama	Bakty-upakrama	m	Bakty-upakrama	DONE	cpd1
@@ -146865,7 +146865,7 @@
 2	175473	raSman	raSman	m	raSman	DONE	noparts
 2	175475	raSmin	raSmin	NONE		NTD	init
 2	175476	raSmisa	raSmisa	m	raSmisa	DONE	noparts
-2	175477	raSmIvat	raSmI-vat	m:f:n		TODO	init:parent=raSmi
+2	175477	raSmIvat	raSmI-vat	m:f:n	raSmI-vat	DONE	cpd_longvowel:raSmI<-raSmi
 1	175478	ras	ras	VERB:V		NTD	init
 2	175479	rasana	rasana	n	rasana	DONE	noparts
 2	175481	rasita	rasita	m:f:n	rasita	DONE	noparts
@@ -157704,7 +157704,7 @@
 3	188953	vasuhawwa	vasu-hawwa	m	vasu-hawwa	DONE	cpd1
 3	188954	vasuhawwaka	vasu-hawwaka	m	vasuhawwa+ka	DONE	+wsfx1:ka
 3	188955	vasuhoma	vasu-homa	m	vasu-homa	DONE	cpd1
-3	188956	vasUjU	vasU-jU	m:f:n		TODO	init:parent=vasu
+3	188956	vasUjU	vasU-jU	m:f:n	vasU-jU	DONE	cpd_longvowel:vasU<-vasu
 3	188957	vasUttama	vasU@ttama	m	vasu+uttama	DONE	srs2
 3	188958	vasUdreka	vasU@dreka	m	vasu+udreka	DONE	srs2
 3	188959	vasUpamAna	vasU@pamAna	m:f:n	vasu+upamAna	DONE	srs2
@@ -168694,7 +168694,7 @@
 3	202645	vizRUttara	vizRU@ttara	NONE		NTD	init
 3	202646	vizRUtsava	vizRU@tsava	m	vizRu+utsava	DONE	srs2
 3	202648	vizRUpADyAya	vizRU@pA@DyAya	m	vizRu+upADyAya	DONE	srs2
-3	202649	vizRUvaruRa	vizRU-varuRa	m		TODO	init:parent=vizRu
+3	202649	vizRUvaruRa	vizRU-varuRa	m	vizRU-varuRa	DONE	cpd_longvowel:vizRU<-vizRu
 2	202650	vizRUya	vizRUya	VERB:N		NTD	init
 2	202651	vizRv	vizRv	ICF:vizRu		NTD	init
 3	202652	vizRvaNgiras	vizRv-aNgiras	m	vizRv-aNgiras	DONE	cpd1
@@ -169294,7 +169294,7 @@
 3	203449	vIcitaraMganyAya	vIci-taraMga-nyAya	m	vIci-taraMga-nyAya	DONE	cpd3
 3	203450	vIcimAlin	vIci-mAlin	m	vIci-mAlin	DONE	cpd1
 2	203451	vIca	vIca	NONE		NTD	init
-2	203452	vIcIkAka	vIcI-kAka	m		TODO	init:parent=vIci
+2	203452	vIcIkAka	vIcI-kAka	m	vIcI-kAka	DONE	cpd_longvowel:vIcI<-vIci
 1	203453	vIj	vIj	VERB:V		NTD	init
 2	203454	vIjana	vIjana	m	vIjana	DONE	noparts
 2B	203455	vIjana	vIjana	n	vIjana	DONE	noparts
@@ -179148,7 +179148,7 @@
 2	215466	SAMtanu	SAMtanu	m	SAMtanu	DONE	noparts
 3	215468	SAMtanutva	SAMtanu-tva	n	SAMtanu-tva	DONE	wsfx:tva:w1239
 3	215469	SAMtanunandana	SAMtanu-nandana	m	SAMtanu-nandana	DONE	cpd1
-3	215470	SAMtanUja	SAMtanU-ja	m		TODO	init:parent=SAMtanu
+3	215470	SAMtanUja	SAMtanU-ja	m	SAMtanU-ja	DONE	cpd_longvowel:SAMtanU<-SAMtanu
 1	215471	SAntv	SAntv	VERB:V		NTD	init
 1	215472	SAntvati	SAntvati	f	SAntvati	DONE	noparts
 1	215473	SApa	SApa	m:f#A	SApa	DONE	noparts
@@ -180357,7 +180357,7 @@
 2	217035	Sibira	Sibira	n	Sibira	DONE	noparts
 2B	217038	Sibira	Sibira	m	Sibira	DONE	noparts
 3	217040	Sibiragiri	Sibira-giri	m	Sibira-giri	DONE	cpd1
-2	217041	SibIraTa	SibI-raTa	m		TODO	init:parent=Sibi
+2	217041	SibIraTa	SibI-raTa	m	SibI-raTa	DONE	cpd_longvowel:SibI<-Sibi
 1	217042	SiBra	SiBra	m:f:n	SiBra	DONE	noparts
 1	217043	Sim	Sim	VERB:V		NTD	init
 2	217044	Sima	Sima	m	Sima	DONE	noparts
@@ -188857,7 +188857,7 @@
 3	227397	saMhatoru	saM-ha~to@ru	m:f:n	saMhata+uru,saMhata+Uru	DONE	srs2?
 2	227398	saMhati	saMhati	f	saMhati	DONE	noparts
 3	227405	saMhatiSalin	saMhati-Salin	m:f:n	saMhati-Sal+in	DONE	cpd1:+wsfx:in
-3	227406	saMhatIBAva	saM~hatI-BAva	m		TODO	init:parent=saMhati
+3	227406	saMhatIBAva	saM~hatI-BAva	m	saMhatI-BAva	DONE	cpd_longvowel:saMhatI<-saMhati
 3	227407	saMhatya	saM~hatya	ind	saM+hatya	DONE	pfx2:saM
 4	227407.2	saMhatyakArin	saM~hatya-kArin	m:f:n	saMhatya-kArin	DONE	cpd1
 4	227407.3	saMhatyakAritA	saM~hatya-kAri-tA	f	saMhatya-kAritA	DONE	cpd1
@@ -193499,7 +193499,7 @@
 1	232789	sapti	sapti	m	sapti	DONE	noparts
 3	232791	saptitA	sapti-tA	f	sapti-tA	DONE	wsfx:tA:w1237
 2	232792	saptin	saptin	m:f:n	saptin	DONE	noparts
-2	232793	saptIvat	saptI-vat	m:f:n		TODO	init:parent=sapti
+2	232793	saptIvat	saptI-vat	m:f:n	saptI-vat	DONE	cpd_longvowel:saptI<-sapti
 2	232794	saptya	saptya	n	saptya	DONE	noparts
 1	232795	saprakAraka	sa-prakAraka	SEE		NTD	init
 1	232796	sapratipAdana	sa-pratipAdana	NONE		NTD	init
@@ -206432,7 +206432,7 @@
 4	248235	sumatiharza	su-mati-harza	m	sumati-harza	DONE	cpd1
 4	248236	sumatIndrajayaGozaRa	su-ma~tI@ndra-jaya-GozaRa	n	sumati+indra-jaya-GozaRa	DONE	srs2
 4	248237	sumatIndrayati	su-ma~tI@ndra-yati	m	sumati+indra-yati	DONE	srs2
-4	248238	sumatIvfD	su-ma~tI-vfD	m:f:n		TODO	init:parent=sumati
+4	248238	sumatIvfD	su-ma~tI-vfD	m:f:n	sumatI-vfD	DONE	cpd_longvowel:sumatI<-sumati
 3	248239	sumatIkfta	su-matIkfta	m:f:n		TODO	init:parent=su
 3	248240	sumada	su-mada	m:f:n	su-mada	DONE	cpd1
 3B	248241	sumadA	su-madA	f	sumadA	DONE	gender:f of sumada
@@ -216523,7 +216523,7 @@
 3	260535	hanumanteSvara	hanumante@Svara	n	hanumanta+ISvara	DONE	srs2
 3	260536	hanumanteSvaratIrTa	hanumante@Sva~ra-tIrTa	n	hanumanta+ISvara-tIrTa	DONE	srs2
 2	260537	hanula	hanula	m:f:n	hanula	DONE	noparts
-2	260538	hanUmat	hanU-mat	m		TODO	init:parent=hanu
+2	260538	hanUmat	hanU-mat	m	hanU-mat	DONE	cpd_longvowel:hanU<-hanu
 2	260539	hAnavya	hAnavya	m:f:n	hAnavya	DONE	noparts
 2	260540	hAnu	hAnu	m	hAnu	DONE	noparts
 1	260541	hanta	hanta	ind	hanta	DONE	noparts
@@ -218298,7 +218298,7 @@
 2	262678	hAyanaka	hAyanaka	m	hAyanaka	DONE	noparts
 1	262679	hAyi	hAyi	ind	hAyi	DONE	noparts
 3	262680	hAyikAra	hAyi-kAra	m	hAyi-kAra	DONE	cpd1
-3	262681	hAyISabda	hAyI-Sabda	m		TODO	init:parent=hAyi
+3	262681	hAyISabda	hAyI-Sabda	m	hAyI-Sabda	DONE	cpd_longvowel:hAyI<-hAyi
 1	262682	hAra	hAra	SEE		NTD	init
 1	262683	hArayu	hArayu	NONE		NTD	init
 1	262684	hArava	hArava	m	hArava	DONE	noparts
@@ -218921,7 +218921,7 @@
 1	263373	hiri	hiri	m:f:n	hiri	DONE	noparts
 3	263374	hiriSipra	hiri-Sipra	m:f:n	hiri-Sipra	DONE	cpd1
 3	263375	hiriSmaSru	hiri-SmaSru	m:f:n	hiri-SmaSru	DONE	cpd1
-2	263376	hirImat	hirI-mat	m:f:n		TODO	init:parent=hiri
+2	263376	hirImat	hirI-mat	m:f:n	hirI-mat	DONE	cpd_longvowel:hirI<-hiri
 2	263377	hirImaSa	hirImaSa	m:f:n	hirImaSa	DONE	noparts
 1	263378	hirivera	hirivera	n	hirivera	DONE	noparts
 1	263379	hiru	hiru	m	hiru	DONE	noparts
@@ -219407,7 +219407,7 @@
 2	263918	hfzi	hfzi	m:f	hfzi	DONE	noparts
 2B	263921	hfzi	hfzi	m	hfzi	DONE	noparts
 3	263922	hfzIkeSa	hfzI-keSa	SEE		NTD	init
-3	263923	hfzIvat	hfzI-vat	m:f:n		TODO	init:parent=hfzi
+3	263923	hfzIvat	hfzI-vat	m:f:n	hfzI-vat	DONE	cpd_longvowel:hfzI<-hfzi
 2	263924	hfzita	hfzita	m:f:n	hfzita	DONE	noparts
 3	263931	hfzitasragrajohIna	hfzita-srag-rajo-hIna	m:f:n	hfzita-srag-rajo-hIna	DONE	cpd3
 2	263932	hfzIka	hfzIka	n	hfzIka	DONE	noparts

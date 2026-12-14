@@ -843,6 +843,47 @@ presandhi_hash["e"] = (("a","i"),("a","I"),("A","i"),("A","I"))
 presandhi_hash["O"] = (("a","o"),("a","O"),("A","o"),("A","O"))
 presandhi_hash["E"] = (("a","e"),("a","E"),("A","e"),("A","E"))
 
+def analysis2_cpd_longvowel(rec):
+  """ uses parent.  The first part is the parent with its final vowel
+      lengthened (a->A, i->I, u->U): the dual or feminine of the same stem.
+         aYjalI-kfta    parent aYjali
+         kratU-dakzO    parent kratu
+         hanU-mat       parent hanu
+      The second part must resolve like in cpd_infl/cpd_verb.
+  """
+  longvowel = {'a':'A','i':'I','u':'U'}
+  parentRec = rec.parent
+  if (not parentRec) or (not parentRec.substantiveP()):
+   return
+  parentKeys = [parentRec.key1]
+  for r in parentRec.childrena:
+   parentKeys.append(r.key1)
+  parts = re.split(r'-',rec.key2)
+  nparts = len(parts)
+  for ipart in range(1,nparts):
+   firstpart = re.sub(r'[~@-]','',''.join(parts[0:ipart]))
+   lastpart = re.sub(r'[~@-]','',''.join(parts[ipart:]))
+   if (not firstpart) or (not lastpart):
+    continue
+   matched = None
+   for parentKey in parentKeys:
+    if (not parentKey) or (parentKey[-1] not in longvowel):
+     continue
+    if firstpart == parentKey[0:-1] + longvowel[parentKey[-1]]:
+     matched = parentKey
+     break
+   if not matched:
+    continue
+   if lastpart not in hwcpd_dict:
+    if lastpart not in verbdict:
+     if not inflected_substantives(lastpart):
+      continue
+   # success
+   rec.analysis = "%s-%s" %(firstpart,lastpart)
+   rec.status = 'DONE'
+   rec.note = 'cpd_longvowel:%s<-%s'%(firstpart,matched)
+   return
+
 def analysis2_cpd_rootderiv(rec):
   """ uses parent.  The parent is a root record and the first part of the
       compound is a verbal derivative of that root (kama-dyU, parent kam;
@@ -1821,6 +1862,10 @@ def analysis_all(recs):
    continue
   # the first part is a verbal derivative of the parent root
   analysis2_cpd_rootderiv(rec)
+  if rec.status != 'TODO': # we solved it
+   continue
+  # the first part is the parent with a lengthened final vowel
+  analysis2_cpd_longvowel(rec)
 
 if __name__ == "__main__":
  option = sys.argv[1]

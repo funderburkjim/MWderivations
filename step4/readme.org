@@ -433,7 +433,7 @@ other side is an attested headword -- no further guessing.
   12 DONE cpd_hub   (TODO 5667 -> 5655)
 todo_report.py classifies what still blocks the remaining TODO records.
 
-* TODO analysis, 13-12-2026 (5553 left)
+* TODO analysis, 13-12-2026 (5504 left)
 The buckets from todo_report.py, and what each one needs:
  1590 tail_absent            the second part is no headword at all
  1071 no_parent              no parent record was identified
@@ -481,6 +481,21 @@ them differently (akAla-hIna vs akAla-hInam).
   51 DONE cpd_infl   (TODO 5655 -> 5604)
 The case in the note is inflected_form()'s label; for a few records the stem
 is right but the label is not (putrO is a nominative, not a locative).
+
+* analysis: cpd_longvowel (2026)
+Runs after cpd_rootderiv, as the last step of the per-record chain.
+The first part is the parent with its final vowel lengthened -- the dual or
+the feminine of the same stem:
+  aYjalI-kfta   parent aYjali
+  kratU-dakzO   parent kratu
+  hanU-mat      parent hanu
+  SAMtanU-ja    parent SAMtanu
+The second part must resolve as in cpd_infl/cpd_verb (headword, inflected
+substantive or VERB record).  The note records which parent key matched.
+  49 DONE cpd_longvowel   (TODO 5553 -> 5504)
+Caveat: the relation is a lengthened vowel, not a sandhi the engine can
+verify, so a few of the 49 are the parent's plural/dual rather than a true
+compound member (dEvA-vfD).  The note makes each row filterable.
 
 * analysis: cpd_rootderiv (2026)
 Runs after cpd_verb, as the last step of the per-record chain.

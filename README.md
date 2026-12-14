@@ -45,7 +45,7 @@ readme with the full method, field definitions, and data provenance.
 Current data sizes: [`step3/analysis2.txt`](https://github.com/gasyoun/MWderivations/blob/master/step3/analysis2.txt)
 and [`step4/analysis2.txt`](https://github.com/gasyoun/MWderivations/blob/master/step4/analysis2.txt)
 each hold **220,248** records; [`compounds/compounds.txt`](https://github.com/gasyoun/MWderivations/blob/master/compounds/compounds.txt)
-holds **12,609** entries. In the step4 analysis, **5,553** records remain
+holds **12,609** entries. In the step4 analysis, **5,504** records remain
 unexplained (`TODO`).
 
 ### Output format (`analysis2.txt` / `analysis.txt`)
