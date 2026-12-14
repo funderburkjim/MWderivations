@@ -1013,12 +1013,21 @@ def analysis2_cpd_hub(rec):
   for (firstpart,lastpart) in candidates:
    if firstpart not in parentKeys:
     continue
-   if lastpart not in drec:
+   # the second part may also be a VERB record or an inflected substantive,
+   # as in cpd_verb / cpd_infl (anekA@l -> al is a root record)
+   kind = ''
+   if lastpart in drec:
+    pass
+   elif inflected_substantives(lastpart):
+    kind = ':infl'
+   elif lastpart in verbdict:
+    kind = ':verb'
+   else:
     continue
    # success
    rec.analysis = "%s-%s" %(firstpart,lastpart)
    rec.status = 'DONE'
-   rec.note = 'cpd_hub'
+   rec.note = 'cpd_hub%s' % kind
    return
 
 def floating_srs(key2):

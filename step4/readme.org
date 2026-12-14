@@ -430,16 +430,19 @@ boundary that cpd1's '-' splitting cannot see, e.g.
   indra~s-vat   parent indra
 Accepts only when the parent matches exactly on one side of the hub and the
 other side is an attested headword -- no further guessing.
-  12 DONE cpd_hub   (TODO 5667 -> 5655)
+  35 DONE cpd_hub   (TODO 5667 -> 5481 after the later tail resolvers)
+The second part may also be a VERB record or an inflected substantive (the
+same resolvers as cpd_verb/cpd_infl), recorded in the note as
+cpd_hub:verb / cpd_hub:infl -- 6 and 17 of the 35.
 todo_report.py classifies what still blocks the remaining TODO records.
 
-* TODO analysis, 13-12-2026 (5504 left)
+* TODO analysis, 13-12-2026 (5481 left)
 The buckets from todo_report.py, and what each one needs:
  1590 tail_absent            the second part is no headword at all
  1071 no_parent              no parent record was identified
   883 hub_no_parent_match    a hub boundary exists, the parent is inside it
   812 parent_not_substantive the parent is a VERB/ICF/SEE record
-  522 hub_tail_unresolved    parent resolves at the hub, the rest does not
+  499 hub_tail_unresolved    parent resolves at the hub, the rest does not
   494 stem_variant           parent is not a prefix (agni vs agnI-)
   179 boundary_mismatch      parent is a prefix, boundary misplaced (aMhas/aMhasas)
     2 tail_verb_only         the second part exists only as a non-root VERB record
