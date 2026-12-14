@@ -464,6 +464,13 @@ Interventions measured against this taxonomy (all on the same oracle):
    is attestable rather than a string coincidence.  Only 12 of the bucket.
  - sandhi-engine parent match, re-measured after cpd_infl/cpd_verb
    enriched the second-part resolvers                     1 row -- not a step
+boundary_mismatch (179) was measured next: the parent is a prefix but the
+boundary falls elsewhere.  There is no dominant family -- the extension of the
+first member beyond the parent is ka 7, i 7, AM 6, as 5, t 4, rI 4, s 4, aH 3,
+Am 3, r 3, n 3, aM 3, kI 3, la 3, ... and 76 rows match none of them with a
+resolvable second part.  Each extension is its own morphological rule (genitive
+plural of a consonant stem, neuter -t before a consonant, denominal -rI, ...)
+worth 3-9 rows.  Not shipped as one heuristic.
 Each remaining row needs a linguistic decision, not more code: the code has
 no cheap win left in this pool.
 
