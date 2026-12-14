@@ -1,6 +1,6 @@
 # MWderivations
 
-_Created: 14-06-2026 · Last updated: 11-07-2026_
+_Created: 14-06-2026 · Last updated: 14-12-2026_
 
 Derivations of headwords in the **Monier-Williams (1899)** Sanskrit–English
 dictionary — a computational investigation that identifies, for each substantive
@@ -73,9 +73,11 @@ alongside this one:
   [funderburkjim/MWvlex](https://github.com/funderburkjim/MWvlex) (`step0/`).
 - `mw.xml` — the Cologne MW digitization, from the `mwxml` source repository.
 
-Scripts are Python 2-era (`.pyc` artifacts for `partition`, `scharfsandhi`,
-`scharfsandhiWrapper` are checked in); run in the environment the original stage
-readmes assume.
+All pipeline scripts run under Python 3 (the py2→py3 port completed in PRs #7
+and #20–#24; the py2-era `.pyc` artifacts, `step2/`, and the `old/`/`unused/`
+snapshots were retired with them). Run them with `python3`; each stage ships a
+byte-level regression guard (`step4/check_analysis.py`,
+`compounds/check_compounds.py`, also enforced in CI).
 
 ## Provenance
 

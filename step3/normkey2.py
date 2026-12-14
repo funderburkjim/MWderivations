@@ -6,18 +6,31 @@
    - Leave the '~' (<sr/>) codes in key2, but replace '-~' and '~-' by '~'
 
 """
-import codecs,re,sys;
+import re,sys
 from collections import Counter
+
+# Precompiled patterns: these loops run over 67 MB of mw.xml and ~200k lexnorm
+# records; string-pattern re.sub/re.search re-resolve the re cache per call.
+TAB = re.compile('\t')
+MW_HEAD = re.compile(r'^<H(.*?)>.*<L[^>]*?>(.*?)</L>')
+L_TRAILZERO = re.compile(r'[.]([0-9])0')  # 14198.20 => 14198.2, etc.
+SUB_DASH = re.compile(r'-+')
+SUB_SR = re.compile(r'<sr1?/>')      # <sr/>, <sr1/>
+SUB_SRS = re.compile(r'<srs1?/>')    # <srs/>, <srs1/>
+SUB_SHORTLONG = re.compile(r'<shortlong/>')
+SUB_ROOT = re.compile(r'</?root>')   # <root>, </root>
+SUB_ACCENTS = re.compile(r'[/\^]')
+SUB_TILDE = re.compile(r'-?~-?')     # leave ~, but remove neighboring '-'
 
 
 class Lexdata(object):
  def __init__(self,line):
   line = line.rstrip('\r\n')
   self.line = line
-  (self.L,self.key1,self.key2,self.lex) = re.split('\t',line)
+  (self.L,self.key1,self.key2,self.lex) = line.split('\t')
 
 def init_lexdata(filein):
- with codecs.open(filein,"r","utf-8") as f:
+ with open(filein,encoding="utf-8",newline='') as f:
   recs = [Lexdata(x) for x in f]
  print(len(recs),"Lexdata records read from",filein)
  return recs
@@ -35,7 +48,7 @@ def analyze_samasa(rec,hwdict):
  """ rec is a Lexdata object
   Change two parameters
  """
- padas = re.split(r"-",rec.key2)
+ padas = rec.key2.split('-')
  a = [] # analysis
  ok = True
  for pada in padas:
@@ -52,28 +65,28 @@ def analyze_samasa(rec,hwdict):
  return
  
 def adjust_key2(x):
- x = re.sub(r'-+','-',x)
- x = re.sub(r'<sr1?/>','~',x) # <sr/>, <sr1/>
- x = re.sub(r'<srs1?/>','@',x) # <srs/>, <srs1/>
- x = re.sub(r'<shortlong/>','',x)
- x = re.sub(r'</?root>','',x) # <root>, </root>
- x = re.sub(r'[/\^]','',x) # accents
+ x = SUB_DASH.sub('-',x)
+ x = SUB_SR.sub('~',x)
+ x = SUB_SRS.sub('@',x)
+ x = SUB_SHORTLONG.sub('',x)
+ x = SUB_ROOT.sub('',x)
+ x = SUB_ACCENTS.sub('',x) # accents
  #x = re.sub(r'~','',x)  # remove entirely. This is done for step1/all.txt
- x = re.sub(r'-?~-?','~',x)  # leave ~, but remove neighboring '-'
+ x = SUB_TILDE.sub('~',x)
  return x
 
 def init_mw(filein):
  d = {} # dictionary to return
- f = codecs.open(filein,"r","utf-8")
+ f = open(filein,encoding="utf-8",newline='')
  n = 0
  for x in f:
-  m = re.search(r'^<H(.*?)>.*<L[^>]*?>(.*?)</L>',x)
+  m = MW_HEAD.search(x)
   if not m:
    continue
   H = m.group(1)
   L = m.group(2)
   # 14198.20 => 14198.2, etc.
-  L = re.sub(r'[.]([0-9])0',r'.\1',L) # remove trailing '0'.
+  L = L_TRAILZERO.sub(r'.\1',L) # remove trailing '0'.
   d[L]=H
   n=n+1
  f.close()
@@ -84,7 +97,7 @@ if __name__ == "__main__":
  filein1 = sys.argv[1] # mw.xml 
  filein2 = sys.argv[2] # lexnorm-all.txt, from Mwlexnorm/step1b
  fileout = sys.argv[3] # 
- fout = codecs.open(fileout,"w","utf-8")
+ fout = open(fileout,"w",encoding="utf-8",newline='')
 
  recs = init_lexdata(filein2)
  mwdict = init_mw(filein1) # mwdict[L] = H-code, without leading 'H'

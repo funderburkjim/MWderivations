@@ -2,29 +2,62 @@
    Dec 2, 2020. 
    
 """
-import codecs,re,sys
+import codecs,re,sys  # codecs kept: write_html may use it; see grep before removing
 import transcoder
 transcoder.transcoder_set_dir("transcoder");
 transcode = transcoder.transcoder_processElements
 
 hwcpd_dict={} # module global
 
+# --- Precompiled patterns: these run in per-record loops over 220,248 records;
+# string-pattern re.sub/re.search re-resolve the re module cache on every call.
+PART_DASH = re.compile(r'-').split
+PART_AT = re.compile(r'@').split
+PART_TILDE = re.compile(r'~').split
+PART_COLON = re.compile(r':').split
+PART_SPACES = re.compile(r' +').split
+PART_TAB = re.compile(r'\t').split
+SUB_CLEAN = re.compile(r'[~@-]')
+SUB_TDASH = re.compile(r'[~-]')
+SUB_TA = re.compile(r'[~@]')
+SUB_T = re.compile(r'~')
+SUB_A = re.compile(r'@')
+SUB_TILDEAT = re.compile(r'~@')
+AK_DASHES = re.compile(r'-+')
+AK_SR = re.compile(r'<sr1?/>')      # <sr/>, <sr1/>
+AK_SRS = re.compile(r'<srs1?/>')    # <srs/>, <srs1/>
+AK_SHORTLONG = re.compile(r'<shortlong/>')
+AK_ROOT = re.compile(r'</?root>')   # <root>, </root>
+AK_ACCENTS = re.compile(r'[/\^]')
+AK_TILDE = re.compile(r'-?~-?')     # leave ~, but remove neighboring '-'
+LEX_CODE = re.compile(r'^(m|f|n|ind|LEXID|INFLECTID|LOAN|NONE|VERB|ICF|SEE)')
+H_ABC = re.compile(r'^([1-4])([ABC])$')
+NAN_PARENT = re.compile(r'^(.*[ai])n$')
+SAM_LABIAL = re.compile(r'sam([pPbBm])')
+SAMM_LABIAL = re.compile(r'saM([pPbBm])')
+SAN_DENTAL = re.compile(r'san([tTdDn])')
+SAMM_DENTAL = re.compile(r'saM([tTdDn])')
+SAM_KX = re.compile(r'sam(kx)')
+SAMM_KX = re.compile(r'saM(kx)')
+NOTE_PREFIX = re.compile(r':.*$')
+NOTE_QUESTION = re.compile(r'[?]$')
+
 def adjust_key2(x):
- x = re.sub(r'-+','-',x)
- x = re.sub(r'<sr1?/>','~',x) # <sr/>, <sr1/>
- x = re.sub(r'<srs1?/>','@',x) # <srs/>, <srs1/>
- x = re.sub(r'<shortlong/>','',x)
- x = re.sub(r'</?root>','',x) # <root>, </root>
- x = re.sub(r'[/\^]','',x) # accents
- #x = re.sub(r'~','',x)  # remove entirely. This is done for step1/all.txt
- x = re.sub(r'-?~-?','~',x)  # leave ~, but remove neighboring '-'
+ x = AK_DASHES.sub('-',x)
+ x = AK_SR.sub('~',x) # <sr/>, <sr1/>
+ x = AK_SRS.sub('@',x) # <srs/>, <srs1/>
+ x = AK_SHORTLONG.sub('',x)
+ x = AK_ROOT.sub('',x) # <root>, </root>
+ x = AK_ACCENTS.sub('',x) # accents
+ #x = SUB_T.sub('',x)  # remove entirely. This is done for step1/all.txt
+ x = AK_TILDE.sub('~',x)  # leave ~, but remove neighboring '-'
  return x
 
 class Analysis(object):
  def __init__(self,line,option):
   line = line.rstrip('\r\n')
   self.line = line
-  parts = re.split('\t',line)
+  parts = PART_TAB(line)
   nparts=len(parts)
   if (option == 'init') and (nparts == 5):
    pass
@@ -38,7 +71,7 @@ class Analysis(object):
   # July 25, 2016
   self.adjust_key2()
   # use self.lex to get self.type (type of record)
-  m = re.search(r'^(m|f|n|ind|LEXID|INFLECTID|LOAN|NONE|VERB|ICF|SEE)',self.lex)
+  m = LEX_CODE.search(self.lex)
   if not m:
    print("Analysis. UNEXPECTED lex:",self.lex.encode('utf-8'))
    print("  line=",line.encode('utf-8'))
@@ -106,7 +139,7 @@ class Analysis(object):
 
 
 def init_analysis(filein,option):
- with codecs.open(filein,"r","utf-8") as f:
+ with open(filein,encoding="utf-8",newline='') as f:
   recs = [Analysis(x,option) for x in f]
  print(len(recs),"records read from",filein)
  return recs
@@ -147,7 +180,7 @@ def init_parentsa(recs):
   #if rec.status != 'TODO':
   # continue
   H = rec.H
-  m = re.search(r'^([1-4])([ABC])$',H)
+  m = H_ABC.search(H)
   if not m:
    continue
   H0=m.group(1)
@@ -165,19 +198,19 @@ def init_parentsa(recs):
    rec0.childrena.append(rec)
 
 def analysis2_noparts(rec):
-  found = rec.lex.startswith('LOAN') or (not re.search(r'[~@-]',rec.key2))
+  found = rec.lex.startswith('LOAN') or (not SUB_CLEAN.search(rec.key2))
   if found:
    (rec.analysis,rec.status,rec.note)=(rec.key2,'DONE','noparts')
 
 def analysis2_wsfx(rec,wrecs):
   drec = hwcpd_dict
-  parts = re.split(r'-',rec.key2)
+  parts = PART_DASH(rec.key2)
   parentRec=rec.parent
   if parentRec == None:
    return
   lastpart=parts[-1]
   firstpart = ''.join(parts[0:-1])
-  firstpart = re.sub(r'[~@-]','',firstpart)
+  firstpart = SUB_CLEAN.sub('',firstpart)
   #if True and (rec.key1 == 'anAgAstva'):
   # print([rec.key1,rec.key2,firstpart,lastpart,"parent=%s"%parentRec])
   # Jan 31, 2016 require that firstpart be a substantive
@@ -190,7 +223,7 @@ def analysis2_wsfx(rec,wrecs):
 
 def analysis2_pfxderiv(rec):
   drec = hwcpd_dict
-  parts = re.split(r'-',rec.key2)
+  parts = PART_DASH(rec.key2)
   parentRec=rec.parent
   if parentRec == None:
    return
@@ -218,11 +251,11 @@ class Whitney_sfx(object):
  def __init__(self,line):
   line = line.rstrip('\r\n')
   self.line = line
-  (self.key,self.ref) = re.split(r' +',line)
+  (self.key,self.ref) = PART_SPACES(line)
   Whitney_sfx.d[self.key] = self.ref
 
 def init_Whitney_sfx(filein):
- with codecs.open(filein,"r","utf-8") as f:
+ with open(filein,encoding="utf-8",newline='') as f:
   recs = [Whitney_sfx(x) for x in f if (not x.startswith(';'))]
  print(len(recs),"records read from",filein)
  return recs
@@ -233,14 +266,14 @@ class Whitney_deriv(object):
  def __init__(self,line):
   line = line.rstrip('\r\n')
   self.line = line
-  (self.L,self.key1,self.key2,self.root,self.prefixes,self.analysis,self.derivstring) = re.split('\t',line)
-  self.pfxderivs = re.split(r' +',self.derivstring)
+  (self.L,self.key1,self.key2,self.root,self.prefixes,self.analysis,self.derivstring) = PART_TAB(line)
+  self.pfxderivs = PART_SPACES(self.derivstring)
   Whitney_deriv.d[self.L] = self
   for pfxderiv in self.pfxderivs:
    Whitney_deriv.d1[pfxderiv]=self
 
 def init_Whitney_deriv(filein):
- with codecs.open(filein,"r","utf-8") as f:
+ with open(filein,encoding="utf-8",newline='') as f:
   recs = [Whitney_deriv(x) for x in f if (not x.startswith(';'))]
  print(len(recs),"records read from",filein)
  return recs
@@ -334,7 +367,7 @@ def additional_forms(rec):
  if rec.type not in ['S','NONE']: 
   return forms
  key1 = rec.key1
- lexparts = re.split(r':',rec.lex)
+ lexparts = PART_COLON(rec.lex)
  for lex in lexparts:
   form = gender_form(key1,lex)
   forms.append(form)
@@ -352,20 +385,20 @@ def additional_forms(rec):
  for x in inflected_forms(key1):
   forms.append(x)
  # July 25, 2016.  anusvAra variants.
- key1a = re.sub(r'sam([pPbBm])',r'saM\1',key1)
- key1b = re.sub(r'saM([pPbBm])',r'sam\1',key1)
+ key1a = SAM_LABIAL.sub(r'saM\1',key1)
+ key1b = SAMM_LABIAL.sub(r'sam\1',key1)
  if key1a != key1:
   forms.append(key1a)
  if key1b != key1:
   forms.append(key1b)
- key1a = re.sub(r'san([tTdDn])',r'saM\1',key1)
- key1b = re.sub(r'saM([tTdDn])',r'san\1',key1)
+ key1a = SAN_DENTAL.sub(r'saM\1',key1)
+ key1b = SAMM_DENTAL.sub(r'san\1',key1)
  if key1a != key1:
   forms.append(key1a)
  if key1b != key1:
   forms.append(key1b)
- key1a = re.sub(r'sam(kx)',r'saM\1',key1)
- key1a = re.sub(r'saM(kx)',r'sam\1',key1)
+ key1a = SAM_KX.sub(r'saM\1',key1)
+ key1a = SAMM_KX.sub(r'sam\1',key1)
  if key1a != key1:
   forms.append(key1a)
  if key1b != key1:
@@ -446,7 +479,7 @@ def compound_pairP(parent,x,y):
   return True
  # other special cases
  # For nouns ending in 'in' or 'an', the compound form drops the 'n'
- m = re.search(r'^(.*[ai])n$',parent) 
+ m = NAN_PARENT.search(parent)
  if m and ( m.group(1) == x):
   return True
  return False
@@ -457,14 +490,14 @@ def analysis2_cpd_nan(rec):
   if rec.H not in ['1','2']:
    # only do this analysis for H1 or H2 case
    return
-  parts = re.split(r'-',rec.key2)
+  parts = PART_DASH(rec.key2)
   for ipart in [1]:
    firstpart = ''.join(parts[0:ipart])
    if firstpart not in ['a','an']:
     continue
    lastpart = ''.join(parts[ipart:])
-   #firstpart = re.sub(r'[~@-]','',firstpart)
-   lastpart = re.sub(r'[~@-]','',lastpart)
+   #firstpart = SUB_CLEAN.sub('',firstpart)
+   lastpart = SUB_CLEAN.sub('',lastpart)
    if lastpart in drec:
     # success
     rec.analysis = "%s-%s" %(firstpart,lastpart)
@@ -481,7 +514,7 @@ def analysis2_cpd_nan(rec):
     return 
    # example a-garta-skandya
    # check if all parts (but the first,'a' or 'an') is a substantivep
-   remainingparts = [re.sub('~@','',part) for part in parts[1:]]
+   remainingparts = [SUB_TILDEAT.sub('',part) for part in parts[1:]]
    notfounds = [x for x in remainingparts if x not in drec]
    if len(notfounds)==0:
     # success
@@ -497,14 +530,14 @@ def analysis2_cpd3(rec):
   parentRec=rec.parent
   if (not parentRec) or (not parentRec.substantiveP()):
    return
-  parts = re.split(r'-',rec.key2)
+  parts = PART_DASH(rec.key2)
   nparts = len(parts)
   parentKey = parentRec.key1
   starFlag=False
   star = '*'
   for ipart in xrange(1,nparts):
    firstpart = ''.join(parts[0:ipart])   
-   firstpart = re.sub(r'[~@-]','',firstpart)
+   firstpart = SUB_CLEAN.sub('',firstpart)
    #if (firstpart != parentKey):
    # continue
    # are all of the remaining parts compound components?
@@ -512,7 +545,7 @@ def analysis2_cpd3(rec):
    ok = True
    okparts=[]
    for p in lastparts:
-    p = re.sub(r'[~@-]','',p)
+    p = SUB_CLEAN.sub('',p)
     if p in drec:
      okparts.append(p)
      continue
@@ -555,12 +588,12 @@ def prev_analysis2_cpd3(rec):
   parentRec=rec.parent
   if (not parentRec) or (not parentRec.substantiveP()):
    return
-  parts = re.split(r'-',rec.key2)
+  parts = PART_DASH(rec.key2)
   nparts = len(parts)
   parentKey = parentRec.key1
   for ipart in xrange(1,nparts):
    firstpart = ''.join(parts[0:ipart])   
-   firstpart = re.sub(r'[~@-]','',firstpart)
+   firstpart = SUB_CLEAN.sub('',firstpart)
    #if (firstpart != parentKey):
    # continue
    # are all of the remaining parts compound components?
@@ -568,7 +601,7 @@ def prev_analysis2_cpd3(rec):
    ok = True
    okparts=[]
    for p in lastparts:
-    p = re.sub(r'[~@-]','',p)
+    p = SUB_CLEAN.sub('',p)
     if p not in drec:
      # fails
      ok = False
@@ -604,11 +637,11 @@ def analysis2_cpd4(rec):
   if rec.H not in ['1','2']:
    # only do this analysis for H1 or H2 case
    return
-  parts = re.split(r'-',rec.key2)
+  parts = PART_DASH(rec.key2)
   okparts=[]
   for ipart in xrange(0,len(parts)):
    part = parts[ipart]
-   part = re.sub('~@','',part)
+   part = SUB_TILDEAT.sub('',part)
    if part not in drec:
     return # this analysis fails
    okparts.append(part)
@@ -625,13 +658,13 @@ def previous_analysis2_cpd1(rec):
   if (not parentRec) or (not parentRec.substantiveP()):
    return
   parentKey = parentRec.key1
-  parts = re.split(r'-',rec.key2)
+  parts = PART_DASH(rec.key2)
   nparts = len(parts)
   for ipart in xrange(1,nparts):
    firstpart = ''.join(parts[0:ipart])
    lastpart = ''.join(parts[ipart:])
-   firstpart = re.sub(r'[~@-]','',firstpart)
-   lastpart = re.sub(r'[~@-]','',lastpart)
+   firstpart = SUB_CLEAN.sub('',firstpart)
+   lastpart = SUB_CLEAN.sub('',lastpart)
    #if not (firstpart==parentRec.key1):
    # continue
    # Recode so cpd2 is not needed
@@ -677,7 +710,7 @@ def analysis2_cpd1(rec):
  #if rec.key1 == 'uKAsaMBaraRa':
  # print(rec.key1,"has parentKeys=",parentKeys)
  #parentKey = parentRec.key1
- parts = re.split(r'-',rec.key2)
+ parts = PART_DASH(rec.key2)
  nparts = len(parts)
  # find the break point identifying the parent
  # There may be no such point. 
@@ -687,8 +720,8 @@ def analysis2_cpd1(rec):
  for ipart in xrange(1,nparts):
   firstpart = ''.join(parts[0:ipart])
   lastpart = ''.join(parts[ipart:])
-  firstpart = re.sub(r'[~@-]','',firstpart)
-  lastpart = re.sub(r'[~@-]','',lastpart)
+  firstpart = SUB_CLEAN.sub('',firstpart)
+  lastpart = SUB_CLEAN.sub('',lastpart)
   for parentKey in parentKeys:
    if  ((firstpart==parentKey) or compound_pairP(parentKey,firstpart,lastpart)):
     firstparts.append((ipart,firstpart,lastpart))
@@ -729,7 +762,7 @@ def analysis2_cpd1(rec):
  lastpart = ''.join(parts[ipart:])
  if '@' in lastpart:
   # possibly could analyze further, but assume lastpart is just X@Y
-  lastpart = re.sub(r'[~-]','',lastpart) 
+  lastpart = SUB_TDASH.sub('',lastpart) 
   srsparts = floating_srs(lastpart)
   if srsparts:
    # success
@@ -751,13 +784,13 @@ def analysis2_cpd1a(rec):
   if (not parentRec) or (not parentRec.substantiveP()):
    return
   parentkey1=parentRec.key1
-  parts = re.split(r'-',rec.key2)
+  parts = PART_DASH(rec.key2)
   nparts = len(parts)
   for ipart in xrange(1,nparts):
    firstpart = ''.join(parts[0:ipart])
    lastpart = ''.join(parts[ipart:])
-   firstpart = re.sub(r'[~@-]','',firstpart)
-   lastpart = re.sub(r'[~@-]','',lastpart)
+   firstpart = SUB_CLEAN.sub('',firstpart)
+   lastpart = SUB_CLEAN.sub('',lastpart)
    g = gender_formP(parentkey1,firstpart)
    if not g:
     g = inflected_form(parentkey1,firstpart,parentRec.lex,rec)
@@ -808,16 +841,16 @@ def floating_srs(key2):
   # at 'the' @ point in key2, 
   # AND both x and y are known substantives
   drec = hwcpd_dict
-  parts = re.split(r'@',key2)
+  parts = PART_AT(key2)
   if len(parts) == 1: # no @
    return None
   #if (not parentRec) or (not parentRec.substantiveP()):
    # Jan 31, 2016 require that firstpart be a substantive
   # return
   lastpart0=parts[-1]  # split at the last '@', if there is more than one '@'
-  lastpart0 = re.sub(r'[~@-]','',lastpart0)
+  lastpart0 = SUB_CLEAN.sub('',lastpart0)
   firstpart = ''.join(parts[0:-1])
-  firstpart = re.sub(r'[~@-]','',firstpart)
+  firstpart = SUB_CLEAN.sub('',firstpart)
   firstpart0 = firstpart[0:-1] # all but last character, which is the sandhi
   c0 = firstpart[-1] # last character
   if c0 not in presandhi_hash:
@@ -840,7 +873,7 @@ def floating_srs(key2):
 def previ_floating_compounds(lastpart,allowOne=False):
  drec = hwcpd_dict
  lastanswers=[]
- lparts = re.split(r'-',lastpart)
+ lparts = PART_DASH(lastpart)
  lpartitions = partition(lparts)
  for ipartition in xrange(0,len(lpartitions)):
   if (ipartition == 0) and (not allowOne):
@@ -848,7 +881,7 @@ def previ_floating_compounds(lastpart,allowOne=False):
   lpartition = lpartitions[ipartition]
   subwords=[''.join(subseq) for subseq in lpartition]
   # remove @,~ from each subword
-  subwords1 = [re.sub(r'[~@]','',subword) for subword in subwords]
+  subwords1 = [SUB_TA.sub('',subword) for subword in subwords]
   okwords = [subword for subword in subwords1 if subword in drec]
   if len(okwords) == len(subwords1):
    lastpart1 = '-'.join(okwords)
@@ -864,7 +897,7 @@ def floating_compounds(lastpart,allowOne=False):
  star='*'
  drec = hwcpd_dict
  lastanswers=[]
- lparts = re.split(r'-',lastpart)
+ lparts = PART_DASH(lastpart)
  lpartitions0 = partition(lparts)
  # sort this way so lpartitions[0] == lparts
  lpartitions = sorted(lpartitions0,key=lambda p: len(p), reverse=True)
@@ -875,9 +908,9 @@ def floating_compounds(lastpart,allowOne=False):
   subwords=[''.join(subseq) for subseq in lpartition]
   okwords=[]
   for subword in subwords:
-   subword1 = re.sub(r'[~]','',subword)
+   subword1 = SUB_T.sub('',subword)
    # First, try removing any @ 
-   subword2 = re.sub(r'[@]','',subword1)
+   subword2 = SUB_A.sub('',subword1)
    if subword2 in drec:
     okwords.append(subword2)
     continue
@@ -921,7 +954,7 @@ def analysis2_srs2(rec):
   This catches vidyA@~DirAja-tIrTa where srs1 does not
  """
  drec = hwcpd_dict
- parts = re.split(r'@',rec.key2)
+ parts = PART_AT(rec.key2)
  parentRec=rec.parent
  if len(parts) == 1: # no @
   return
@@ -932,7 +965,7 @@ def analysis2_srs2(rec):
  ipart=None
  for i in xrange(1,len(parts)):
   part = ''.join(parts[0:i])
-  part = re.sub(r'[~-]','',part)
+  part = SUB_TDASH.sub('',part)
   if part[0:-1]==parentRec.key1[0:-1]:
    ipart=i
    break
@@ -941,9 +974,9 @@ def analysis2_srs2(rec):
   return
  # continue with analysis
  firstpart = ''.join(parts[0:i])
- firstpart = re.sub(r'[~-]','',firstpart)
+ firstpart = SUB_TDASH.sub('',firstpart)
  #lastpart0=parts[-1]
- #lastpart0 = re.sub(r'[~@-]','',lastpart0)
+ #lastpart0 = SUB_CLEAN.sub('',lastpart0)
  firstpart0 = firstpart[0:-1] # all but last character, which is the sandhi
  c0 = firstpart[-1:] # last character
  presandhi = presandhi_hash[c0]
@@ -959,7 +992,7 @@ def analysis2_srs2(rec):
   # no luck. Should not happen
   return
  lastpart0 = ''.join(parts[ipart:])
- lastpart0 = re.sub(r'~','',lastpart0)
+ lastpart0 = SUB_T.sub('',lastpart0)
  lastanswers=[]
  for beg in srsbegs:
   # analyze the rest of the word. 
@@ -973,7 +1006,7 @@ def analysis2_srs2(rec):
   for temp in current_lastanswers:
    lastanswers.append(temp)
   """
-  lparts = re.split(r'-',lastpart)
+  lparts = PART_DASH(lastpart)
   lpartitions = partition(lparts)
   for ipartition in xrange(0,len(lpartitions)):
    lpartition = lpartitions[ipartition]
@@ -1004,7 +1037,7 @@ def analysis2_srs3(rec):
  allowed.
  """
  drec = hwcpd_dict
- parts = re.split(r'@',rec.key2)
+ parts = PART_AT(rec.key2)
  parentRec=rec.parent
  if len(parts) == 1: # no @
   return
@@ -1012,7 +1045,7 @@ def analysis2_srs3(rec):
  # return
  # continue with analysis
  firstpart = parts[0]
- firstpart = re.sub(r'[~-]','',firstpart)
+ firstpart = SUB_TDASH.sub('',firstpart)
  firstpart0 = firstpart[0:-1] # all but last character, which is the sandhi
  c0 = firstpart[-1:] # last character
  presandhi = presandhi_hash[c0]
@@ -1028,7 +1061,7 @@ def analysis2_srs3(rec):
   # no luck. Should not happen
   return
  lastpart0 = ''.join(parts[1:])
- lastpart0 = re.sub(r'~','',lastpart0)
+ lastpart0 = SUB_T.sub('',lastpart0)
  lastanswers=[]
  for beg in srsbegs:
   # analyze the rest of the word. 
@@ -1072,12 +1105,12 @@ def pfx1_main(key2):
  """ main logic of analysis2_pfx1, but doesn't use the 'rec'
  """
  drec = hwcpd_dict
- parts = re.split(r'-',key2)
+ parts = PART_DASH(key2)
  if len(parts)==1:
   return None
  firstpart=parts[0]
  lastpart = ''.join(parts[1:])
- lastpart = re.sub(r'[~@-]','',lastpart)
+ lastpart = SUB_CLEAN.sub('',lastpart)
  if not (firstpart in known_prefixes):
   return
  if  (lastpart in drec):
@@ -1143,12 +1176,12 @@ def analysis2_pfx1(rec):
 
 def prev_analysis2_pfx1(rec):
  drec = hwcpd_dict
- parts = re.split(r'-',rec.key2)
+ parts = PART_DASH(rec.key2)
  if len(parts)==1:
   return
  firstpart=parts[0]
  lastpart = ''.join(parts[1:])
- lastpart = re.sub(r'[~@-]','',lastpart)
+ lastpart = SUB_CLEAN.sub('',lastpart)
  if not (firstpart in known_prefixes):
   return
  if  (lastpart in drec):
@@ -1180,12 +1213,12 @@ def prev_analysis2_pfx1(rec):
 
 def analysis2_pfx2(rec):
  drec = hwcpd_dict
- parts = re.split(r'~',rec.key2)
+ parts = PART_TILDE(rec.key2)
  if len(parts)==1:
   return
  firstpart=parts[0]
  lastpart = ''.join(parts[1:])
- lastpart = re.sub(r'[~@-]','',lastpart)
+ lastpart = SUB_CLEAN.sub('',lastpart)
  if not (firstpart in known_prefixes):
   return # not applicable
  if (lastpart in drec):
@@ -1287,7 +1320,7 @@ def inflected_form(b,a,lexb,lexa):
  if b.endswith('A') and ((b[0:-1]+'ayA')==a):
   return '4' # dative of noun ending in 'A'
  if b.endswith('a') and ((b[0:-1]+'ayA')==a):
-  lexparts=re.split(r':',lexb)
+  lexparts=PART_COLON(lexb)
   if ('f' in lexparts) or ('f#A' in lexparts):
    return '3' # 'b' is an adjective in 'a'.
  if b.endswith('i') and ((b[0:-1]+'O')==a):
@@ -1465,7 +1498,7 @@ def analyze_rec_fauxcpd(recorig,wrecs,zipped,unimplemented):
   pass
  else:
   return  # this analysis not applicable
- parts = re.split(r'~',recorig.key2)
+ parts = PART_TILDE(recorig.key2)
  if len(parts)!=2:
   # in case of more than 1 '~', this analysis does not apply
   return
@@ -1641,7 +1674,7 @@ def write_fields(rec):
  return a
 
 def write_txt(recs,fileout):
- with codecs.open(fileout,"w","utf-8") as f:
+ with open(fileout,"w",encoding="utf-8",newline='') as f:
   n1 = 0  # number of parents
   n2 = 0  # number of children in total
   for rec in recs:
@@ -1689,7 +1722,7 @@ The columns of the table are:
   out = '|'.join(fields)
   out = '|%s|'%out
   outarr.append(out)
- with codecs.open(fileout,"w","utf-8") as f:
+ with open(fileout,"w",encoding="utf-8",newline='') as f:
   for out in outarr:
    f.write(out + '\n')
  print(n1,"records written to",fileout)
@@ -1767,7 +1800,7 @@ The columns of the table are:
 </body>
 </html>""".splitlines()
  outarr = outarr + temp
- with codecs.open(fileout,"w","utf-8") as f:
+ with open(fileout,"w",encoding="utf-8",newline='') as f:
   for out in outarr:
    f.write(out + '\n')
  print(n1,"records written to",fileout)
@@ -1810,7 +1843,7 @@ if __name__ == "__main__":
   print(fileout,"not changed for option=",option)
   exit(0)
 
- fout = codecs.open(fileout,"w","utf-8")
+ fout = open(fileout,"w",encoding="utf-8",newline='')
  for rec in recs:
   fout.write('%s\n' % rec) # use __repr__ to generate default form
  fout.close()
@@ -1819,8 +1852,8 @@ if __name__ == "__main__":
  c = Counter()
  for rec in recs:
   # aggregate some items
-  note = re.sub(r':.*$','',rec.note)
-  note = re.sub(r'[?]$','',note)
+  note = NOTE_PREFIX.sub('',rec.note)
+  note = NOTE_QUESTION.sub('',note)
   x = "%4s %s" %(rec.status,note)
   c[x]+=1
  #for x,n in c.iteritems():
