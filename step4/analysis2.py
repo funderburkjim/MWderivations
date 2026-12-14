@@ -1011,17 +1011,26 @@ def analysis2_cpd_hub(rec):
    for (end,beg) in presandhi_hash[pre[-1]]:
     candidates.append((pre[0:-1]+end,beg+post))
   for (firstpart,lastpart) in candidates:
-   if firstpart not in parentKeys:
+   # the parent may be joined to the next member by sandhi
+   # (tiryag-yony~anvaya, parent tiryagyoni)
+   matched = None
+   for parentKey in parentKeys:
+    if firstpart == parentKey:
+     matched = ''
+     break
+    if compound_pairP(parentKey,firstpart,lastpart):
+     matched = ':sandhi'
+   if matched is None:
     continue
    # the second part may also be a VERB record or an inflected substantive,
    # as in cpd_verb / cpd_infl (anekA@l -> al is a root record)
-   kind = ''
+   kind = matched
    if lastpart in drec:
     pass
    elif inflected_substantives(lastpart):
-    kind = ':infl'
+    kind = kind + ':infl'
    elif lastpart in verbdict:
-    kind = ':verb'
+    kind = kind + ':verb'
    else:
     continue
    # success
@@ -1573,9 +1582,10 @@ def inflected_substantives(a):
    if b not in drec:
     continue
    rec = drec[b]
-   if isinstance(rec,list):  # participle stems
+   if isinstance(rec,list):  # participle stems: no lex attribute
     rec = rec[0]
-   g = inflected_form(b,a,rec.lex,'m')
+   lexb = getattr(rec,'lex','m')
+   g = inflected_form(b,a,lexb,'m')
    if g:
     hits.append((b,g))
   return hits

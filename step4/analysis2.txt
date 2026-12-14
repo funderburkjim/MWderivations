@@ -70399,7 +70399,7 @@
 3	85166	tiryagyoni	tiryag-yoni	f	tiryag-yoni	DONE	cpd1
 3B	85167	tiryagyoni	tiryag-yoni	m:f:n	tiryagyoni	DONE	gender:m of tiryagyoni
 4	85168	tiryagyonigamana	tiryag-yoni-gamana	n	tiryagyoni-gamana	DONE	cpd1
-4	85169	tiryagyonyanvaya	tiryag-yony~anvaya	m		TODO	init:parent=tiryagyoni
+4	85169	tiryagyonyanvaya	tiryag-yony~anvaya	m	tiryagyony-anvaya	DONE	cpd_hub:sandhi
 4B	85170	tiryagyoninyanvaya	tiryag-yoni~nyanvaya	m:f:n		TODO	init
 3	85170.1	tiryagvalana	tiryag-valana	n	tiryag-valana	DONE	cpd1
 3	85171	tiryagvAtasevA	tiryag-vAta-sevA	f	tiryag-vAta-sevA	DONE	cpd3
@@ -97173,7 +97173,7 @@
 3	116049	parakaTA	para-kaTA	f	para-kaTA	DONE	cpd1
 3	116050	parakaragata	para-kara-gata	m:f:n	para-kara-gata	DONE	cpd3
 3	116051	parakarman	para-karman	n	para-karman	DONE	cpd1
-4	116052	parakarmanirata	para-karma~nirata	m		TODO	init:parent=parakarman
+4	116052	parakarmanirata	para-karma~nirata	m	parakarma-nirata	DONE	cpd_hub:sandhi
 3	116053	parakalatra	para-kalatra	n	para-kalatra	DONE	cpd1
 4	116054	parakalatrABigamana	para-kalat~rA@Bigamana	n	parakalatra+aBigamana	DONE	srs2
 3	116055	parakAyapraveSana	para-kAya-praveSana	n	para-kAya-praveSana	DONE	cpd3
@@ -214603,13 +214603,13 @@
 4	258332.2	svAtmAnandavivarDinI	svA@t~mA@nanda-vivarDinI	f	(svAtma+ananda,svAtma+Ananda)-vivarDinI	DONE	cpd5
 4	258332.25	svAtmAnandastotra	svA@t~mA@nanda-stotra	n	(svAtma+ananda,svAtma+Ananda)-stotra	DONE	cpd5
 4	258332.3	svAtmAnandopadeSa	svA@t~mA@nando@padeSa	m		TODO	init:parent=svAtman
-4	258332.35	svAtmAnuboDa	svA@t~mA@nuboDa	m		TODO	init:parent=svAtman
-4	258332.4	svAtmAnuBava	svA@t~mA@nuBava	m		TODO	init:parent=svAtman
+4	258332.35	svAtmAnuboDa	svA@t~mA@nuboDa	m	svAtma-anuboDa	DONE	cpd_hub:sandhi
+4	258332.4	svAtmAnuBava	svA@t~mA@nuBava	m	svAtma-anuBava	DONE	cpd_hub:sandhi
 4	258332.45	svAtmAnurUpaRa	svA@t~mA@nurUpaRa	n		TODO	init:parent=svAtman
 4	258333	svAtmArAma	svA@t~mA@rAma	m:f:n	sva+AtmArAma	DONE	srs3
 4B	258334	svAtmArAma	svA@t~mA@rAma	m	svAtmArAma	DONE	gender:m of svAtmArAma
-4	258335	svAtmAvaboDa	svA@t~mA@vaboDa	m		TODO	init:parent=svAtman
-4	258335.1	svAtmopadeSa	svA@t~mo@padeSa	m		TODO	init:parent=svAtman
+4	258335	svAtmAvaboDa	svA@t~mA@vaboDa	m	svAtma-avaboDa	DONE	cpd_hub:sandhi
+4	258335.1	svAtmopadeSa	svA@t~mo@padeSa	m	svAtma-upadeSa	DONE	cpd_hub:sandhi
 3	258336	svAtmIBAva	svA@tmI-BAva	m	sva+AtmIBAva	DONE	srs2
 3	258337	svAdAna	svA@dAna	n	sva+adAna,sva+AdAna	DONE	srs2?
 3	258338	svADikAra	svA@DikAra	m	sva+aDikAra	DONE	srs2

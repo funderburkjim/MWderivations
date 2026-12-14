@@ -430,17 +430,22 @@ boundary that cpd1's '-' splitting cannot see, e.g.
   indra~s-vat   parent indra
 Accepts only when the parent matches exactly on one side of the hub and the
 other side is an attested headword -- no further guessing.
-  35 DONE cpd_hub   (TODO 5667 -> 5481 after the later tail resolvers)
+  41 DONE cpd_hub   (TODO 5667 -> 5475 after the later tail resolvers)
+The parent may also be joined to the next member by sandhi (compound_pairP):
+  tiryag-yony~anvaya, parent tiryagyoni   6 of the 41 (note cpd_hub:sandhi)
+Measured and not shipped: 14 rows where the parent spans the hub boundary
+(dar~man, parent darma) -- the split is right but the parent relation is
+coincidental, so it is not evidence.
 The second part may also be a VERB record or an inflected substantive (the
 same resolvers as cpd_verb/cpd_infl), recorded in the note as
 cpd_hub:verb / cpd_hub:infl -- 6 and 17 of the 35.
 todo_report.py classifies what still blocks the remaining TODO records.
 
-* TODO analysis, 13-12-2026 (5481 left)
+* TODO analysis, 13-12-2026 (5475 left)
 The buckets from todo_report.py, and what each one needs:
  1590 tail_absent            the second part is no headword at all
  1071 no_parent              no parent record was identified
-  883 hub_no_parent_match    a hub boundary exists, the parent is inside it
+  870 hub_no_parent_match    a hub boundary exists, the parent is inside it
   812 parent_not_substantive the parent is a VERB/ICF/SEE record
   499 hub_tail_unresolved    parent resolves at the hub, the rest does not
   494 stem_variant           parent is not a prefix (agni vs agnI-)
