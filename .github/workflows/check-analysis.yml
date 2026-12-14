@@ -1,8 +1,8 @@
 name: check-analysis
 
-# Re-runs the step4 analysis pipeline and requires its output to be identical
-# to the committed step4/analysis2.txt.  Guards against silent regressions:
-# a python2->python3 port once dropped 96% of the analyses with exit code 0.
+# Re-runs the pipeline stages and requires their output to be identical to the
+# committed data files.  Guards against silent regressions: a python2->python3
+# port once dropped 96% of the analyses with exit code 0.
 
 on:
   push:
@@ -12,6 +12,9 @@ on:
       - 'step4/all.txt'
       - 'step4/analysis2.txt'
       - 'step4/auxiliary/**'
+      - 'compounds/**.py'
+      - 'compounds/compounds.txt'
+      - 'compounds/compounds.html'
       - '.github/workflows/check-analysis.yml'
   pull_request:
     paths:
@@ -19,6 +22,9 @@ on:
       - 'step4/all.txt'
       - 'step4/analysis2.txt'
       - 'step4/auxiliary/**'
+      - 'compounds/**.py'
+      - 'compounds/compounds.txt'
+      - 'compounds/compounds.html'
       - '.github/workflows/check-analysis.yml'
   workflow_dispatch:
 
@@ -26,7 +32,7 @@ permissions:
   contents: read
 
 jobs:
-  check:
+  check-analysis:
     runs-on: ubuntu-latest
     timeout-minutes: 10
     steps:
@@ -37,3 +43,15 @@ jobs:
       - name: Re-run analysis and compare with analysis2.txt
         working-directory: step4
         run: python check_analysis.py -v
+
+  check-compounds:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.x'
+      - name: Re-run compounds and compare with compounds.txt / compounds.html
+        working-directory: compounds
+        run: python check_compounds.py

@@ -8,4 +8,7 @@ python compounds.py txt ../step4/all.txt compounds.txt
 
 python compounds.py html ../step4/all.txt compounds.html
 
+Check a run against the committed output (also run in CI):
+python3 check_compounds.py
+
 

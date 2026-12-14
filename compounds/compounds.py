@@ -1787,7 +1787,8 @@ if __name__ == "__main__":
   write_html(recs,fileout)
  else:
   print('unknown option',option)
- exit(1)
+  exit(1)
+ sys.exit(0)  # the code below is a leftover of the analysis2.py copy it grew from
 
  init_parents(recs)
  init_parentsa(recs)
