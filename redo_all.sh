@@ -1,4 +1,3 @@
-echo "step2 now considered obsolete."
 echo "---------------------------------------"
 echo "recomputing step3"
 echo "---------------------------------------"

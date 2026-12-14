@@ -3,7 +3,7 @@ step3  Use H-code to help with samasa
 * lexnorm-all.txt - referenced from MWlexnorm/step1b/
  From funderburkjim/MWlexnorm/step1b repository in directory step1b
  Note to self: lexnorm-all.txt takes the place of '1b.txt' in oldmapnorm.
-  From within step2 directory,
+  From within the step4/auxiliary directory,
   cp ../../MWlexnorm/step1b/lexnorm-all.txt .
  File has 198467 lines.
  Each line contains 4 tab-delimited fields:
@@ -420,8 +420,7 @@ python pfxderiv.py deriv.txt verb-prep4-gati2-complete.out pfxderiv.txt
 The live scripts of this stage run under Python 3 now (analysis2.py,
 scharfsandhi.py, partition.py, init_icf.py, merge.py, mw_extract.py,
 normkey2.py, auxiliary/pfxderiv.py) and redo.sh calls python3.  The py2-era
-.pyc files next to them are inert and were left in place; old/ and unused/
-were not touched.
+.pyc files next to them are inert and were left in place.
 Verified on real data:
   analysis2.py  byte-identical to analysis2.txt (220248 records, 9095 TODO)
   init_icf.py   byte-identical to auxiliary/icf.txt

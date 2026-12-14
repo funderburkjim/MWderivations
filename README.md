@@ -37,7 +37,6 @@ readme with the full method, field definitions, and data provenance.
 
 | Directory | Role | Key readme | Main output |
 |---|---|---|---|
-| [`step2/`](https://github.com/gasyoun/MWderivations/tree/master/step2) | Earlier version — **now considered obsolete** (see [`redo_all.sh`](https://github.com/gasyoun/MWderivations/blob/master/redo_all.sh)) | [`step2/readme.md`](https://github.com/gasyoun/MWderivations/blob/master/step2/readme.md), [`step2/readme_procedure.org`](https://github.com/gasyoun/MWderivations/blob/master/step2/readme_procedure.org) | [`step2/analysis.txt`](https://github.com/gasyoun/MWderivations/blob/master/step2/analysis.txt) |
 | [`step3/`](https://github.com/gasyoun/MWderivations/tree/master/step3) | Use the H-code to help with *samāsa* (compound) analysis | [`step3/readme.org`](https://github.com/gasyoun/MWderivations/blob/master/step3/readme.org) | [`step3/analysis2.txt`](https://github.com/gasyoun/MWderivations/blob/master/step3/analysis2.txt) |
 | [`step4/`](https://github.com/gasyoun/MWderivations/tree/master/step4) | Revise H-codes to further help the analysis (latest stage) | [`step4/readme.org`](https://github.com/gasyoun/MWderivations/blob/master/step4/readme.org), [`step4/notes.org`](https://github.com/gasyoun/MWderivations/blob/master/step4/notes.org) | [`step4/analysis2.txt`](https://github.com/gasyoun/MWderivations/blob/master/step4/analysis2.txt) |
 | [`compounds/`](https://github.com/gasyoun/MWderivations/tree/master/compounds) | Gather the compounds from `step4/all.txt` into a simplified list | [`compounds/readme.txt`](https://github.com/gasyoun/MWderivations/blob/master/compounds/readme.txt) | [`compounds/compounds.txt`](https://github.com/gasyoun/MWderivations/blob/master/compounds/compounds.txt), [`compounds/compounds.html`](https://github.com/gasyoun/MWderivations/blob/master/compounds/compounds.html) |
@@ -51,7 +50,7 @@ unexplained (`TODO`).
 ### Output format (`analysis2.txt` / `analysis.txt`)
 
 Each line is one MW record, tab-delimited (fields per
-[`step2/readme.md`](https://github.com/gasyoun/MWderivations/blob/master/step2/readme.md)):
+[`step4/readme.org`](https://github.com/gasyoun/MWderivations/blob/master/step4/readme.org)):
 H-code · L-number · key1 · key2 (normalized) · `lex` · analysis · status
 (`NTD`/`DONE`/`TODO`) · note (the last analysis step applied, e.g. `wsfx`,
 `cpd1`, `srs1`, `pfx1`, `gender`).

@@ -24,7 +24,7 @@ step4  Revise H-codes to help with analysis.
 * lexnorm-all.txt - referenced from MWlexnorm/step1b/
  From funderburkjim/MWlexnorm/step1b repository in directory step1b
  Note to self: lexnorm-all.txt takes the place of '1b.txt' in oldmapnorm.
-  From within step2 directory,
+  From within the step4/auxiliary directory,
   cp ../../MWlexnorm/step1b/lexnorm-all.txt .
  File has 198467 lines.
  Each line contains 4 tab-delimited fields:

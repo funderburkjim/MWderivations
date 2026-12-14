@@ -52,3 +52,8 @@ where
    of beginning and ending with parentheses.
 
 There are 25890 lines in participles.txt at the time of this writing.
+
+lexnorm-all.txt, verb_step0a.txt
+  Cached copies of the external sources (MWlexnorm/step1b, MWvlex/step0),
+  moved here when step2/ was retired 14-12-2026.  redo_datasources.sh
+  refreshes them; redo.sh reads them from ../.. or from here.
