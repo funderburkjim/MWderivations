@@ -1,6 +1,6 @@
 # issue15 — обратный (uttarapada-keyed) индекс композитов MW
 
-_Created: 19-07-2026 · Last updated: 19-07-2026_
+_Created: 19-07-2026 · Last updated: 14-12-2026_
 
 Ответ на вторую половину [MWderivations#15](https://github.com/funderburkjim/MWderivations/issues/15)
 («can we generate a table where we see what kind of samasas we have, that have `pāla` on the right
@@ -22,12 +22,12 @@ python issue15/classify_uttarapada.py            # разделение суфф
 
 | Величина | Значение |
 |---|---|
-| строк источника | 12 609 |
-| простых (`+suffix`) пар | 87 188 |
-| несоставных (`-`/`@`) токенов, пропущено | 24 966 |
-| различных uttarapada (правых членов) | **19 435** |
-| различных pūrvapada (левых членов) | 8 809 |
-| слов, встречающихся **с обеих сторон** | **4 050** |
+| строк источника | 12 586 |
+| простых (`+suffix`) пар | 84 719 |
+| несоставных (`-`/`@`) токенов, пропущено | 27 490 |
+| различных uttarapada (правых членов) | **18 899** |
+| различных pūrvapada (левых членов) | 8 699 |
+| слов, встречающихся **с обеих сторон** | **3 976** |
 
 Файлы: [`compounds_reverse_uttarapada.tsv`](https://github.com/gasyoun/MWderivations/blob/master/issue15/compounds_reverse_uttarapada.tsv)
 (`uttarapada · n_left_members · left_members`),
@@ -44,27 +44,27 @@ python issue15/classify_uttarapada.py            # разделение суфф
 
 | класс | типов | % типов | пар | % пар |
 |---|---:|---:|---:|---:|
-| `UTTARAPADA` — настоящий второй член | 19 365 | 99,6 % | 76 817 | 88,5 % |
-| `KRT_STEM_MEMBER` — kṛt-основа в upapada-татпуруше (тоже настоящий член) | 43 | 0,2 % | 4 938 | 5,7 % |
-| `TADDHITA_SUFFIX` — связанный суффикс, **не** член композита | 9 | 0,0 % | 4 691 | 5,4 % |
-| `TADDHITA_SUFFIX_EXT` — то же, расширенный ярус | 18 | 0,1 % | 368 | 0,4 % |
+| `UTTARAPADA` — настоящий второй член | 18 829 | 99,6 % | 74 640 | 88,4 % |
+| `KRT_STEM_MEMBER` — kṛt-основа в upapada-татпуруше (тоже настоящий член) | 43 | 0,2 % | 4 822 | 5,7 % |
+| `TADDHITA_SUFFIX` — связанный суффикс, **не** член композита | 9 | 0,0 % | 4 613 | 5,5 % |
+| `TADDHITA_SUFFIX_EXT` — то же, расширенный ярус | 18 | 0,1 % | 350 | 0,4 % |
 
 **Вывод мягче, чем кажется по верхушке списка: замусорена голова распределения, а не файл.**
-Суффиксов всего 27 типов из 19 435 (0,1 %), но они несут 5,8 % всех пар и занимают три из пяти
+Суффиксов всего 27 типов из 18 899 (0,1 %), но они несут 5,9 % всех пар и занимают три из пяти
 верхних мест:
 
 | правый член | левых членов | класс |
 |---|---:|---|
-| `tva` | 1246 | TADDHITA_SUFFIX |
-| `vat` | 1136 | TADDHITA_SUFFIX |
-| `tā` | 1058 | TADDHITA_SUFFIX |
-| `ja` | 461 | KRT_STEM_MEMBER |
-| `maya` | 421 | TADDHITA_SUFFIX |
-| `pati` | 358 | UTTARAPADA |
-| `kara` | 331 | KRT_STEM_MEMBER |
-| `mat` | 291 | TADDHITA_SUFFIX |
-| `kāra` | 284 | KRT_STEM_MEMBER |
-| `karman` | 274 | UTTARAPADA |
+| `tva` | 1224 | TADDHITA_SUFFIX |
+| `vat` | 1122 | TADDHITA_SUFFIX |
+| `tā` | 1049 | TADDHITA_SUFFIX |
+| `ja` | 450 | KRT_STEM_MEMBER |
+| `maya` | 417 | TADDHITA_SUFFIX |
+| `pati` | 356 | UTTARAPADA |
+| `kara` | 326 | KRT_STEM_MEMBER |
+| `mat` | 283 | TADDHITA_SUFFIX |
+| `kāra` | 278 | KRT_STEM_MEMBER |
+| `karman` | 267 | UTTARAPADA |
 
 ### Поправка к первой формулировке
 

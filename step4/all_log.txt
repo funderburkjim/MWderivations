@@ -1,447 +1,1506 @@
-220248 records from auxiliary/mw_extract.txt
-198444 Lexdata records read from allnom.txt
-10476 records read from ../../MWvlex/step0/verb_step0a.txt
+238933 records from auxiliary/mw_extract.txt
+198458 Lexdata records read from allnom.txt
+10476 records read from auxiliary/verb_step0a.txt
 1015 records read from auxiliary/icf.txt
-allnom.txt UNUSED: 1A	97152	dohada	dohada	f#A
-allnom.txt UNUSED: 3A	138639	praharaRa	pra~haraRa	f#A
-allnom.txt UNUSED: 4A	201724	vizaDaranilaya	viza-Dara-nilaya	f#A
-allnom.txt UNUSED: 3A	78015	jalamAnuza	jala-mAnuza	n
-allnom.txt UNUSED: 1A	81402.1	qiRqika	qiRqika	m
-allnom.txt UNUSED: 3A	199797	viloqana	vi~loqana	f#A
-allnom.txt UNUSED: 3A	13942.1	amaropama	amaro@pama	m:f:n
-allnom.txt UNUSED: 2A	48583.7	kArikA	kArikA	f
-allnom.txt UNUSED: 2A	186625	varAwaka	varAwaka	f#A
-allnom.txt UNUSED: 3B	248225	sumati	su-mati	f#I
-allnom.txt UNUSED: 3B	248226	sumati	su-mati	f#I
-allnom.txt UNUSED: 3B	248227	sumati	su-mati	f#I
-allnom.txt UNUSED: 2A	24810	Apti	Apti	f
-allnom.txt UNUSED: 2A	47760	kAnti	kAnti	f#I
-allnom.txt UNUSED: 2A	136016	pramoda	pra-moda	n
-allnom.txt UNUSED: 2A	82704	tapas	tapas	m
-allnom.txt UNUSED: 2A	98391	dvArika	dvArika	f#ikA
-allnom.txt UNUSED: 2A	126768	puzkara	puzkara	f#A
-allnom.txt UNUSED: 2A	79101	jAlaka	jAlaka	m
-allnom.txt UNUSED: 1B	69439	Gana	Gana	f#A
-allnom.txt UNUSED: 2A	79785	jIvaka	jIvaka	f#ikA
-allnom.txt UNUSED: 2A	123138	pAla	pAla	n
-allnom.txt UNUSED: 3A	91524	dAkziRAja	dAkziRA-ja	f#I
-allnom.txt UNUSED: 1A	158028	mayUKa	mayUKa	f#A:n
-allnom.txt UNUSED: 2B	84027.2	tAmisra	tAmisra	n
-allnom.txt UNUSED: 2A	23336	AtaNka	A-taNka	f#A
-allnom.txt UNUSED: 1A	135970	pramuKa	pra-muKa	f#A
-allnom.txt UNUSED: 2A	185490	vatsara	vatsara	f#I:n
-allnom.txt UNUSED: 2A	58547	klama	klama	f#A
-allnom.txt UNUSED: 1A	126269	purIza	purIza	f#I
-allnom.txt UNUSED: 1A	235427	samudga	samudga	f#A:n
-allnom.txt UNUSED: 1A	21493.1	asma	asma	LEXID=pron,STEM=asmad
-allnom.txt UNUSED: 2A	252273	sevana	sevana	f#A
-allnom.txt UNUSED: 3A	23200.1	AjyaBAga	Ajya-BAga	m
-allnom.txt UNUSED: 3A	148505	BadrASva	BadrA@Sva	n
-allnom.txt UNUSED: 2A	204298	vfkzaka	vfkzaka	f#A
-allnom.txt UNUSED: 3A	159845.1	mahAnasa	mahA@~nasa	m
-allnom.txt UNUSED: 2A	49836	kASi	kASi	m
-allnom.txt UNUSED: 3A	124153	pitAputra	pitA-putra	m
-allnom.txt UNUSED: 2A	142261	Penaka	Penaka	f#ikA
-allnom.txt UNUSED: 2A	142260	Penaka	Penaka	f#A
-allnom.txt UNUSED: 2A	58532	krOzwuki	krOzwuki	m
-allnom.txt UNUSED: 2A	125194	puwa	puwa	f#I
-allnom.txt UNUSED: 1A	220881	Seza	Seza	f#A
-allnom.txt UNUSED: 1A	56581	kopa	kopa	f#A
-allnom.txt UNUSED: 2A	233861	samavasTA	sam-avasTA	f#A
-allnom.txt UNUSED: 3A	62637.1	gaReSa	ga~Re@Sa	m
-allnom.txt UNUSED: 3A	260967	haricandana	hari-candana	n
-allnom.txt UNUSED: 1A	187198.05	varga	varga	f#A
-allnom.txt UNUSED: 1A	14406	ambara	ambara	m
-allnom.txt UNUSED: 3A	234786	samAhvaya	sam~Ahvaya	n
-allnom.txt UNUSED: 2A	173862	raja	raja	n
-allnom.txt UNUSED: 1A	40906	OdaNki	OdaNki	m
-allnom.txt UNUSED: 3A	217908	SivAlaya	SivA@laya	n
-allnom.txt UNUSED: 3A	177055	rAtricara	rAtri-cara	f#I
-allnom.txt UNUSED: 2B	166253	mUtrala	mUtrala	n
-allnom.txt UNUSED: 3A	73805	citraPalaka	citra-Palaka	f#A
-allnom.txt UNUSED: 2A	148804	Bartf	Bartf	f#trI
-allnom.txt UNUSED: 2A	173991	rajasa	rajasa	f#I
-allnom.txt UNUSED: 2A	105659	nABi	nABi	m
-allnom.txt UNUSED: 2A	105657	nABi	nABi	m:f#BI
-allnom.txt UNUSED: 2A	123511	picCa	picCa	m
-allnom.txt UNUSED: 2A	40903	Odaki	Odaki	m
-allnom.txt UNUSED: 2A	147758	Baga	Baga	f#A
-allnom.txt UNUSED: 2A	147759	Baga	Baga	n
-allnom.txt UNUSED: 2A	185184	vawa	vawa	f#I:n
-allnom.txt UNUSED: 3A	133617	pratItya	pratI@tya	m:f:n
-allnom.txt UNUSED: 3A	76939	janikartf	jani-kartf	f#trI
-allnom.txt UNUSED: 1A	162722	mAna	mAna	n
-allnom.txt UNUSED: 3A	176316	rAjagfha	rAja-gfha	f#I
-allnom.txt UNUSED: 1A	149546	BAga	BAga	n
-allnom.txt UNUSED: 2A	114315	pawala	pawala	f#A
-allnom.txt UNUSED: 1A	109884	niryUha	nir-yUha	f#A
-allnom.txt UNUSED: 2A	172747	yojana	yojana	m:f#A
-allnom.txt UNUSED: 2A	37722	uzas	uzas	f
-allnom.txt UNUSED: 1A	53155	kulija	kulija	f#A:f#I
-allnom.txt UNUSED: 2A	220983	SEKAvata	SEKAvata	f#I
-allnom.txt UNUSED: 2A	72105	camU	camU	f
-allnom.txt UNUSED: 2A	138038	prasava	pra-sava	n
-allnom.txt UNUSED: 1A	154095	maGa	maGa	f#A
-allnom.txt UNUSED: 3A	199740	vilepana	vi~lepana	f#A
-allnom.txt UNUSED: 2A	58679	kloman	kloman	m
-allnom.txt UNUSED: 2A	141626	PaRa	PaRa	f#A
-allnom.txt UNUSED: 2A	141625	PaRa	PaRa	f#A
-allnom.txt UNUSED: 2A	167959.1	meDI	meDI	f
-allnom.txt UNUSED: 3A	238331.1	sarvatIrTa	sarva-tIrTa	n
-allnom.txt UNUSED: 1B	116018	para	para	m:f:n
-allnom.txt UNUSED: 2A	55625	ketana	ketana	f#A
-allnom.txt UNUSED: 2A	134707	pradeSa	pra-deSa	n
-allnom.txt UNUSED: 3A	77439	jayamaNgala	jaya-maNgala	f#lA
-allnom.txt UNUSED: 1A	117308	pariGa	pari-Ga	n
-allnom.txt UNUSED: 1A	79002	jAra	jAra	f#A
-allnom.txt UNUSED: 3A	141071	preraRa	pre@raRa	f#A
-allnom.txt UNUSED: 3A	63324	ganDarvApsaras	ganDarvA@psaras	f
-allnom.txt UNUSED: 2A	25235	ABA	A-BA	m:f:n
-allnom.txt UNUSED: 3A	119899	paryupAsana	pary~upA@sana	f#A
-allnom.txt UNUSED: 2A	33366	udBava	ud-Bava	m:f:n
-allnom.txt UNUSED: 2A	147760	Baga	Baga	f#A:n
-allnom.txt UNUSED: 3B	125885	puraHsara	puraH-sara	f#A
-allnom.txt UNUSED: 1B	75843	CAyA	CAyA	f#A
-allnom.txt UNUSED: 3A	76766	janapada	jana-pada	f#A
-allnom.txt UNUSED: 3A	108054	nigama	ni~gama	f#A
-allnom.txt UNUSED: 2A	49996	kAzAyin	kAzAyin	m
-allnom.txt UNUSED: 3A	238214.1	sarvaguRa	sarva-guRa	m:f:n
-allnom.txt UNUSED: 2A	167791.2	meTI	meTI	f
-allnom.txt UNUSED: 2A	80124	jfmBa	jfmBa	f#A
-allnom.txt UNUSED: 1A	21633	aha	aha	m#aha:n
-allnom.txt UNUSED: 1A	168560	moza	moza	f#A
-allnom.txt UNUSED: 1A	165847	murmura	murmura	m:f:n
-allnom.txt UNUSED: 3A	88332	triSata	tri-Sata	f#I
-allnom.txt UNUSED: 1A	54095	kUla	kUla	f#A
-allnom.txt UNUSED: 2A	72306	carita	carita	f#A
-allnom.txt UNUSED: 2A	10020	apAna	apA@na	n
-allnom.txt UNUSED: 1A	38338	Uza	Uza	n
-allnom.txt UNUSED: 2A	41577	kakzIvat	kakzIvat	m
-allnom.txt UNUSED: 2A	167492	meKalA	meKalA	f#A
-allnom.txt UNUSED: 2A	25130	AprI	A-prI	f
-allnom.txt UNUSED: 1A	108958	nimitta	nimitta	m:f:n
-allnom.txt UNUSED: 3A	80720	jyotirvid	jyotir-vid	m
-allnom.txt UNUSED: 2A	181130	laNGana	laNGana	f#A
-allnom.txt UNUSED: 3A	88840	tryanIka	try-anIka	f#A
-allnom.txt UNUSED: 3A	177679.1	rAmAyaRasaMkzepa	rAmA@yaRa-saM-kzepa	m
-allnom.txt UNUSED: 2A	101532	DUpana	DUpana	m
-allnom.txt UNUSED: 1A	104938	nAga	nAga	f#I:f#A
-allnom.txt UNUSED: 1A	164838	muKa	muKa	m:f:n:ind#am
-allnom.txt UNUSED: 3B	209576	vyAGranaKa	vyAGra-naKa	f#I
-allnom.txt UNUSED: 2A	60523	kzoRi	kzoRi	f
-allnom.txt UNUSED: 3A	232484	saptadaSa	sapta-daSa	LEXID=card,STEM=saptadaSan
-allnom.txt UNUSED: 2A	76400	jaNgama	jaNgama	f#A
-allnom.txt UNUSED: 2A	126655	pulaka	pulaka	f#A:n
-allnom.txt UNUSED: 3A	117760.1	pariDAna	pari-DAna	f#A
-allnom.txt UNUSED: 2B	242784	sAraRA	sAraRA	f#A
-allnom.txt UNUSED: 3A	256334	snigDapattra	snigDa-pattra	f#A
-allnom.txt UNUSED: 2A	171839	yuga	yuga	f#A
-allnom.txt UNUSED: 2A	21500.1	asmad	asmad	LEXID=pron,STEM=asmad
-allnom.txt UNUSED: 2A	48670	kArIzi	kArIzi	m
-allnom.txt UNUSED: 2A	192287	vAsa	vAsa	f#A
-allnom.txt UNUSED: 2A	135805	pramARa	pramARa	m:f
-allnom.txt UNUSED: 3A	116356	parAyaRa	parA@yaRa	f#A
-allnom.txt UNUSED: 1A	104934	nAga	nAga	f#I
-allnom.txt UNUSED: 2A	58242	kroDa	kroDa	f#A
-allnom.txt UNUSED: 2A	80807	jyotsnA	jyotsnA	f#A
-allnom.txt UNUSED: 2B	25180	AbadDa	A-badDa	m
-allnom.txt UNUSED: 2A	134891	praDAna	praDAna	f#A
-allnom.txt UNUSED: 2A	81412.1	qiRqIra	qiRqIra	f#A
-allnom.txt UNUSED: 2A	37376	urvI	urvI	f
-allnom.txt UNUSED: 3A	103620	nandyAvarta	nandy-Avarta	n
-allnom.txt UNUSED: 1A	26943.3	Ava	Ava	LEXID=pron,STEM=asmad
-allnom.txt UNUSED: 1A	26943.2	Ava	Ava	LEXID=pron,STEM=asmad
-allnom.txt UNUSED: 2A	98198	dvAdaSa	dvA-daSa	f#A
-allnom.txt UNUSED: 3A	134656	pradAtf	pra~dAtf	f#trI
-allnom.txt UNUSED: 1A	167784	meTi	meTi	f#meTI
-allnom.txt UNUSED: 3A	228935.1	sacitra	sa-citra	m:f:n
-allnom.txt UNUSED: 2A	66501	gfha	gfha	n
-allnom.txt UNUSED: 2A	66502	gfha	gfha	f#A:f#I
-allnom.txt UNUSED: 2A	137184	pravara	pra-vara	f#I
-allnom.txt UNUSED: 1A	252004	sfdAku	sfdAku	f
-allnom.txt UNUSED: 3A	62634	gaReSa	gaRe@Sa	m
-allnom.txt UNUSED: 3A	62635	gaReSa	gaRe@Sa	m
-allnom.txt UNUSED: 2B	180672	lakzya	lakzya	m
-allnom.txt UNUSED: 1A	125263	puRqarIka	puRqarIka	m
-allnom.txt UNUSED: 1A	251374	sUpa	sUpa	f#I
-allnom.txt UNUSED: 2A	186750	varUTa	varUTa	m
-allnom.txt UNUSED: 1A	28861	indu	indu	m
-allnom.txt UNUSED: 1A	90457	daridra	daridra	f#A
-allnom.txt UNUSED: 3A	67038.35	gotama	go-tama	m
-allnom.txt UNUSED: 1A	109530	nirGAta	nir-GAta	f#A
-allnom.txt UNUSED: 3A	246734	sudfS	su-dfS	f
-allnom.txt UNUSED: 2B	173082	rakzas	rakzas	m
-allnom.txt UNUSED: 1A	69197	glO	glO	m
-allnom.txt UNUSED: 1A	112217	nema	ne@ma	LEXID=pron,STEM=nema
-allnom.txt UNUSED: 2A	194616	viGna	vi-Gna	n
-allnom.txt UNUSED: 2A	158439	markawaka	markawaka	f#ikA
-allnom.txt UNUSED: 1A	127356	pUga	pUga	n
-allnom.txt UNUSED: 3A	136516	pralApa	pra~lApa	n
-allnom.txt UNUSED: 3A	197563	vipaRi	vi~paRi	f#I
-allnom.txt UNUSED: 2A	58120	krIta	krIta	f#I
-allnom.txt UNUSED: 3B	122432	pAramitA	pAra-m-itA	f
-allnom.txt UNUSED: 3A	118603	parivAra	pari-vAra	f#A
-allnom.txt UNUSED: 2A	170295	yantf	yantf	f#yantrI
-allnom.txt UNUSED: 3A	108130	nigraha	ni~graha	f#A
-allnom.txt UNUSED: 2A	133534	pratihAra	prati-hAra	f#I
-allnom.txt UNUSED: 2A	59518	kzipaRi	kzipaRi	f#RI
-allnom.txt UNUSED: 3A	98407	dvikARqa	dvi-kARqa	f#A
-allnom.txt UNUSED: 1A	52070	kudri	kudri	m
-allnom.txt UNUSED: 2A	163365	mArga	mArga	f#A:n
-allnom.txt UNUSED: 3A	114768	patadgraha	patad-graha	n
-allnom.txt UNUSED: 2A	119473	parRa	parRa	f#A:f#I
-allnom.txt UNUSED: 1A	70345	cakra	cakra	f#A
-allnom.txt UNUSED: 1A	70343	cakra	cakra	m
-allnom.txt UNUSED: 2A	168048	melA	melA	m#mela
-allnom.txt UNUSED: 3A	115965	payoDara	payo-Dara	f#A
-allnom.txt UNUSED: 2A	194546	vigraha	vi-graha	n
-allnom.txt UNUSED: 2B	170559	yamalA	yamalA	f#I
-allnom.txt UNUSED: 2A	134897	praDAna	praDAna	m
-allnom.txt UNUSED: 2A	134896	praDAna	praDAna	m
-allnom.txt UNUSED: 3A	108590	niDAna	ni~DAna	m:f#I
-allnom.txt UNUSED: 2A	106272	nAsikA	nAsikA	f#A:f#I
-allnom.txt UNUSED: 1A	74946	cela	cela	m:f#I:n
-allnom.txt UNUSED: 1A	47696	kAnana	kAnana	f#A
-allnom.txt UNUSED: 2A	37377	urvI	urvI	f
-allnom.txt UNUSED: 2A	43301	kanduka	kanduka	n
-allnom.txt UNUSED: 2A	56461	kowi	kowi	LEXID=card,STEM=kowi
-allnom.txt UNUSED: 3A	87899	tripada	tri-pada	f:f#padA
-allnom.txt UNUSED: 1A	70238	Gna	Gna	f
-allnom.txt UNUSED: 3A	207522	vErayAtanA	vEra-yAtanA	n#a
-allnom.txt UNUSED: 1A	153874.1	ma	ma	LEXID=pron,STEM=asmad
-allnom.txt UNUSED: 1A	153874.2	ma	ma	LEXID=pron,STEM=asmad
-allnom.txt UNUSED: 1A	153874.3	ma	ma	LEXID=pron,STEM=asmad
-allnom.txt UNUSED: 2B	112096	netra	netra	f#A
-allnom.txt UNUSED: 1A	14397	ambara	ambara	f#A
-allnom.txt UNUSED: 1A	46423	kavaca	kavaca	f#A
-allnom.txt UNUSED: 2A	216204	SAlmali	SAlmali	f#lyA
-allnom.txt UNUSED: 3A	95477	dfzadupala	dfzad-upala	f#A
-allnom.txt UNUSED: 2A	129989	prakAra	pra-kAra	m:f:n
-allnom.txt UNUSED: 1A	217438	Silpa	Silpa	m
-allnom.txt UNUSED: 1A	217437	Silpa	Silpa	m
-allnom.txt UNUSED: 2A	143069	bala	bala	f#A
-allnom.txt UNUSED: 3A	45287	karmakartf	karma-kartf	m
-allnom.txt UNUSED: 1A	96633	deha	deha	f#A
-allnom.txt UNUSED: 1A	119653	paryanta	pary-anta	f#A
-allnom.txt UNUSED: 2A	103311	nada	nada	ind#nadam
-allnom.txt UNUSED: 1A	242131.1	sApta	sApta	m
-allnom.txt UNUSED: 3A	135319	prabADana	pra~bADana	f#A
-allnom.txt UNUSED: 2A	172953	yODeya	yODeya	f#I
-allnom.txt UNUSED: 3B	136454	prarocanA	pra~rocanA	n
-allnom.txt UNUSED: 1A	48687	kAru	kAru	m
-allnom.txt UNUSED: 1A	95242	dfnBU	dfnBU	f
-allnom.txt UNUSED: 1A	58426	kroqa	kroqa	f#A
-allnom.txt UNUSED: 1B	90587	darSa	darSa	n
-allnom.txt UNUSED: 2A	235809	samara	sam-ara	f#A
-allnom.txt UNUSED: 1A	63964	garBa	garBa	f#A
-allnom.txt UNUSED: 2A	48758	kArti	kArti	m
-allnom.txt UNUSED: 1A	164843	muKa	muKa	m:f:n
-allnom.txt UNUSED: 2B	98802	dvija	dvi-ja	n
-allnom.txt UNUSED: 3A	133773	pratAraRa	pra~tAraRa	f#A
-allnom.txt UNUSED: 1A	81080	JAwa	JAwa	n
-allnom.txt UNUSED: 2A	113516	paYjara	paYjara	m
-allnom.txt UNUSED: 3A	245697.1	suKapraboDaka	suKa-praboDaka	m:f#ikA:n
-allnom.txt UNUSED: 1A	203445	vIci	vIci	m:f#I
-allnom.txt UNUSED: 3A	177575	rAmAnuja	rAmA@nuja	n
-allnom.txt UNUSED: 2A	115225	pada	pada	m
-allnom.txt UNUSED: 2A	22275	Akara	A-kara	f#A
-allnom.txt UNUSED: 1A	130204	prakozWa	pra-kozWa	n
-allnom.txt UNUSED: 2A	71951	candraka	candraka	f#ikA
-allnom.txt UNUSED: 3B	45861.08	kalApa	kalA@~pa	n
-allnom.txt UNUSED: 3B	183540	lokottara	loko@ttara	n
-allnom.txt UNUSED: 1A	158192	marIci	marIci	f#cI
-allnom.txt UNUSED: 1A	65501	guRa	guRa	f#A
-allnom.txt UNUSED: 2A	38548	ftu	ftu	f
-allnom.txt UNUSED: 1A	252148	senA	senA	n#sena
-allnom.txt UNUSED: 3A	55953	keSapakza	keSa-pakza	f#A
-allnom.txt UNUSED: 3A	174438	ratnAkara	ratnA@kara	n
-allnom.txt UNUSED: 2A	173268	racana	racana	f#A
-allnom.txt UNUSED: 1A	167958.1	meDi	meDi	f
-allnom.txt UNUSED: 1A	114438	pawwa	pawwa	f#A
-allnom.txt UNUSED: 2A	18322	avasAna	ava-sAna	f#A
-allnom.txt UNUSED: 3A	137178	pravAraRa	pra~vAraRa	f#A
-allnom.txt UNUSED: 3A	180982.1	laGuSivapurARa	laGu-Siva-purARa	n
-allnom.txt UNUSED: 2A	99898	Dartf	Dartf	f#trI
-allnom.txt UNUSED: 2A	226048	saMvadana	saM-vadana	f#A
-allnom.txt UNUSED: 2A	250759	sUtaka	sUtaka	f#akA:f#ikA
-allnom.txt UNUSED: 2A	236794	sambADa	sam-bADa	f#A
-allnom.txt UNUSED: 2A	22895	AcaraRa	A-caraRa	m
-allnom.txt UNUSED: 1A	181795	lalAma	lalAma	f#A
-allnom.txt UNUSED: 2A	58236	kruD	kruD	f
-allnom.txt UNUSED: 3A	113887	paYcavarga	paYca-varga	f#I
-allnom.txt UNUSED: 2B	192738	vAhana	vAhana	f#A
-allnom.txt UNUSED: 2A	228095	saMkara	saM-kara	n
-allnom.txt UNUSED: 3A	190503	vAwaDAna	vAwa-DAna	n
-allnom.txt UNUSED: 1A	158877	malla	malla	f#I
-allnom.txt UNUSED: 2A	145251	bimbaka	bimbaka	f#ikA
-allnom.txt UNUSED: 1B	162548	mADava	mADava	m
-allnom.txt UNUSED: 3A	147432.1	brAhmaRicelI	brAhmaRicelI	f
-allnom.txt UNUSED: 3A	110178	nilaya	ni~laya	f#A
-allnom.txt UNUSED: 2A	216599	SiKaRqaka	SiKaRqaka	n
-allnom.txt UNUSED: 2A	79787	jIvaka	jIvaka	f#A
-allnom.txt UNUSED: 1A	29783	Irin	Irin	m
-allnom.txt UNUSED: 1A	43440	kapi	kapi	m
-allnom.txt UNUSED: 3A	142613.1	badDASaNka	badDA@SaNka	m:f:n
-allnom.txt UNUSED: 2A	64496	gAtu	gAtu	f
-allnom.txt UNUSED: 1A	29965	IzA	IzA	f
-allnom.txt UNUSED: 1A	96522	deSa	deSa	f#A
-allnom.txt UNUSED: 1A	237439	sara	sara	f#I
-allnom.txt UNUSED: 1A	19554	aSira	aSira	f#A
-allnom.txt UNUSED: 2A	53223	kulyA	kulyA	f#A
-allnom.txt UNUSED: 1A	54007	kUrca	kUrca	n
-allnom.txt UNUSED: 1A	140126	prAya	prA@ya	f#A
-allnom.txt UNUSED: 1A	26943.1	Ava	Ava	LEXID=pron,STEM=asmad
-allnom.txt UNUSED: 3A	60431	kzemavfdDi	kzema-vfdDi	m
-allnom.txt UNUSED: 2A	82896	tamas	tamas	m
-allnom.txt UNUSED: 3A	229289.1	saMjAtanidrApralaya	saMjAta-nidrA-pra-laya	m:f:n
-allnom.txt UNUSED: 1A	146552	brahman	brahman	m
-allnom.txt UNUSED: 3A	86119	tulAkowi	tulA-kowi	f#wI
-allnom.txt UNUSED: 3A	114969	pattrorRa	pattro@rRa	f#RA
-../../MWvlex/step0/verb_step0a.txt UNUSED: asaMpfYcAna:20735:<H1>:X::<vlex type="nhw">A1.</vlex>
-../../MWvlex/step0/verb_step0a.txt UNUSED: Amukulita:25545:<H1>:X::<vlex type="nhw">Nom.</vlex>
-../../MWvlex/step0/verb_step0a.txt UNUSED: canas:71516:<H2>:X::<vlex type="nhw">P.</vlex> <vlex type="nhw">A1.</vlex>
-../../MWvlex/step0/verb_step0a.txt UNUSED: kzipyat:59546:<H2A>:X::<vlex type="nhw">P.</vlex>
-../../MWvlex/step0/verb_step0a.txt UNUSED: kzipyamARa:59548:<H2A>:X::<vlex type="nhw">A1.</vlex>
-../../MWvlex/step0/verb_step0a.txt UNUSED: krakzamARa:57648:<H2>:X::<vlex type="nhw">A1.</vlex>
-../../MWvlex/step0/verb_step0a.txt UNUSED: saMviBAga:226263:<H2A>:X::<vlex type="nhw">A1.</vlex>
-../../MWvlex/step0/verb_step0a.txt UNUSED: sTira:255730:<H2B>:X::<vlex type="nhw">P.</vlex> <vlex type="nhw">A1.</vlex> <vlex type="nhw">A1.</vlex>
-../../MWvlex/step0/verb_step0a.txt UNUSED: aSaknuvAna:19449:<H2>:X::<vlex type="nhw">A1.</vlex>
-../../MWvlex/step0/verb_step0a.txt UNUSED: mamatva:157969:<H3>:X::<vlex type="nhw">P.</vlex>
-../../MWvlex/step0/verb_step0a.txt UNUSED: okivas:40598:<H2>:X::<vlex type="nhw">P.</vlex>
-../../MWvlex/step0/verb_step0a.txt UNUSED: kapAwita:43379:<H2>:X::<vlex type="nhw">Nom.</vlex>
-../../MWvlex/step0/verb_step0a.txt UNUSED: virasIBU:193442:<H4A>:K:<key2>vi/--ra<sr1/>sI-<root>BU</root></key2>:
-../../MWvlex/step0/verb_step0a.txt UNUSED: uB:37051.1:<H1A>:V::<vlex type="root"></vlex> <vlex>cl. 7.</vlex>
-../../MWvlex/step0/verb_step0a.txt UNUSED: raGuyat:173245:<H2>:X::<vlex type="nhw">Nom.</vlex>
-../../MWvlex/step0/verb_step0a.txt UNUSED: aBimanAya:12004.1:<H2A>:N::<vlex>Nom.</vlex>
-../../MWvlex/step0/verb_step0a.txt UNUSED: avedayAna:19193:<H2>:X::<vlex type="nhw">A1.</vlex>
-../../MWvlex/step0/verb_step0a.txt UNUSED: kfzARa:55090:<H2>:X::<vlex type="nhw">A1.</vlex>
-../../MWvlex/step0/verb_step0a.txt UNUSED: barhAyita:142985:<H2>:X::<vlex type="nhw">Nom.</vlex>
-../../MWvlex/step0/verb_step0a.txt UNUSED: nizPalIkf:107636:<H4A>:K:<key2>niz--Pa<sr1/>lI-<root>kf</root></key2>:
-../../MWvlex/step0/verb_step0a.txt UNUSED: prAyaScittIya:140173:<H3A>:X::<vlex type="nhw">Nom.</vlex> <vlex type="nhw">A1.</vlex>
-../../MWvlex/step0/verb_step0a.txt UNUSED: miTyA:164354:<H2>:X::<vlex type="nhw">A1.</vlex>
-../../MWvlex/step0/verb_step0a.txt UNUSED: jajYana:76508:<H1>:X::<vlex type="nhw">A1.</vlex>
-../../MWvlex/step0/verb_step0a.txt UNUSED: caKvas:70733:<H1>:X::<vlex type="nhw">P.</vlex>
-../../MWvlex/step0/verb_step0a.txt UNUSED: prARaDAraRa:139572:<H3>:X::<vlex type="nhw">P.</vlex> <vlex type="nhw">A1.</vlex>
-../../MWvlex/step0/verb_step0a.txt UNUSED: anumimAna:6989:<H2>:X::<vlex type="nhw">A1.</vlex>
-../../MWvlex/step0/verb_step0a.txt UNUSED: sAmmuKya:242649:<H2>:X::<vlex type="nhw">A1.</vlex>
-../../MWvlex/step0/verb_step0a.txt UNUSED: aNkUyat:1481:<H2>:X::<vlex type="nhw">Nom.</vlex>
-../../MWvlex/step0/verb_step0a.txt UNUSED: prAleya:138936:<H3B>:X::<vlex type="nhw">Nom.</vlex> <vlex type="nhw">P.</vlex>
-../../MWvlex/step0/verb_step0a.txt UNUSED: anunirjihAna:6537:<H1>:X::<vlex type="nhw">A1.</vlex>
-../../MWvlex/step0/verb_step0a.txt UNUSED: arka:15588.1:<H1A>:N::<vlex>Nom.</vlex> <vlex>P.</vlex>
-../../MWvlex/step0/verb_step0a.txt UNUSED: jAnAna:78828:<H3>:X::<vlex type="nhw">A1.</vlex>
-../../MWvlex/step0/verb_step0a.txt UNUSED: sPuramARa:256990:<H2>:X::<vlex type="nhw">A1.</vlex>
-../../MWvlex/step0/verb_step0a.txt UNUSED: prasAda:137837:<H2>:X::<vlex type="nhw">Nom.</vlex> <vlex type="nhw">P.</vlex>
-../../MWvlex/step0/verb_step0a.txt UNUSED: AGnAna:22788:<H2>:X::<vlex type="nhw">A1.</vlex>
-../../MWvlex/step0/verb_step0a.txt UNUSED: AGnat:22787:<H2>:X::<vlex type="nhw">P.</vlex>
-../../MWvlex/step0/verb_step0a.txt UNUSED: asriDAna:21558:<H2>:X::<vlex type="nhw">A1.</vlex>
-../../MWvlex/step0/verb_step0a.txt UNUSED: asreDat:21559:<H2>:X::<vlex type="nhw">P.</vlex>
-../../MWvlex/step0/verb_step0a.txt UNUSED: kavIyamAna:46607:<H2>:X::<vlex type="nhw">A1.</vlex>
-../../MWvlex/step0/verb_step0a.txt UNUSED: kavIyat:46606:<H2>:X::<vlex type="nhw">P.</vlex>
-../../MWvlex/step0/verb_step0a.txt UNUSED: prakzRu:130329.1:<H1A>:K:<key2>pra-<root>kzRu</root></key2>:<vlex>P.</vlex>
-../../MWvlex/step0/verb_step0a.txt UNUSED: dviDAgam:98495.30:<H4>:K:<key2>dvi/--DA---<root>gam</root></key2>:
-../../MWvlex/step0/verb_step0a.txt UNUSED: udeyivas:32724:<H2>:X::<vlex type="nhw">P.</vlex>
-../../MWvlex/step0/verb_step0a.txt UNUSED: jAtavedas:78614:<H3>:X::<vlex type="nhw">cl._6</vlex> <vlex type="nhw">cl.2.</vlex>
-../../MWvlex/step0/verb_step0a.txt UNUSED: kAyamAna:48501:<H1>:X::<vlex type="nhw">A1.</vlex>
-../../MWvlex/step0/verb_step0a.txt UNUSED: kramamARa:57856:<H2>:X::<vlex type="nhw">A1.</vlex>
-../../MWvlex/step0/verb_step0a.txt UNUSED: aBizwuvAna:12648:<H2>:X::<vlex type="nhw">A1.</vlex>
-../../MWvlex/step0/verb_step0a.txt UNUSED: vidAna:195996:<H2>:X::<vlex type="nhw">A1.</vlex>
-../../MWvlex/step0/verb_step0a.txt UNUSED: sPurat:256978:<H2>:X::<vlex type="nhw">P.</vlex>
-../../MWvlex/step0/verb_step0a.txt UNUSED: tanmAnin:82211:<H3>:X::<vlex type="nhw">Nom.</vlex> <vlex type="nhw">P.</vlex>
-../../MWvlex/step0/verb_step0a.txt UNUSED: priya:140437:<H2>:X::<vlex type="nhw">A1.</vlex>
-../../MWvlex/step0/verb_step0a.txt UNUSED: visPuliNga:202967:<H3>:X::<vlex type="nhw">P.</vlex>
-../../MWvlex/step0/verb_step0a.txt UNUSED: samakakzA:233024:<H3B>:X::<vlex type="nhw">P.</vlex>
-../../MWvlex/step0/verb_step0a.txt UNUSED: nizpattrAkf:107528:<H4A>:K:<key2>niz--pat<sr1/>trA-<root>kf</root></key2>:
-../../MWvlex/step0/verb_step0a.txt UNUSED: aBimuKaya:12075.1:<H2A>:N::<vlex>Nom.</vlex>
-../../MWvlex/step0/verb_step0a.txt UNUSED: kurvat:52803:<H1>:X::<vlex type="nhw">P.</vlex>
-../../MWvlex/step0/verb_step0a.txt UNUSED: kurvARa:52807:<H2>:X::<vlex type="nhw">A1.</vlex>
-../../MWvlex/step0/verb_step0a.txt UNUSED: krAmat:57897:<H2>:X::<vlex type="nhw">P.</vlex>
-../../MWvlex/step0/verb_step0a.txt UNUSED: sanATIkf:231131:<H4A>:K:<key2>sa--nA<sr1/>TI-<root>kf</root></key2>:
-../../MWvlex/step0/verb_step0a.txt UNUSED: gacCat:62304:<H2>:X::<vlex type="nhw">P.</vlex>
-../../MWvlex/step0/verb_step0a.txt UNUSED: samaveza:233184:<H3>:X::<vlex type="nhw">A1.</vlex>
-../../MWvlex/step0/verb_step0a.txt UNUSED: miTus:164346:<H2>:X::<vlex type="nhw">P.</vlex> <vlex type="nhw">P.</vlex>
-../../MWvlex/step0/verb_step0a.txt UNUSED: kzemayat:60455:<H2>:X::<vlex type="nhw">Nom.</vlex> <vlex type="nhw">P.</vlex>
-../../MWvlex/step0/verb_step0a.txt UNUSED: ArDaDAtuka:26519:<H2>:X::<vlex type="nhw">P.</vlex> <vlex type="nhw">A1.</vlex>
-../../MWvlex/step0/verb_step0a.txt UNUSED: Kidvas:61913:<H2>:X::<vlex type="nhw">P.</vlex>
-../../MWvlex/step0/verb_step0a.txt UNUSED: aDizWA:4440.1:<H1A>:P::<vlex type="preverb"><s><root>sTA</root></s></vlex> <vlex>P.</vlex>
-../../MWvlex/step0/verb_step0a.txt UNUSED: cakfvat:70310:<H1>:X::<vlex type="nhw">P.</vlex>
-../../MWvlex/step0/verb_step0a.txt UNUSED: apahnuvAna:9939:<H2>:X::<vlex type="nhw">A1.</vlex>
-../../MWvlex/step0/verb_step0a.txt UNUSED: kAlavidvas:49515:<H3>:X::<vlex type="nhw">P.</vlex>
-../../MWvlex/step0/verb_step0a.txt UNUSED: padmakoSa:115568:<H3>:X::<vlex type="nhw">Nom.</vlex> <vlex type="nhw">A1.</vlex>
-../../MWvlex/step0/verb_step0a.txt UNUSED: maraRa:158120:<H2>:X::<vlex type="nhw">A1.</vlex>
-../../MWvlex/step0/verb_step0a.txt UNUSED: kraSita:57952:<H1>:X::<vlex type="nhw">Nom.</vlex> <vlex type="nhw">P.</vlex>
-../../MWvlex/step0/verb_step0a.txt UNUSED: nakzatramAlA:102886:<H3A>:X::<vlex type="nhw">Nom.</vlex> <vlex type="nhw">A1.</vlex>
-../../MWvlex/step0/verb_step0a.txt UNUSED: nimittAyamAna:108991:<H3>:X::<vlex type="nhw">Nom.</vlex>
-../../MWvlex/step0/verb_step0a.txt UNUSED: aDikf:4153.1:<H1A>:K:<key2>aDi-<root>kf</root></key2>:<vlex>A1.</vlex>
-../../MWvlex/step0/verb_step0a.txt UNUSED: Dana:99259:<H2A>:X::<vlex type="nhw">A1.</vlex>
-../../MWvlex/step0/verb_step0a.txt UNUSED: kzutavat:59864:<H3>:X::<vlex type="nhw">P.</vlex>
-../../MWvlex/step0/verb_step0a.txt UNUSED: dUta:94866:<H1>:X::<vlex type="nhw">Nom.</vlex> <vlex type="nhw">P.</vlex>
-../../MWvlex/step0/verb_step0a.txt UNUSED: uttamAyya:31138:<H2>:X::<vlex type="nhw">Nom.</vlex>
-../../MWvlex/step0/verb_step0a.txt UNUSED: lokAyata:183507:<H3B>:X::<vlex type="nhw">P.</vlex>
-../../MWvlex/step0/verb_step0a.txt UNUSED: viSaNkA:200417:<H2A>:X::<vlex type="nhw">A1.</vlex>
-../../MWvlex/step0/verb_step0a.txt UNUSED: miTuyA:164345:<H2>:X::<vlex type="nhw">P.</vlex>
-../../MWvlex/step0/verb_step0a.txt UNUSED: jagmAna:76396:<H2>:X::<vlex type="nhw">A1.</vlex>
-../../MWvlex/step0/verb_step0a.txt UNUSED: aBrayantI:13720:<H2>:X::<vlex type="nhw">Nom.</vlex> <vlex type="nhw">P.</vlex>
-../../MWvlex/step0/verb_step0a.txt UNUSED: atiTIkf:2996.2:<H3A>:K:<key2>atiTI--<root>kf</root></key2>:
-../../MWvlex/step0/verb_step0a.txt UNUSED: dviguRIkf:98426.60:<H4>:K:<key2>dvi--gu<sr1/>RI-<root>kf</root></key2>:
-../../MWvlex/step0/verb_step0a.txt UNUSED: rayIyat:175286:<H2>:X::<vlex type="nhw">Nom.</vlex>
-../../MWvlex/step0/verb_step0a.txt UNUSED: pAtrIkf:120856.2:<H3A>:K:<key2>pAtrI---<root>kf</root></key2>:
-../../MWvlex/step0/verb_step0a.txt UNUSED: fdDita:38945:<H2>:X::<vlex type="nhw">Nom.</vlex>
-../../MWvlex/step0/verb_step0a.txt UNUSED: juhurARa:80045:<H1>:X::<vlex type="nhw">A1.</vlex>
-../../MWvlex/step0/verb_step0a.txt UNUSED: juhuvAna:80048:<H3>:X::<vlex type="nhw">A1.</vlex>
-../../MWvlex/step0/verb_step0a.txt UNUSED: udDUpana:33146:<H1>:X::<vlex type="nhw">Nom.</vlex>
-../../MWvlex/step0/verb_step0a.txt UNUSED: dviguRaya:98426.40:<H4>:N::<vlex>Nom.</vlex> <vlex>P.</vlex>
-../../MWvlex/step0/verb_step0a.txt UNUSED: aSraddaDAna:19781:<H1>:X::<vlex type="nhw">A1.</vlex>
-../../MWvlex/step0/verb_step0a.txt UNUSED: juhvAna:80067:<H2>:X::<vlex type="nhw">A1.</vlex>
-../../MWvlex/step0/verb_step0a.txt UNUSED: juhvat:80066:<H2>:X::<vlex type="nhw">P.</vlex>
-../../MWvlex/step0/verb_step0a.txt UNUSED: dviDAkf:98495.20:<H4>:K:<key2>dvi/--DA---<root>kf</root></key2>:
-../../MWvlex/step0/verb_step0a.txt UNUSED: tapasya:82742:<H2B>:X::<vlex type="nhw">A1.</vlex>
-../../MWvlex/step0/verb_step0a.txt UNUSED: hiNkAra:262803:<H3>:X::<vlex type="nhw">P.</vlex>
-../../MWvlex/step0/verb_step0a.txt UNUSED: kulAyayat:53126:<H2>:X::<vlex type="nhw">P.</vlex>
-../../MWvlex/step0/verb_step0a.txt UNUSED: pravaRAyita:136725:<H2>:X::<vlex type="nhw">Nom.</vlex>
-../../MWvlex/step0/verb_step0a.txt UNUSED: upakurvARa:34161:<H2>:X::<vlex type="nhw">A1.</vlex>
-../../MWvlex/step0/verb_step0a.txt UNUSED: vilakzIkf:193474:<H4A>:K:<key2>vi/--la<sr1/>kzI-<root>kf</root></key2>:
-../../MWvlex/step0/verb_step0a.txt UNUSED: aBizwuvat:12647:<H2>:X::<vlex type="nhw">P.</vlex>
-../../MWvlex/step0/verb_step0a.txt UNUSED: saMcinvAnaka:229174:<H2>:X::<vlex type="nhw">A1.</vlex>
-../../MWvlex/step0/verb_step0a.txt UNUSED: tasTivas:83677:<H2>:X::<vlex type="nhw">P.</vlex>
-../../MWvlex/step0/verb_step0a.txt UNUSED: tasTAna:83674:<H1>:X::<vlex type="nhw">A1.</vlex>
-icf.txt UNUSED: 2	172222	yuzmA	yuzmA	ICF:yuzmad
-icf.txt UNUSED: 2	98211	dvAdaSa	dvA-daSa	ICF:dvAdaSa
-icf.txt UNUSED: 2	143000	barhi	barhi	ICF:barhis
-icf.txt UNUSED: 2	170186	yac	yac	ICF:yad
-icf.txt UNUSED: 2	50296	kiM	kiM	ICF:kim
-icf.txt UNUSED: 3	113672	paYcadaSa	paYca-daSa	ICF:paYcadaSan
-icf.txt UNUSED: 2	40062	etat	etat	ICF:etad
-icf.txt UNUSED: 2	170208	yan	yan	ICF:yad
-icf.txt UNUSED: 2	120488	pavitrI	pavitrI	ICF:pavitra
-icf.txt UNUSED: 2	95011	dUrI	dUrI	ICF:dUra
-icf.txt UNUSED: 2	20174	azwa	azwa	ICF:azwan
-icf.txt UNUSED: 1	113536	paYca	paYca	ICF:paYcan
-icf.txt UNUSED: 2A	85109.1	tiryak	tiryak	ICF:tiryak
-icf.txt UNUSED: 1A	13022	aBIkzRa	aBIkzRa	ICF:aBIkzRam
-icf.txt UNUSED: 2A	79890	jIvanti	jIvanti	ICF:jIvanti
-icf.txt UNUSED: 2	81964	tac	tac	ICF:tad
-icf.txt UNUSED: 1	22529	AgaRqa	A-gaRqa	ICF:AgaRqam
-icf.txt UNUSED: 2	93272	dIrGI	dIrGI	ICF:dIrGa
-icf.txt UNUSED: 2	123953	piRqI	piRqI	ICF:piRqa
-icf.txt UNUSED: 1	81811	tat	tat	ICF:tad
-icf.txt UNUSED: 3	39787	ekAdaSa	ekAdaSa	ICF:ekAdaSan
-icf.txt UNUSED: 2	120856	pAtrI	pAtrI	ICF:pAtra
-icf.txt UNUSED: 2	75453	CattrI	CattrI	ICF:Cattra
-icf.txt UNUSED: 2	149128	Bavan	Bavan	ICF:Bavat
-icf.txt UNUSED: 2	50338	kiM	kiM	ICF:kim
-icf.txt UNUSED: 1	72445	carma	carma	ICF:carman
-icf.txt UNUSED: 2	149114	Bavad	Bavad	ICF:Bavat
-icf.txt UNUSED: 2	155285	man	man	ICF:mad
-icf.txt UNUSED: 2	162519	mAdri	mAdri	ICF:mAdrI
-icf.txt UNUSED: 2	74075	cetI	cetI	ICF:cetas
-icf.txt UNUSED: 2	172212	yuzmat	yuzmat	ICF:yuzmad
-icf.txt UNUSED: 2	232432	sapta	sapta	ICF:saptan
-icf.txt UNUSED: 2	225419	zoqaSa	zoqaSa	ICF:zoqaSan
-icf.txt UNUSED: 2	235784	samuhya	sam-uhya	ICF:samUhya
-icf.txt UNUSED: 2	95210	dfQI	dfQI	ICF:dfQa
-icf.txt UNUSED: 2	170190	yat	yat	ICF:yad
-icf.txt UNUSED: 2	82186	tan	tan	ICF:tad
-icf.txt UNUSED: 2	155261	mat	mat	ICF:mad
-icf.txt UNUSED: 2	74849	cUrRI	cUrRI	ICF:cUrRa
-icf.txt UNUSED: 2	116675	parA	parA	ICF:para
-icf.txt UNUSED: 2	21497	asmat	asmat	ICF:asmad
+allnom.txt UNUSED: b'?\t117.11\taMhana\taMhana\tn'
+allnom.txt UNUSED: b'?\t222.1\takavara\takavara\tm'
+allnom.txt UNUSED: b'?\t254.11\takAlaka\ta-kAlaka\tn'
+allnom.txt UNUSED: b'?\t264.1\takAlakOmudI\ta-kAla-kOmudI\tf'
+allnom.txt UNUSED: b'?\t286.2\takutomftyu\ta-ku~to-mftyu\tm:f:n'
+allnom.txt UNUSED: b'?\t289\takutracaBaya\ta-kutraca-Baya\tm:f:n'
+allnom.txt UNUSED: b'?\t295.1\takupya\ta-kupya\tn'
+allnom.txt UNUSED: b'?\t379.1\takti\takti\tf'
+allnom.txt UNUSED: b'?\t452\takzAgrakIlaka\takzA@gra-kIlaka\tm'
+allnom.txt UNUSED: b'?\t454.11\takzAnta\ta-kzAnta\tm:f:n'
+allnom.txt UNUSED: b'?\t507.1\takzaSikzA\takza-SikzA\tf'
+allnom.txt UNUSED: b'?\t507.2\takzaSIla\takza-SIla\tm:f:n'
+allnom.txt UNUSED: b'?\t550.1\takzita\takzita\tm:f:n'
+allnom.txt UNUSED: b'?\t550.2\takzitavya\takzitavya\tm:f:n'
+allnom.txt UNUSED: b'?\t617\takzarasamAmnAya\ta-kzara-samAmnAya\tm'
+allnom.txt UNUSED: b'1A\t635\takzi\takzi\tn'
+allnom.txt UNUSED: b'?\t657.1\takzisaMskAra\takzi-saMskAra\tm'
+allnom.txt UNUSED: b'?\t663\takzapad\takza-pad\tm'
+allnom.txt UNUSED: b'?\t665\takzapAda\takza-pAda\tm'
+allnom.txt UNUSED: b'?\t666.1\takzaprapAtana\takza-prapAtana\tn'
+allnom.txt UNUSED: b'?\t673\takzIka\takzIka\tm'
+allnom.txt UNUSED: b'?\t693.1\takzIba\takzIba\tm'
+allnom.txt UNUSED: b'?\t693.2\takzIba\takzIba\tn'
+allnom.txt UNUSED: b'?\t693.4\takziba\takziba\tm'
+allnom.txt UNUSED: b'?\t693.41\takziba\takziba\tn'
+allnom.txt UNUSED: b'?\t711\takzetravid\ta-kzetra-vid\tm:f:n'
+allnom.txt UNUSED: b'?\t850.1\tagoHprApaRam\ta-goH-prA@paRam\tind'
+allnom.txt UNUSED: b'?\t878.1\tagocara\ta-gocara\tm'
+allnom.txt UNUSED: b'?\t925\tagnicayana\tagni-cayana\tn'
+allnom.txt UNUSED: b'?\t926\tagniciti\tagni-citi\tf'
+allnom.txt UNUSED: b'?\t927\tagnicityA\tagni-cityA\tf'
+allnom.txt UNUSED: b'?\t988.1\tagnipAta\tagni-pAta\tm'
+allnom.txt UNUSED: b'?\t1020.1\tagnimadana\tagni-madana\tn'
+allnom.txt UNUSED: b'?\t1020.2\tagniman\tagni-man\tm'
+allnom.txt UNUSED: b'?\t1130.1\tagnisTala\tagni-sTala\tn'
+allnom.txt UNUSED: b'?\t1137.11\tagnihotraprAyaRa\tagni-hotra-prA@yaRa\tm:f:n'
+allnom.txt UNUSED: b'?\t1137.12\tagnihotravelA\tagni-hotra-velA\tf'
+allnom.txt UNUSED: b'?\t1175.3\tagnyADAnarUpa\tagny-ADAna-rUpa\tn'
+allnom.txt UNUSED: b'?\t1175.4\tagnyADAnaSarkarA\tagny-ADAna-SarkarA\tf'
+allnom.txt UNUSED: b'?\t1175.5\tagnyADAnahavis\tagny-ADAna-havis\tn'
+allnom.txt UNUSED: b'?\t1212.1\tagra\tagra\tn'
+allnom.txt UNUSED: b'?\t1233.1\tagratalasaMcAra\tagra-tala-saMcAra\tm'
+allnom.txt UNUSED: b'?\t1258.1\tagraboDi\tagra-boDi\tm'
+allnom.txt UNUSED: b'?\t1309\tagriyavat\tagriya-vat\tf'
+allnom.txt UNUSED: b'?\t1320\tagrediDizu\tagre-diDizu\tm'
+allnom.txt UNUSED: b'?\t1320.1\tagrediDizu\tagre-diDizu\tf'
+allnom.txt UNUSED: b'?\t1358\taGanASaka\taGa-nASaka\tm:f:n'
+allnom.txt UNUSED: b'?\t1358.1\taGanASaka\taGa-nASaka\tm'
+allnom.txt UNUSED: b'?\t1380.1\taGarikA\taGarikA\tf'
+allnom.txt UNUSED: b'?\t1380.2\taGUrRa\ta-GUrRa\tm:f:n'
+allnom.txt UNUSED: b'?\t1449.2\taNkAsya\taN~kA@sya\tn'
+allnom.txt UNUSED: b'?\t1486.1\taNkAvaNka\taNkAvaNka\tn'
+allnom.txt UNUSED: b'?\t1488.1\taNkolaka\taNkolaka\tm'
+allnom.txt UNUSED: b'?\t1546.1\taNgadin\taNgadin\tm:f:n'
+allnom.txt UNUSED: b'?\t1546.2\taNgadIya\taNga~dIya\tm:f:n'
+allnom.txt UNUSED: b'?\t1556\taNgamardaka\taNga-mardaka\tm'
+allnom.txt UNUSED: b'?\t1558\taNgamardin\taNga-mardin\tm'
+allnom.txt UNUSED: b'?\t1585.1\taNgasamAKyAyam\taNga-samAKyAyam\tind'
+allnom.txt UNUSED: b'?\t1655\taNgAravallI\taNgAra-vallI\tf'
+allnom.txt UNUSED: b'?\t1702.2\taNgurI\taNgurI\tf'
+allnom.txt UNUSED: b'?\t1711\taNgulapramARa\taNgula-pramARa\tm:f:n'
+allnom.txt UNUSED: b'?\t1712\taNgulamAna\taNgula-mAna\tn'
+allnom.txt UNUSED: b'?\t1713\taNgulamAna\taNgula-mAna\tm:f:n'
+allnom.txt UNUSED: b'?\t1714.1\taNgulI\taNgulI\tf'
+allnom.txt UNUSED: b'?\t1715.51\taNgulikA\taNgulikA\tf'
+allnom.txt UNUSED: b'?\t1715.52\taNgulija\taNguli-ja\tm'
+allnom.txt UNUSED: b'?\t1739\taNgulIyaka\taNgulIyaka\tn'
+allnom.txt UNUSED: b'?\t1786.11\tacarat\ta-carat\tm:f:n'
+allnom.txt UNUSED: b'?\t1786.2\tacaraRa\ta-caraRa\tn'
+allnom.txt UNUSED: b'?\t1786.3\tacaraRa\ta-caraRa\tm:f#A:n'
+allnom.txt UNUSED: b'?\t1786.4\tacaraRIya\ta-caraRIya\tm:f:n'
+allnom.txt UNUSED: b'?\t1982\tajamI|a\taja-mI|a\tm'
+allnom.txt UNUSED: b'?\t1995\tajalomI\taja-lomI\tf'
+allnom.txt UNUSED: b'?\t2104.3\tajAjI\tajAjI\tf'
+allnom.txt UNUSED: b'?\t2255\taYcatI\taYcatI\tf'
+allnom.txt UNUSED: b'?\t2400\taRI\taRI\tf'
+allnom.txt UNUSED: b'?\t2419.1\taRu\taRu\tm'
+allnom.txt UNUSED: b'?\t2419.4\taRupriyaNgu\taRu-priyaNgu\tm:f'
+allnom.txt UNUSED: b'?\t2458\taRqakoza\taRqa-koza\tm'
+allnom.txt UNUSED: b'?\t2460\taRqakozaka\taRqa-kozaka\tm'
+allnom.txt UNUSED: b'?\t2521\tatapaska\ta-tapaska\tm:f:n'
+allnom.txt UNUSED: b'?\t2523\tatapasya\ta-tapasya\tm:f:n'
+allnom.txt UNUSED: b'?\t2616\tatiCattrA\tati-CattrA\tf'
+allnom.txt UNUSED: b'?\t2618\tatiCattraka\tati-Cattraka\tm'
+allnom.txt UNUSED: b'?\t2619\tatiCattrakA\tati-CattrakA\tf'
+allnom.txt UNUSED: b'?\t2620\tatiCattrakA\tati-CattrakA\tf'
+allnom.txt UNUSED: b'?\t2692\tatiprasaNga\tati-prasaNga\tm'
+allnom.txt UNUSED: b'?\t2723.1\tatimanoraTakrama\tati-manoraTa-krama\tm'
+allnom.txt UNUSED: b'?\t2796.1\tativIryapraBa\tati-vIrya-praBa\tm'
+allnom.txt UNUSED: b'?\t2839.1\tatisitANgavihaMga\tati-sitA@Nga-vihaMga\tm'
+allnom.txt UNUSED: b'?\t2908.1\tatyUrjitam\taty-Urjitam\tind'
+allnom.txt UNUSED: b'?\t2915.1\tatikfti\tati-kfti\tf'
+allnom.txt UNUSED: b'?\t3168\tatIreka\tatI-reka\tm'
+allnom.txt UNUSED: b'2A\t3280\tatIsAra\tatI-sAra\tm'
+allnom.txt UNUSED: b'?\t3499.1\tatrA\ta-trA\tind'
+allnom.txt UNUSED: b'1A\t3527.3\tatrAsita\ta-trAsita\tm:f:n'
+allnom.txt UNUSED: b'?\t3531.8\taTA\taTA\tind'
+allnom.txt UNUSED: b'?\t3953.1\taDaIza\taDa-Iza\tn'
+allnom.txt UNUSED: b'?\t3953.2\taDA\taDA\tind'
+allnom.txt UNUSED: b"?\t3998\taDarozWa\taDar'-ozWa\tn"
+allnom.txt UNUSED: b'?\t3999\taDarOzWa\taDarO@zWa\tm'
+allnom.txt UNUSED: b'?\t4000.1\taDarOzWarucaka\taDa~rO@zWa-rucaka\tn'
+allnom.txt UNUSED: b'?\t4103.1\taDovAsas\taDo-vAsas\tn'
+allnom.txt UNUSED: b"?\t4106.1\taDoMSuka\taDo-'MSuka\tn"
+allnom.txt UNUSED: b'?\t4234\taDigamya\taDi-gamya\tm:f:n'
+allnom.txt UNUSED: b'?\t4267.21\taDidEvatya\taDi-dEvatya\tn'
+allnom.txt UNUSED: b'?\t4366.1\taDivakzas\taDi-vakzas\tind'
+allnom.txt UNUSED: b'?\t4375.3\taDivAsanA\taDivAsanA\tf'
+allnom.txt UNUSED: b'?\t4419.1\taDivIra\taDi-vIra\tm'
+allnom.txt UNUSED: b'?\t4419.2\taDivfkzasUrye\taDi-vfkza-sUrye\tind'
+allnom.txt UNUSED: b'?\t4511.1\taDyeya\taDyeya\tm:f:n'
+allnom.txt UNUSED: b'?\t4684\taDyAhartavya\taDy-Ahartavya\tm:f:n'
+allnom.txt UNUSED: b'?\t4732.1\taDvagacCat\taDva-gacCat\tm'
+allnom.txt UNUSED: b'?\t4732.2\taDvagaRa\taDva-gaRa\tm'
+allnom.txt UNUSED: b'?\t4732.3\taDvagati\taDva-gati\tm'
+allnom.txt UNUSED: b'?\t4732.4\taDvadarSin\taDva-darSin\tm'
+allnom.txt UNUSED: b'?\t4732.5\taDvalozwa\taDva-lozwa\tn'
+allnom.txt UNUSED: b'?\t4732.6\taDvaSIla\taDva-SIla\tm:f:n'
+allnom.txt UNUSED: b'?\t4732.7\taDvaSrama\taDva-Srama\tm'
+allnom.txt UNUSED: b'?\t4732.8\taDvasaha\taDva-saha\tm'
+allnom.txt UNUSED: b'?\t4860.1\tanatidfSna\tan-atidfSna\tm:f:n'
+allnom.txt UNUSED: b'?\t4892.12\tanaDIyAna\tan-aDI@yAna\tm:f:n'
+allnom.txt UNUSED: b'?\t4892.13\tanaDIzwa\tan-aDI@zwa\tm:f:n'
+allnom.txt UNUSED: b'?\t4892.2\tanaDInaka\tan-aDInaka\tm:f:n'
+allnom.txt UNUSED: b'?\t4997.1\tanantara\tan-antara\tm'
+allnom.txt UNUSED: b'?\t5053.2\tananvAgata\tan-anvAgata\tm:f:n'
+allnom.txt UNUSED: b'?\t5053.3\tananvAgama\tan-anvAgama\tm'
+allnom.txt UNUSED: b'?\t5271\tanalAnanda\tanalA@nanda\tm'
+allnom.txt UNUSED: b'?\t5373.1\tanavekzitam\tan-ave@kzitam\tind'
+allnom.txt UNUSED: b'?\t5499.1\tanAtmatA\tan-AtmatA\tf'
+allnom.txt UNUSED: b'?\t5684.1\tanASvAsika\tan-ASvAsika\tm:f:n'
+allnom.txt UNUSED: b'?\t5695\tanASramevAsa\tan-ASrame-vAsa\tm'
+allnom.txt UNUSED: b'?\t5707.4\tanAsTa\tan-AsTa\tm:f:n'
+allnom.txt UNUSED: b'?\t5931.1\tanilASana\ta-ni~lA@Sana\tm'
+allnom.txt UNUSED: b'?\t6202\tanugamana\tanu-gamana\tn'
+allnom.txt UNUSED: b'?\t6226.4\tanugIta\tanu-gIta\tm:f:n'
+allnom.txt UNUSED: b'?\t6226.5\tanugIta\tanu-gIta\tn'
+allnom.txt UNUSED: b'?\t6262.1\tanucaraRa\tanu-caraRa\tn'
+allnom.txt UNUSED: b'?\t6262.2\tanucaraRacarita\tanu-caraRa-carita\tn'
+allnom.txt UNUSED: b'?\t6272\tanucintA\tanu-cintA\tf'
+allnom.txt UNUSED: b'?\t6534.2\tanuninIzA\tanu-ninIzA\tf'
+allnom.txt UNUSED: b'?\t6745.1\tanupAde\tanu-pAde\tind'
+allnom.txt UNUSED: b'?\t6797.1\tanuprapattavya\tanu-prapattavya\tn'
+allnom.txt UNUSED: b'?\t6826\tanupraveSana\tanu-praveSana\tn'
+allnom.txt UNUSED: b'?\t7054.1\tanuyoktavya\tanu-yoktavya\tm:f:n'
+allnom.txt UNUSED: b'?\t7225\tanuvAdin\tanu-vAdin\tm:f:n'
+allnom.txt UNUSED: b'?\t7262\tanuvAsanIya\tanu-vAsanIya\tm:f:n'
+allnom.txt UNUSED: b'?\t7359\tanuvyADa\tanu-vyADa\tm'
+allnom.txt UNUSED: b'?\t7361.1\tanuvyApin\tanu-vyApin\tm:f:n'
+allnom.txt UNUSED: b'?\t7446.1\tanuSloka\tanu-Sloka\tm'
+allnom.txt UNUSED: b'?\t7450\tanuzaw\tanu-zaw\tind'
+allnom.txt UNUSED: b'?\t7621\tanusArin\tanu-sArin\tm:f:n'
+allnom.txt UNUSED: b'?\t7663\tanuhAra\tanu-hAra\tm'
+allnom.txt UNUSED: b'?\t7736\tanUnA\tan-UnA\tf'
+allnom.txt UNUSED: b'?\t7738.2\tanUnaka\tan-Unaka\tm:f:n'
+allnom.txt UNUSED: b'?\t7841.2\tanekasaMsTAna\taneka-saMsTAna\tm:f:n'
+allnom.txt UNUSED: b'?\t7883.2\tanEpuRya\ta-nEpuRya\tn'
+allnom.txt UNUSED: b'?\t7918.1\tantakarman\tanta-karman\tm:f:n'
+allnom.txt UNUSED: b'?\t7932.43\tantadvIpin\tanta-dvIpin\tm'
+allnom.txt UNUSED: b'?\t7958\tantAvaSAyin\tantA@vaSAyin\tm'
+allnom.txt UNUSED: b'?\t8001\tantaHpAtya\tantaH-pAtya\tm'
+allnom.txt UNUSED: b'?\t8015\tantaHpuravartin\tantaH-pura-vartin\tm'
+allnom.txt UNUSED: b'?\t8016\tantaHpurADyakza\tantaH-purA@Dyakza\tm'
+allnom.txt UNUSED: b'?\t8049.1\tantarAgamana\tantar-Agamana\tn'
+allnom.txt UNUSED: b'?\t8070\tantarAlaka\tantar-Alaka\tn'
+allnom.txt UNUSED: b'?\t8070.1\tantarAlake\tantar-Alake\tind'
+allnom.txt UNUSED: b'?\t8083\tantargfham\tantar-gfham\tind'
+allnom.txt UNUSED: b'?\t8084\tantargeha\tantar-geha\tn'
+allnom.txt UNUSED: b'?\t8085\tantargeham\tantar-geham\tind'
+allnom.txt UNUSED: b'?\t8089\tantarGana\tantar-Gana\tm'
+allnom.txt UNUSED: b'?\t8091\tantarGAta\tantar-GAta\tm'
+allnom.txt UNUSED: b'?\t8117.2\tantarDinAman\tantar-DinAman\tm:f:n'
+allnom.txt UNUSED: b'?\t8128.2\tantarBUta\tantar-BUta\tm:f:n'
+allnom.txt UNUSED: b'?\t8151.3\tantarvftti\tantar-vftti\tf'
+allnom.txt UNUSED: b'?\t8259\tantarikzaga\tantarikza-ga\tm'
+allnom.txt UNUSED: b'?\t8260\tantarikzacara\tantarikza-cara\tm:f:n'
+allnom.txt UNUSED: b'?\t8261\tantarikzacara\tantarikza-cara\tm'
+allnom.txt UNUSED: b'?\t8323.1\tantitara\tanti-tara\tm:f:n'
+allnom.txt UNUSED: b'?\t8402\tandU\tandU\tf'
+allnom.txt UNUSED: b'?\t8493\tannajAta\tanna-jAta\tm:f:n'
+allnom.txt UNUSED: b'?\t8500\tannadAtf\tanna-dAtf\tm:f:n'
+allnom.txt UNUSED: b'?\t8570.1\tanyakriya\tanya-kriya\tm:f:n'
+allnom.txt UNUSED: b'?\t8581.2\tanyatkAma\tanyat-kAma\tm:f:n'
+allnom.txt UNUSED: b'?\t8581.3\tanyatpArSva\tanyat-pArSva\tm:f#A:n'
+allnom.txt UNUSED: b'?\t8581.4\tanyatsTAnagata\tanyat-sTAna-gata\tm:f:n'
+allnom.txt UNUSED: b'?\t8601\tanyamanaska\tanya-manaska\tm:f:n'
+allnom.txt UNUSED: b'?\t8602.1\tanyamAtfka\tanya-mAtfka\tm:f#A:n'
+allnom.txt UNUSED: b'?\t8609.1\tanyalokya\tanya-lokya\tm:f:n'
+allnom.txt UNUSED: b'?\t8609.2\tanyaloha\tanya-loha\tm'
+allnom.txt UNUSED: b'?\t8619.1\tanyahaka\tanya-haka\tm'
+allnom.txt UNUSED: b'?\t8643.1\tanyatomuKa\tanyato-muKa\tm:f:n'
+allnom.txt UNUSED: b'?\t8661.2\tanyaTAjAtIyaka\tanyaTA-jAtIyaka\tm:f:n'
+allnom.txt UNUSED: b'?\t8673\tanyaTAsidDi\tanya-TA-sidDi\tf'
+allnom.txt UNUSED: b'?\t8675.1\tanyaTABiDAna\tanya~TA@BiDAna\tn'
+allnom.txt UNUSED: b'?\t8681.1\tanyedyuka\tanyedyuka\tm'
+allnom.txt UNUSED: b'?\t8682.11\tanyedyuzka\tanyedyuzka\tm'
+allnom.txt UNUSED: b'?\t8683.11\tanyedyuska\tanyedyuska\tm:f:n'
+allnom.txt UNUSED: b'?\t8715\tanyAyavftta\ta-nyAya-vftta\tm:f:n'
+allnom.txt UNUSED: b'?\t8722\tanyUnAtirikta\ta-nyUnA@tirikta\tm:f:n'
+allnom.txt UNUSED: b'?\t8722.1\tanyUnAtiriktANga\ta-nyU~nAtiriktA@Nga\tm:f:n'
+allnom.txt UNUSED: b'?\t8724.1\tanyUnArTavAdin\ta-nyU~nA@rTa-vAdin\tm:f:n'
+allnom.txt UNUSED: b'?\t8730.41\tanvaksTAnin\tanvak-sTAnin\tm:f:n'
+allnom.txt UNUSED: b'?\t8730.42\tanvaksTAnIya\tanvak-sTAnIya\tm:f:n'
+allnom.txt UNUSED: b'?\t8730.43\tanvagjyezWa\tanvag-jyezWa\tm:f:n'
+allnom.txt UNUSED: b'?\t8918\tanvIkzA\tanv-IkzA\tf'
+allnom.txt UNUSED: b'?\t8946\tappati\tap-pati\tm'
+allnom.txt UNUSED: b'?\t8949\tappitta\tap-pitta\tn'
+allnom.txt UNUSED: b'?\t8992\tapakArin\tapa-kArin\tm:f:n'
+allnom.txt UNUSED: b'?\t9036.1\tapakrAmam\tapa-krAmam\tind'
+allnom.txt UNUSED: b'?\t9238.1\tapadAlaka\tapa-dAlaka\tm'
+allnom.txt UNUSED: b'?\t9238.2\tapadibadDa\ta-padi-badDa\tm:f:n'
+allnom.txt UNUSED: b'?\t9359.4\tapaBraMsa\tapa-BraMsa\tm'
+allnom.txt UNUSED: b'?\t9426.1\tapara\tapara\tm'
+allnom.txt UNUSED: b'?\t9454.1\taparavallaBa\tapara-vallaBa\tm'
+allnom.txt UNUSED: b'?\t9454.2\taparavedanIya\tapara-vedanIya\tn'
+allnom.txt UNUSED: b'?\t9631.11\taparvaRi\ta-parvaRi\tind'
+allnom.txt UNUSED: b'?\t9682.1\tapavarRa\tapa-varRa\tm:f:n'
+allnom.txt UNUSED: b'?\t9743.1\tapavartya\tapa-vartya\tm:f:n'
+allnom.txt UNUSED: b'2A\t10020\tapAna\tapA@na\tn'
+allnom.txt UNUSED: b'?\t10227.1\tapisomopITa\tapi-somopITa\tm:f:n'
+allnom.txt UNUSED: b'?\t10491.1\taprakASin\taprakASin\tm:f:n'
+allnom.txt UNUSED: b'?\t10958.1\tabalAgni\ta-ba~lA@gni\tm:f:n'
+allnom.txt UNUSED: b'?\t11001\tabudDipUrvam\ta-budDi-pUrvam\tind'
+allnom.txt UNUSED: b'?\t11002\tabudDipUrvaka\ta-budDi-pUrvaka\tm:f:n'
+allnom.txt UNUSED: b'?\t11004\tabudDipUrvakam\ta-budDi-pUrvakam\tind'
+allnom.txt UNUSED: b'?\t11008\tabuDa\ta-buDa\tm:f:n'
+allnom.txt UNUSED: b'?\t11008.1\tabuDa\ta-buDa\tm'
+allnom.txt UNUSED: b'?\t11069.1\tabDitanaya\tabDi-tanaya\tm'
+allnom.txt UNUSED: b'3A\t11137.1\taBayagirivihAra\ta-Baya-giri-vihAra\tm'
+allnom.txt UNUSED: b'?\t11184.1\taBi\ta-Bi\tm:f:n'
+allnom.txt UNUSED: b'?\t11342.2\taBicarita\taBi~carita\tn'
+allnom.txt UNUSED: b'?\t11724\taBinnatva\ta-Binna-tva\tn'
+allnom.txt UNUSED: b'?\t11976\taBiBu\taBi-Bu\tm'
+allnom.txt UNUSED: b'?\t11977\taBiBU\taBi-BU\tm:f:n'
+allnom.txt UNUSED: b'?\t12092.1\taBimArgaRA\taBi-mArgaRA\tf'
+allnom.txt UNUSED: b'?\t12103.2\taBimarSA\taBi-marSA\tf'
+allnom.txt UNUSED: b'?\t12103.31\taBimarza\taBi-marza\tm'
+allnom.txt UNUSED: b'?\t12103.41\taBimarza\taBi-marza\tf#A'
+allnom.txt UNUSED: b'?\t12103.51\taBimarza\taBi-marza\tm:f:n'
+allnom.txt UNUSED: b'?\t12105.2\taBimarzaRa\taBi-marzaRa\tn'
+allnom.txt UNUSED: b'?\t12105.3\taBimarzaRa\taBi-marzaRa\tm:f:n'
+allnom.txt UNUSED: b'?\t12324.1\taBivAtA\taBi-vAtA\tf'
+allnom.txt UNUSED: b'?\t12466.1\taBivratin\taBi-vratin\tm:f:n'
+allnom.txt UNUSED: b'?\t12588.1\taBizekaBUmipratilamBa\taBi-zeka-BUmi-pratilamBa\tm'
+allnom.txt UNUSED: b'?\t12662\taBisyanda\taBi-syanda\tm'
+allnom.txt UNUSED: b'?\t12669\taBisyandin\taBi-syandin\tm:f:n'
+allnom.txt UNUSED: b'?\t12673\taBisyandiramaRa\taBisyandi-ramaRa\tn'
+allnom.txt UNUSED: b'?\t12958\taBihitatva\taBi-hita-tva\tn'
+allnom.txt UNUSED: b'?\t13214.1\taByantara\taBy-antara\tm'
+allnom.txt UNUSED: b'?\t13235\taByamitrya\taBy-amitrya\tm:f:n'
+allnom.txt UNUSED: b'?\t13325.1\taByASrAvaRa\taBy-ASrAvaRa\tn'
+allnom.txt UNUSED: b'?\t13689.14\taBraMga\taBra-M-ga\tm:f:n'
+allnom.txt UNUSED: b'?\t13702.2\taBramaya\taBra-maya\tm:f#I:n'
+allnom.txt UNUSED: b'?\t13776.1\tamaWa\tamaWa\tm'
+allnom.txt UNUSED: b'?\t13858\tamamatva\ta-mama-tva\tn'
+allnom.txt UNUSED: b'3A\t13942.1\tamaropama\tamaro@pama\tm:f:n'
+allnom.txt UNUSED: b'?\t13952.1\tamamri\tamamri\tf'
+allnom.txt UNUSED: b'?\t13952.2\tamamrI\tamamrI\tf'
+allnom.txt UNUSED: b'?\t13993.05\tamalAnanda\tamalA@nanda\tm'
+allnom.txt UNUSED: b'?\t14094.2\tamitASanA\ta-mi~tA@SanA\tf'
+allnom.txt UNUSED: b'?\t14099.1\tamitAyurDyAnasUtra\ta-mi~tA@yur-DyAna-sUtra\tn'
+allnom.txt UNUSED: b'?\t14327.1\tameDyapratimantraRa\ta-meDya-pratimantraRa\tn'
+allnom.txt UNUSED: b'?\t14380.1\tamoGavatI\ta-moGa-vatI\tf'
+allnom.txt UNUSED: b'1A\t14397\tambara\tambara\tf#A'
+allnom.txt UNUSED: b'1A\t14406\tambara\tambara\tm'
+allnom.txt UNUSED: b'?\t14474.2\tambikAvana\tambikA-vana\tn'
+allnom.txt UNUSED: b'?\t14485.2\tambukaPa\tambu-kaPa\tm'
+allnom.txt UNUSED: b'?\t14485.3\tambukAntAra\tambu-kAntAra\tm'
+allnom.txt UNUSED: b'?\t14502.1\tambujAsanA\tambu-jA@sanA\tf'
+allnom.txt UNUSED: b'?\t14502.2\tambujIvin\tambu-jIvin\tm:f:n'
+allnom.txt UNUSED: b'?\t15041.1\tarajanIkfta\ta-rajanIkfta\tm:f:n'
+allnom.txt UNUSED: b'?\t15041.2\tarajovittA\ta-rajo-vittA\tf'
+allnom.txt UNUSED: b'?\t15194.1\tararAka\tararAka\tm'
+allnom.txt UNUSED: b'?\t15195.1\tararaka\tararaka\tm'
+allnom.txt UNUSED: b'?\t15273.1\tarAlakeSI\tarAla-keSI\tf'
+allnom.txt UNUSED: b'?\t15608.1\tarkadugDa\tarka-dugDa\tn'
+allnom.txt UNUSED: b'?\t15728.1\tarcicayizu\tarcicayizu\tm:f:n'
+allnom.txt UNUSED: b'3A\t15876.1\tarTagati\tarTa-gati\tf'
+allnom.txt UNUSED: b'3A\t15926.1\tarTapara\tarTa-para\tm:f:n'
+allnom.txt UNUSED: b'?\t16225.1\tarDamAnuza\tarDa-mAnuza\tm'
+allnom.txt UNUSED: b'?\t16244.11\tarDarcasya\tarDa-rcasya\tn'
+allnom.txt UNUSED: b'?\t16296\tarDAvaBeda\tarDA@vaBeda\tm:f:n'
+allnom.txt UNUSED: b'?\t16297\tarDAvaBedaka\tarDA@vaBedaka\tm'
+allnom.txt UNUSED: b'?\t16298\tarDAvaBedaka\tarDA@vaBedaka\tm:f:n'
+allnom.txt UNUSED: b'?\t16299.1\tarDAvizwa\tar~DA@vizwa\tm:f:n'
+allnom.txt UNUSED: b'?\t16379.1\tarmakapAla\tarma-kapAla\tm:n'
+allnom.txt UNUSED: b'?\t16424.31\tarvAksrotas\tarvAk-srotas\tm:f:n'
+allnom.txt UNUSED: b'?\t16612.1\talaMkArAnusAriRI\talaM-kA~rA@nusAriRI\tf'
+allnom.txt UNUSED: b'?\t16842\talpatva\talpa-tva\tn'
+allnom.txt UNUSED: b'?\t16886.1\talpavittavat\talpa-vitta-vat\tm:f:n'
+allnom.txt UNUSED: b'?\t16909.1\talpAbADa\tal~pA@bADa\tm:f:n'
+allnom.txt UNUSED: b'?\t17031.1\tavakragamitA\ta-vakra-gamitA\tf'
+allnom.txt UNUSED: b'?\t17051\tavakledana\tava-kledana\tn'
+allnom.txt UNUSED: b'?\t17589.2\tavaniHsaraRa\tava-niHsaraRa\tn'
+allnom.txt UNUSED: b'?\t17808.1\tavamUrDaka\tava-mUrDaka\tm:f:n'
+allnom.txt UNUSED: b'?\t18096.1\tavalokita\tava~lokita\tm'
+allnom.txt UNUSED: b'?\t18146.1\tavaSyaBAgIyaka\ta-vaSya-BAgIyaka\tm:f:n'
+allnom.txt UNUSED: b'2A\t18322\tavasAna\tava-sAna\tf#A'
+allnom.txt UNUSED: b'?\t18501.1\tavAkCruti\tavAk-Cruti\tm:f:n'
+allnom.txt UNUSED: b'?\t18503.1\tavAksrotas\tavAk-srotas\tm:f:n'
+allnom.txt UNUSED: b'?\t18667.3\tavikfzita\ta-vikfzita\tm:f:n'
+allnom.txt UNUSED: b'?\t18787.1\tavitaraRa\ta-vitaraRa\tn'
+allnom.txt UNUSED: b'?\t18888.1\taviplava\ta-viplava\tm:f#A:n'
+allnom.txt UNUSED: b'?\t18975.1\tavirUQa\ta-virUQa\tm:f:n'
+allnom.txt UNUSED: b'?\t19275.1\tavyaTA\ta-vyaTA\tf'
+allnom.txt UNUSED: b'?\t19350.2\tavyavahfta\ta-vyava~hfta\tm:f:n'
+allnom.txt UNUSED: b'?\t19413.1\taSanakriyA\taSana-kriyA\tf'
+allnom.txt UNUSED: b'1A\t19554\taSira\taSira\tf#A'
+allnom.txt UNUSED: b'?\t19890.1\taSvagopa\taSva-gopa\tm'
+allnom.txt UNUSED: b'?\t19926.1\taSvapAd\taSva-pAd\tm'
+allnom.txt UNUSED: b'?\t20070.1\taSvAjAneya\taS~vAjAneya\tm'
+allnom.txt UNUSED: b'?\t20145.1\taSvisAlokya\taSvi-sAlokya\tn'
+allnom.txt UNUSED: b'?\t20145.2\taSvisuta\taSvi-suta\tm'
+allnom.txt UNUSED: b'?\t20271\tazwArca\tazwA-rca\tn'
+allnom.txt UNUSED: b'?\t20291.1\tazwAratni\taz~wA@ratni\tm:f:n'
+allnom.txt UNUSED: b'?\t20844\tasahizRutva\ta-sahizRu-tva\tn'
+allnom.txt UNUSED: b'?\t21418.1\tasTisaMnahana\tasTi-saMnahana\tm'
+allnom.txt UNUSED: b'1A\t21493.1\tasma\tasma\tLEXID=pron,STEM=asmad'
+allnom.txt UNUSED: b'2A\t21500.1\tasmad\tasmad\tLEXID=pron,STEM=asmad'
+allnom.txt UNUSED: b'1A\t21633\taha\taha\tm#aha:n'
+allnom.txt UNUSED: b'?\t22049.1\tAkarRaka\tA-karRaka\tm:f#ikA:n'
+allnom.txt UNUSED: b'2A\t22275\tAkara\tA-kara\tf#A'
+allnom.txt UNUSED: b'?\t22432.01\tAkzveqita\tA-kzveqita\tn'
+allnom.txt UNUSED: b'?\t22718.1\tAgneya\tAgneya\tm:f:n'
+allnom.txt UNUSED: b'2A\t22895\tAcaraRa\tA-caraRa\tm'
+allnom.txt UNUSED: b'?\t22960.2\tAcAryatarpaRa\tAcArya-tarpaRa\tn'
+allnom.txt UNUSED: b'?\t22960.3\tAcAryamuzwi\tAcArya-muzwi\tf'
+allnom.txt UNUSED: b'?\t22960.4\tAcAryAsandI\tAcA~ryA@sandI\tf'
+allnom.txt UNUSED: b'?\t23055\tAjamI|a\tAjamI|a\tm'
+allnom.txt UNUSED: b'?\t23124.1\tAjiSoBin\tAji-SoBin\tm:f:n'
+allnom.txt UNUSED: b'3A\t23200.1\tAjyaBAga\tAjya-BAga\tm'
+allnom.txt UNUSED: b'2A\t23336\tAtaNka\tA-taNka\tf#A'
+allnom.txt UNUSED: b'3A\t23477.11\tAtmakAma\tAtma-kAma\tm:f:n'
+allnom.txt UNUSED: b'?\t23881.1\tAdisvarita\tAdi-svarita\tm:f:n'
+allnom.txt UNUSED: b'?\t23967.1\tAdinAntam\tA-dinA@ntam\tind'
+allnom.txt UNUSED: b'?\t24031.1\tAdarin\tA-darin\tm:f:n'
+allnom.txt UNUSED: b'?\t24186.1\tADistena\tADi-stena\tm'
+allnom.txt UNUSED: b'1A\t24583\tAnupUrva\tAnupUrva\tn'
+allnom.txt UNUSED: b'?\t24785.2\tAptavAda\tApta-vAda\tm'
+allnom.txt UNUSED: b'?\t24785.3\tAptaviBaktika\tApta-viBaktika\tm:f:n'
+allnom.txt UNUSED: b'2A\t24810\tApti\tApti\tf'
+allnom.txt UNUSED: b'?\t24969.2\tApAdin\tA-pA~din\tm:f:n'
+allnom.txt UNUSED: b'?\t24970.1\tApArzRi\tA-pArzRi\tind'
+allnom.txt UNUSED: b'?\t24990.2\tApIqin\tApI~qin\tm:f:n'
+allnom.txt UNUSED: b'?\t25074.1\tApyAnavat\tA-pyAna-vat\tn'
+allnom.txt UNUSED: b'2A\t25130\tAprI\tA-prI\tf'
+allnom.txt UNUSED: b'?\t25321\tABIraka\tABIraka\tm'
+allnom.txt UNUSED: b'?\t25322\tABIrika\tABIrika\tm:f#I:n'
+allnom.txt UNUSED: b'?\t25323\tABIrika\tABIrika\tm'
+allnom.txt UNUSED: b'?\t25557.1\tAmuktikA\tA-muktikA\tf'
+allnom.txt UNUSED: b'?\t25837.2\tAyAsadayin\tA-yAsa-dayin\tm:f:n'
+allnom.txt UNUSED: b'?\t25838.1\tAyAsana\tA-yA~sana\tn'
+allnom.txt UNUSED: b'?\t25838.2\tAyAsita\tA-yA~sita\tn'
+allnom.txt UNUSED: b'?\t25838.3\tAyAsya\tA-yA~sya\tn'
+allnom.txt UNUSED: b'?\t25968.1\tAyuDIyaka\tAyu~DIyaka\tn'
+allnom.txt UNUSED: b'?\t26042\tArakzaka\tA-rakzaka\tm'
+allnom.txt UNUSED: b'?\t26044\tArakzika\tA-rakzika\tm:f:n'
+allnom.txt UNUSED: b'?\t26045\tArakzika\tA-rakzika\tm'
+allnom.txt UNUSED: b'?\t26150.1\tArava\tArava\tm:f#I'
+allnom.txt UNUSED: b'?\t26385\tArkAyaRa\tArkAyaRa\tm'
+allnom.txt UNUSED: b'?\t26387\tArkAyaRi\tArkAyaRi\tm'
+allnom.txt UNUSED: b'?\t26483\tArdratva\tArdra-tva\tn'
+allnom.txt UNUSED: b'?\t26642.2\tArzeyarAmAyaRa\tArzeya-rAmA@yaRa\tn'
+allnom.txt UNUSED: b'?\t26669.1\tAlajAla\tAla-jAla\tn'
+allnom.txt UNUSED: b'?\t26699\tAlApya\tA-lApya\tm:f:n'
+allnom.txt UNUSED: b'1A\t26943.1\tAva\tAva\tLEXID=pron,STEM=asmad'
+allnom.txt UNUSED: b'1A\t26943.2\tAva\tAva\tLEXID=pron,STEM=asmad'
+allnom.txt UNUSED: b'1A\t26943.3\tAva\tAva\tLEXID=pron,STEM=asmad'
+allnom.txt UNUSED: b'?\t27038.2\tAvasaTya\tAvasaTya\tm:n'
+allnom.txt UNUSED: b'?\t27038.3\tAvasaTya\tAvasaTya\tn'
+allnom.txt UNUSED: b'?\t27039\tAvasaTIya\tAvasaTIya\tm:f:n'
+allnom.txt UNUSED: b'?\t27039.1\tAvasaTIya\tAvasaTIya\tm'
+allnom.txt UNUSED: b'?\t27039.2\tAvasaTIya\tAvasaTIya\tm:n'
+allnom.txt UNUSED: b'?\t27039.3\tAvasaTIya\tAvasaTIya\tn'
+allnom.txt UNUSED: b'?\t27071.1\tAvAsika\tA-vAsika\tm:f:n'
+allnom.txt UNUSED: b'?\t27143.2\tAviHsUrye\tAviH-sUrye\tind'
+allnom.txt UNUSED: b'?\t27388.1\tASApurA\tASA-purA\tf'
+allnom.txt UNUSED: b'?\t27443.1\tASApAlIya\tASA-pAlIya\tn'
+allnom.txt UNUSED: b'?\t27591.1\tAScaryamaYjarI\tAScarya-maYjarI\tf'
+allnom.txt UNUSED: b'?\t27601\tAScyotana\tA-Scyotana\tn'
+allnom.txt UNUSED: b'?\t27639\tASramin\tASramin\tm:f:n'
+allnom.txt UNUSED: b'?\t27749\tASvatTa\tASvatTa\tn'
+allnom.txt UNUSED: b'?\t27750\tASvatTi\tASvatTi\tm:f#I:n'
+allnom.txt UNUSED: b'?\t27755\tASvatTika\tASvatTika\tm:f#I:n'
+allnom.txt UNUSED: b'?\t27759\tASvatTika\tASvatTika\tn'
+allnom.txt UNUSED: b'?\t27896.1\tAsyamETunika\tAsya-mETunika\tm:f:n'
+allnom.txt UNUSED: b'?\t27999.2\tAsAdanA\tAsA~danA\tf'
+allnom.txt UNUSED: b'?\t28000.1\tAsarvA\tAsarvA\tf'
+allnom.txt UNUSED: b'?\t28595\tikzumAlinI\tikzu-mAlinI\tf'
+allnom.txt UNUSED: b'?\t28693.5\tiLA\tiLA\tf'
+allnom.txt UNUSED: b'?\t28694\tiqA\tiqA\tf'
+allnom.txt UNUSED: b'?\t28744.1\titaHpradAna\titaH-pradAna\tn'
+allnom.txt UNUSED: b'?\t28744.2\titaHpraBfti\titaH-praBfti\tind'
+allnom.txt UNUSED: b'?\t28746.1\titAnta\titA@nta\tm:f:n'
+allnom.txt UNUSED: b'?\t28755\titikaraRIya\titi-karaRIya\tn'
+allnom.txt UNUSED: b'?\t28757\titikartavya\titi-kartavya\tm:f:n'
+allnom.txt UNUSED: b'?\t28759.1\titikartavyatAmUQa\titi-kartavya-tA-mUQa\tm:f:n'
+allnom.txt UNUSED: b'?\t28760\titikArya\titi-kArya\tm:f:n'
+allnom.txt UNUSED: b'?\t28761\titikArya\titi-kArya\tn'
+allnom.txt UNUSED: b'?\t28763\titikftya\titi-kftya\tm:f:n'
+allnom.txt UNUSED: b'?\t28764\titikftya\titi-kftya\tn'
+allnom.txt UNUSED: b'?\t28803.41\tidaMSabda\tidaM-Sabda\tm'
+allnom.txt UNUSED: b'1A\t28861\tindu\tindu\tm'
+allnom.txt UNUSED: b'?\t28888\tinduputra\tindu-putra\tm'
+allnom.txt UNUSED: b'?\t28962\tindrakoza\tindra-koza\tm'
+allnom.txt UNUSED: b'?\t28966\tindrakozaka\tindra-kozaka\tm'
+allnom.txt UNUSED: b'?\t29085\tindraluptaka\tindra-luptaka\tn'
+allnom.txt UNUSED: b'?\t29150\tindrastoma\tindra-stoma\tm'
+allnom.txt UNUSED: b'?\t29235\tindriyaboDana\tindriya-boDana\tn'
+allnom.txt UNUSED: b'?\t29237\tindriyaboDin\tindriya-boDin\tn'
+allnom.txt UNUSED: b'?\t29478.1\tizupad\tizu-pad\tm'
+allnom.txt UNUSED: b'?\t29730\tILenya\tILenya\tm:f:n'
+allnom.txt UNUSED: b'?\t29732\tIqya\tIqya\tm:f:n'
+allnom.txt UNUSED: b'?\t29740.1\tIdfgavasTa\tIdfg-avasTa\tm:f:n'
+allnom.txt UNUSED: b'?\t29744.2\tIdfSaBUtatA\tIdfSa-BUta-tA\tf'
+allnom.txt UNUSED: b'?\t29745\tIdfSaka\tIdfSaka\tm:f#ikA:n'
+allnom.txt UNUSED: b'1A\t29783\tIrin\tIrin\tm'
+allnom.txt UNUSED: b'?\t29788.2\tIrmA\tIrmA\tind'
+allnom.txt UNUSED: b'?\t29845\tISA\tISA\tf'
+allnom.txt UNUSED: b'1A\t29965\tIzA\tIzA\tf'
+allnom.txt UNUSED: b'?\t29982.2\tIzva\tIzva\tm'
+allnom.txt UNUSED: b'?\t30157\tugratva\tugra-tva\tn'
+allnom.txt UNUSED: b'?\t30239\tuccatva\tucca-tva\tn'
+allnom.txt UNUSED: b'?\t30364.4\tuccicIzA\tuc-cicIzA\tf'
+allnom.txt UNUSED: b'?\t30588\tujjvalatva\tuj-jvala-tva\tn'
+allnom.txt UNUSED: b'?\t30638\tuqurAj\tuqu-rAj\tm'
+allnom.txt UNUSED: b'?\t31012.2\tutKilI\tutKilI\tf'
+allnom.txt UNUSED: b'?\t31096\tuttamatva\tut-tama-tva\tn'
+allnom.txt UNUSED: b'?\t31197.1\tuttaraGfta\tuttara-Gfta\tm:f:n'
+allnom.txt UNUSED: b'?\t31807.1\tutprekzAkzepa\tutpre~kzA@kzepa\tm'
+allnom.txt UNUSED: b'?\t31839.1\tutsaNgapAdatA\tut-saNga-pAdatA\tf'
+allnom.txt UNUSED: b'?\t31944\tutsukatva\tutsuka-tva\tn'
+allnom.txt UNUSED: b'?\t32301.4\tudak\tud-ak\tind'
+allnom.txt UNUSED: b'?\t32301.7\tudaYc\tudaYc\tm:f:n'
+allnom.txt UNUSED: b'?\t32311.1\tudIcIpaTa\tudIcI-paTa\tm'
+allnom.txt UNUSED: b'1A\t32496\tudAra\tud-Ara\tm:f#A:f#I:n'
+allnom.txt UNUSED: b'?\t32515\tudAratva\tud-Ara-tva\tn'
+allnom.txt UNUSED: b'?\t32759.1\tudgAla\tud-gAla\tm'
+allnom.txt UNUSED: b'?\t32906.1\tuddaRqaraNganATa\tuddaRqa-raNga-nATa\tm'
+allnom.txt UNUSED: b'2A\t33366\tudBava\tud-Bava\tm:f:n'
+allnom.txt UNUSED: b'?\t33495.2\tudraNga\tudraNga\tm'
+allnom.txt UNUSED: b'?\t33637\tudvignacetas\tud-vigna-cetas\tm:f:n'
+allnom.txt UNUSED: b'?\t33639\tudvignamanas\tud-vigna-manas\tm:f:n'
+allnom.txt UNUSED: b'?\t33641\tudvignahfdaya\tud-vigna-hfdaya\tm:f:n'
+allnom.txt UNUSED: b'?\t33644\tudvignadfS\tud-vigna-dfS\tm:f:n'
+allnom.txt UNUSED: b'?\t33645\tudvignalocana\tud-vigna-locana\tn'
+allnom.txt UNUSED: b'?\t33646\tudvignalocana\tud-vigna-locana\tm:f:n'
+allnom.txt UNUSED: b'?\t33754.1\tudvezwana\tud-vezwana\tn'
+allnom.txt UNUSED: b'?\t34025.1\tunmokzA\tun-mokzA\tf'
+allnom.txt UNUSED: b'?\t34133.1\tupakartavya\tupa-kartavya\tn'
+allnom.txt UNUSED: b'?\t35105.1\tupaparIza\tupa-parI@za\tm:f:n'
+allnom.txt UNUSED: b'?\t35451\tupayogitva\tupayogi-tva\tn'
+allnom.txt UNUSED: b'?\t35475.11\tuparakta\tupa-rakta\tm'
+allnom.txt UNUSED: b'?\t35953\tupaSAyitva\tupaSAyi-tva\tn'
+allnom.txt UNUSED: b'?\t36685.1\tupAhita\tupA@hita\tm'
+allnom.txt UNUSED: b'?\t37060.2\tuBayataHpraRava\tuBaya~taH-praRava\tm:f:n'
+allnom.txt UNUSED: b'?\t37246.1\turaHSiras\turaH-Siras\tn'
+allnom.txt UNUSED: b'?\t37246.2\turaHsTa\turaH-sTa\tm:f:n'
+allnom.txt UNUSED: b'?\t37251.1\turogrIva\turo-grIva\tn'
+allnom.txt UNUSED: b'3A\t37333.1\turuDAra\turu-DAra\tm:f:n'
+allnom.txt UNUSED: b'2A\t37376\turvI\turvI\tf'
+allnom.txt UNUSED: b'2A\t37377\turvI\turvI\tf'
+allnom.txt UNUSED: b'?\t37526.3\tulva\tulva\tm:n'
+allnom.txt UNUSED: b'?\t37528\tulbaRa\tulbaRa\tm:f:n'
+allnom.txt UNUSED: b'?\t37532\tulbaRa\tulbaRa\tm'
+allnom.txt UNUSED: b'?\t37534.1\tulbaRatApa\tulbaRa-tApa\tm:f:n'
+allnom.txt UNUSED: b'?\t37535\tulvaRa\tulvaRa\tn'
+allnom.txt UNUSED: b'?\t37540\tulvaRa\tulvaRa\tm'
+allnom.txt UNUSED: b'?\t37542\tulvaRA\tulvaRA\tf'
+allnom.txt UNUSED: b'2A\t37722\tuzas\tuzas\tf'
+allnom.txt UNUSED: b'?\t37996.2\tUbaDyagoha\tUbaDya-goha\tm'
+allnom.txt UNUSED: b'?\t38059.2\tUrjitam\tUrjitam\tind'
+allnom.txt UNUSED: b'?\t38102\tUrRodara\tUrRo@dara\tm'
+allnom.txt UNUSED: b'?\t38102.1\tUrRAmfdu\tUrRA-mfdu\tm:f:n'
+allnom.txt UNUSED: b'?\t38102.2\tUrRAlaMkftamuKatA\tUrR~A@laMkfta-muKatA\tf'
+allnom.txt UNUSED: b'?\t38102.3\tUrRAmradas\tUrRA-mradas\tm:f:n'
+allnom.txt UNUSED: b'?\t38102.4\tUrRAvAhi\tUrRA-vAhi\tm'
+allnom.txt UNUSED: b'?\t38235.3\tUrDvaretastIrTa\tUrDva-retas-tIrTa\tn'
+allnom.txt UNUSED: b'?\t38236.3\tUrDvaretatIrTa\tUrDva-reta-tIrTa\tn'
+allnom.txt UNUSED: b'1A\t38338\tUza\tUza\tn'
+allnom.txt UNUSED: b'2A\t38548\tftu\tftu\tf'
+allnom.txt UNUSED: b'?\t38673\tfkzarAja\tfkza-rAja\tm'
+allnom.txt UNUSED: b'?\t38693\tfGAvan\tfGA-van\tm:f:n'
+allnom.txt UNUSED: b'?\t38870.1\tfRacit\tfRa-cit\tn'
+allnom.txt UNUSED: b'?\t38983.3\tfzya\tfzya\tn'
+allnom.txt UNUSED: b'?\t38984\tfSya\tfSya\tm'
+allnom.txt UNUSED: b'?\t38987\tfSya\tfSya\tn'
+allnom.txt UNUSED: b'?\t39624\tekaveRI\teka-veRI\tf'
+allnom.txt UNUSED: b'?\t39735\tekAkzara\tekA@kzara\tm:f:n'
+allnom.txt UNUSED: b'?\t39776.1\tekAtmapakza\tekA@tma-pakza\tm'
+allnom.txt UNUSED: b'?\t39776.2\tekAtmapakzavAda\tekA@tma-pakza-vAda\tm'
+allnom.txt UNUSED: b'?\t39821.11\tekAntaduHKa\tekA@nta-duHKa\tm:f:n'
+allnom.txt UNUSED: b'?\t39886\tekAvalitarala\tekA@vali-tarala\tm'
+allnom.txt UNUSED: b'?\t39886.1\tekAvaliprakASa\tekA@vali-prakASa\tm'
+allnom.txt UNUSED: b'?\t39887\tekAvalI\tekA@valI\tf'
+allnom.txt UNUSED: b'?\t39890\tekAvalItarala\tekA@valI-tarala\tm'
+allnom.txt UNUSED: b'?\t39890.1\tekAvalIprakASa\tekA@valI-prakASa\tm'
+allnom.txt UNUSED: b'?\t39899\tekASrita\tekA@Srita\tm:f:n'
+allnom.txt UNUSED: b'?\t39900\tekASritaguRa\tekA@Srita-guRa\tm'
+allnom.txt UNUSED: b'?\t39946.05\tekakarman\teka-karman\tm:f:n'
+allnom.txt UNUSED: b'?\t39946.1\tekakriya\teka-kriya\tm:f:n'
+allnom.txt UNUSED: b'?\t39946.15\tekakriyAviDi\teka-kriyA-viDi\tm'
+allnom.txt UNUSED: b'?\t39946.2\tekaga\teka-ga\tm:f:n'
+allnom.txt UNUSED: b'?\t39946.25\tekagarBa\teka-garBa\tm:f:n'
+allnom.txt UNUSED: b'?\t39946.3\tekagranTa\teka-granTa\tm'
+allnom.txt UNUSED: b'?\t39946.35\tekacCAyApravizwa\teka-cCAyA-pravizwa\tm:f:n'
+allnom.txt UNUSED: b'?\t39946.4\tekatIrTin\teka-tIrTin\tm'
+allnom.txt UNUSED: b'?\t39946.45\tekatIrTya\teka-tIrTya\tm'
+allnom.txt UNUSED: b'?\t39946.55\tekadvAra\teka-dvAra\tm:f#A:n'
+allnom.txt UNUSED: b'?\t39946.6\tekaniBa\teka-niBa\tm:f:n'
+allnom.txt UNUSED: b'?\t39946.65\tekapati\teka-pati\tf'
+allnom.txt UNUSED: b'?\t39946.7\tekapatitva\teka-pati-tva\tn'
+allnom.txt UNUSED: b'?\t39946.75\tekapadam\teka-padam\tind'
+allnom.txt UNUSED: b'?\t39946.8\tekapalADika\teka-palA@Dika\tn'
+allnom.txt UNUSED: b'?\t39946.9\tekaBUyas\teka-BUyas\tm:f:n'
+allnom.txt UNUSED: b'?\t39946.95\tekaBoga\teka-Boga\tm'
+allnom.txt UNUSED: b'?\t39947\tekaBogya\teka-Bogya\tn'
+allnom.txt UNUSED: b'?\t39947.05\tekamUrti\teka-mUrti\tf'
+allnom.txt UNUSED: b'?\t39947.1\tekaloka\teka-loka\tm:f:n'
+allnom.txt UNUSED: b'?\t39947.15\tekavartanin\teka-vartanin\tm:f:n'
+allnom.txt UNUSED: b'?\t39947.2\tekaviMSaticCadi\teka-viMSati-cCadi\tm:f:n'
+allnom.txt UNUSED: b'?\t39947.25\tekavfkzIya\teka-vfkzIya\tm:f:n'
+allnom.txt UNUSED: b'?\t39947.3\tekaveda\teka-veda\tm:f:n'
+allnom.txt UNUSED: b'?\t39947.35\tekavyUha\teka-vyUha\tm:f:n'
+allnom.txt UNUSED: b'?\t39947.4\tekaSarIrin\teka-SarIrin\tm:f:n'
+allnom.txt UNUSED: b'?\t39947.45\tekaSUla\teka-SUla\tm:f:n'
+allnom.txt UNUSED: b'?\t39947.5\tekaSeza\teka-Seza\tm:f:n'
+allnom.txt UNUSED: b'?\t39947.65\tekasampratyaya\teka-sampratyaya\tm'
+allnom.txt UNUSED: b'?\t40094\teman\teman\tn'
+allnom.txt UNUSED: b'2A\t40903\tOdaki\tOdaki\tm'
+allnom.txt UNUSED: b'1A\t40906\tOdaNki\tOdaNki\tm'
+allnom.txt UNUSED: b'?\t41312.1\tOzwIna\tOzwIna\tm:f:n'
+allnom.txt UNUSED: b'?\t41375.1\tkaMsaDvaMsana\tkaMsa-DvaMsana\tm'
+allnom.txt UNUSED: b'?\t41375.2\tkaMsaniDana\tkaMsa-niDana\tn'
+allnom.txt UNUSED: b'?\t41376\tkaMsA\tkaMsA\tf'
+allnom.txt UNUSED: b'?\t41434.1\tkakudmat\tkakud-mat\tn'
+allnom.txt UNUSED: b'2A\t41577\tkakzIvat\tkakzIvat\tm'
+allnom.txt UNUSED: b'?\t41728.1\tkacarUpin\tkaca-rUpin\tm:f:n'
+allnom.txt UNUSED: b'?\t41739.1\tkacAra\tkacAra\tm:n'
+allnom.txt UNUSED: b'?\t41781.1\tkacCapAri\tkacCapA@ri\tm'
+allnom.txt UNUSED: b'?\t42764.1\tkaTaMkaTA\tkaTaM-kaTA\tf'
+allnom.txt UNUSED: b'?\t42900.1\tkadru\tkadru\tf'
+allnom.txt UNUSED: b'?\t42905.1\tkadrU\tkadrU\tf'
+allnom.txt UNUSED: b'2A\t43301\tkanduka\tkanduka\tn'
+allnom.txt UNUSED: b'1A\t43440\tkapi\tkapi\tm'
+allnom.txt UNUSED: b'?\t43808.1\tkamalA\tkama~lA\tf'
+allnom.txt UNUSED: b'?\t43863.1\tkamalAtmikA\tkama~lA@tmikA\tf'
+allnom.txt UNUSED: b'?\t43950.01\tkampIwa\tkampIwa\tn'
+allnom.txt UNUSED: b'?\t44148.1\tkararuD\tkara-ruD\tm:f:n'
+allnom.txt UNUSED: b'?\t44369.1\tkaragfhIti\tkara-gfhIti\tf'
+allnom.txt UNUSED: b'?\t44696.1\tkarkI\tkarkI\tf'
+allnom.txt UNUSED: b'?\t44722.1\tkarkAra\tkarkAra\tm'
+allnom.txt UNUSED: b'3A\t45287\tkarmakartf\tkarma-kartf\tm'
+allnom.txt UNUSED: b'?\t45335.1\tkarmadaRqa\tkarma-daRqa\tm'
+allnom.txt UNUSED: b'?\t45335.2\tkarmadAyAda\tkarma-dAyA@da\tm'
+allnom.txt UNUSED: b'?\t45368.1\tkarmaPalahetu\tkarma-Pala-hetu\tm:f:n'
+allnom.txt UNUSED: b'?\t45494.1\tkarmaRyakft\tkarmaRya-kft\tm:f:n'
+allnom.txt UNUSED: b'?\t45528.5\tkarvara\tkarvara\tn'
+allnom.txt UNUSED: b'?\t45528.6\tkarbara\tkarbara\tm:f:n'
+allnom.txt UNUSED: b'?\t45528.7\tkarbara\tkarbara\tm'
+allnom.txt UNUSED: b'?\t45528.92\tkarbarA\tkarbarA\tf'
+allnom.txt UNUSED: b'?\t45528.97\tkarbara\tkarbara\tn'
+allnom.txt UNUSED: b'?\t45612.1\tkala\tkala\tm'
+allnom.txt UNUSED: b'?\t45681.1\tkalAMSarUpiRI\tkal~A@MSa-rUpiRI\tf'
+allnom.txt UNUSED: b'?\t45681.2\tkalArUpiRI\tkalA-rUpiRI\tf'
+allnom.txt UNUSED: b'?\t45681.3\tkalAviroDa\tkalA-viroDa\tm'
+allnom.txt UNUSED: b'?\t45697.1\tkalaNkeSa\tkalaNke@Sa\tm'
+allnom.txt UNUSED: b'?\t45747.1\tkalamBi\tkalamBi\tm'
+allnom.txt UNUSED: b'?\t46277\tkalyapAlaka\tkalya-pAlaka\tm:f'
+allnom.txt UNUSED: b'1A\t46423\tkavaca\tkavaca\tf#A'
+allnom.txt UNUSED: b'?\t46871.2\tkasarRIla\tkasarRIla\tm'
+allnom.txt UNUSED: b'?\t46988.2\tkAkacCardi\tkAka-cCardi\tm'
+allnom.txt UNUSED: b'?\t47082.1\tkAkaSekikin\tkAka-Sekikin\tm:f:n'
+allnom.txt UNUSED: b'?\t47141\tkAkaRI\tkAkaRI\tf'
+allnom.txt UNUSED: b'1A\t47696\tkAnana\tkAnana\tf#A'
+allnom.txt UNUSED: b'2A\t47760\tkAnti\tkAnti\tf#I'
+allnom.txt UNUSED: b'?\t48058.1\tkAmada\tkAma-da\tm'
+allnom.txt UNUSED: b'?\t48192.2\tkAmavaktavyahfdaya\tkAma-vaktavya-hfdaya\tm:f:n'
+allnom.txt UNUSED: b'?\t48489.1\tkAyAvatAra\tkA~yA@vatAra\tm'
+allnom.txt UNUSED: b'?\t48492.1\tkAyoQaja\tkAyo@Qa-ja\tm:f:n'
+allnom.txt UNUSED: b'2A\t48583.7\tkArikA\tkArikA\tf'
+allnom.txt UNUSED: b'2A\t48670\tkArIzi\tkArIzi\tm'
+allnom.txt UNUSED: b'1A\t48687\tkAru\tkAru\tm'
+allnom.txt UNUSED: b'2A\t48758\tkArti\tkArti\tm'
+allnom.txt UNUSED: b'?\t48867.1\tkAryakaraRa\tkArya-karaRa\tn'
+allnom.txt UNUSED: b'?\t49164\tkAlamezikA\tkAla-mezikA\tf'
+allnom.txt UNUSED: b'?\t49320.1\tkAliyAri\tkAliyA@ri\tm'
+allnom.txt UNUSED: b'?\t49521.1\tkAlaviprakarza\tkAla-viprakarza\tm'
+allnom.txt UNUSED: b'2A\t49836\tkASi\tkASi\tm'
+allnom.txt UNUSED: b'2A\t49996\tkAzAyin\tkAzAyin\tm'
+allnom.txt UNUSED: b'?\t50373.1\takiMcid\ta-kiMcid\tn'
+allnom.txt UNUSED: b'?\t50420.1\tkimadyaka\tkim-adyaka\tm:f:n'
+allnom.txt UNUSED: b'?\t51003.1\tkuDfti\tku-Dfti\tm:f:n'
+allnom.txt UNUSED: b'1A\t52070\tkudri\tkudri\tm'
+allnom.txt UNUSED: b'?\t52721.1\tkurukzetra\tkuru-kzetra\tm'
+allnom.txt UNUSED: b'1A\t53155\tkulija\tkulija\tf#A:f#I'
+allnom.txt UNUSED: b'2A\t53223\tkulyA\tkulyA\tf#A'
+allnom.txt UNUSED: b'?\t53424.1\tkuSala\tkuSala\tn'
+allnom.txt UNUSED: b'?\t53433.1\tkuSalAvasAnatA\tkuSa~lA@vasAnatA\tf'
+allnom.txt UNUSED: b'1A\t54007\tkUrca\tkUrca\tn'
+allnom.txt UNUSED: b'1A\t54095\tkUla\tkUla\tf#A'
+allnom.txt UNUSED: b'?\t55445.1\tkfzRaSIrzan\tkfzRa-SIrzan\tm:f:n'
+allnom.txt UNUSED: b'2A\t55625\tketana\tketana\tf#A'
+allnom.txt UNUSED: b'3A\t55953\tkeSapakza\tkeSa-pakza\tf#A'
+allnom.txt UNUSED: b'?\t56140\tkeSarin\tkeSarin\tm'
+allnom.txt UNUSED: b'?\t56150\tkeSariRI\tkeSariRI\tf'
+allnom.txt UNUSED: b'?\t56151\tkesarin\tkesarin\tm:f:n'
+allnom.txt UNUSED: b'?\t56152\tkesarin\tkesarin\tm'
+allnom.txt UNUSED: b'?\t56409.1\tkokkala\tkokkala\tm'
+allnom.txt UNUSED: b'2A\t56461\tkowi\tkowi\tLEXID=card,STEM=kowi'
+allnom.txt UNUSED: b'1A\t56581\tkopa\tkopa\tf#A'
+allnom.txt UNUSED: b'?\t57327.1\tkOleSI\tkO~le@SI\tf'
+allnom.txt UNUSED: b'2A\t58120\tkrIta\tkrIta\tf#I'
+allnom.txt UNUSED: b'?\t58202\tkrIli\tkrIli\tm:f:n'
+allnom.txt UNUSED: b'?\t58213\tkrILu\tkrILu\tm:f:n'
+allnom.txt UNUSED: b'2A\t58236\tkruD\tkruD\tf'
+allnom.txt UNUSED: b'2A\t58242\tkroDa\tkroDa\tf#A'
+allnom.txt UNUSED: b'1A\t58426\tkroqa\tkroqa\tf#A'
+allnom.txt UNUSED: b'2A\t58532\tkrOzwuki\tkrOzwuki\tm'
+allnom.txt UNUSED: b'2A\t58547\tklama\tklama\tf#A'
+allnom.txt UNUSED: b'2A\t58679\tkloman\tkloman\tm'
+allnom.txt UNUSED: b'?\t58841.1\tkzatrayoni\tkzatra-yoni\tm:f:n'
+allnom.txt UNUSED: b'?\t59482.1\tkzIRAsrava\tkzI~RA@srava\tm:f:n'
+allnom.txt UNUSED: b'2A\t59518\tkzipaRi\tkzipaRi\tf#RI'
+allnom.txt UNUSED: b'?\t59564\tkzipra\tkzipra\tn'
+allnom.txt UNUSED: b'?\t59576.1\tkzipraMsuvana\tkzipraM-suvana\tn'
+allnom.txt UNUSED: b'3A\t60431\tkzemavfdDi\tkzema-vfdDi\tm'
+allnom.txt UNUSED: b'2A\t60523\tkzoRi\tkzoRi\tf'
+allnom.txt UNUSED: b'?\t60784.1\tKapariqIRaka\tKa-pariqIRaka\tn'
+allnom.txt UNUSED: b'?\t60784.2\tKapuwa\tKa-puwa\tm:f:n'
+allnom.txt UNUSED: b'?\t60808.1\tKasTa\tKa-sTa\tm:f:n'
+allnom.txt UNUSED: b'?\t60814.1\tKADvanIna\tKA@DvanIna\tm'
+allnom.txt UNUSED: b'?\t60849.1\tKewana\tKewana\tn'
+allnom.txt UNUSED: b'?\t61673\tKalla\tKalla\tn'
+allnom.txt UNUSED: b'?\t62201.1\tgaganANgaRa\tgaga~nA@NgaRa\tn'
+allnom.txt UNUSED: b'3A\t62634\tgaReSa\tgaRe@Sa\tm'
+allnom.txt UNUSED: b'3A\t62635\tgaReSa\tgaRe@Sa\tm'
+allnom.txt UNUSED: b'3A\t62637.1\tgaReSa\tga~Re@Sa\tm'
+allnom.txt UNUSED: b'3A\t63324\tganDarvApsaras\tganDarvA@psaras\tf'
+allnom.txt UNUSED: b'2A\t63632\tgamana\tgamana\tm:f:n'
+allnom.txt UNUSED: b'1A\t63964\tgarBa\tgarBa\tf#A'
+allnom.txt UNUSED: b'?\t64092.2\tgarBasaMskAra\tgarBa-saMskAra\tm'
+allnom.txt UNUSED: b'?\t64204.1\tgalagranihi\tgala-granihi\tm'
+allnom.txt UNUSED: b'?\t64205.1\tgalamowana\tgala-mowana\tn'
+allnom.txt UNUSED: b'?\t64205.2\tgalaranDra\tgala-ranDra\tn'
+allnom.txt UNUSED: b'2A\t64496\tgAtu\tgAtu\tf'
+allnom.txt UNUSED: b'?\t65313.1\tgItAgIta\tgItA@gIta\tm:f:n'
+allnom.txt UNUSED: b'1A\t65501\tguRa\tguRa\tf#A'
+allnom.txt UNUSED: b'?\t65914.1\tgupta\tgupta\tm'
+allnom.txt UNUSED: b'?\t66153.1\tgurvaNganAgama\tgu~rv-aNganA@gama\tm'
+allnom.txt UNUSED: b'2A\t66501\tgfha\tgfha\tn'
+allnom.txt UNUSED: b'2A\t66502\tgfha\tgfha\tf#A:f#I'
+allnom.txt UNUSED: b'?\t66730.1\tgfhItaDanus\tgfhIta-Danus\tm:f:n'
+allnom.txt UNUSED: b'?\t66730.2\tgfhItaDanvan\tgfhIta-Danvan\tm:f:n'
+allnom.txt UNUSED: b'?\t66883.1\tgallapUraRa\tgalla-pUraRa\tm:f:n'
+allnom.txt UNUSED: b'3A\t67038.35\tgotama\tgo-tama\tm'
+allnom.txt UNUSED: b'?\t67229.1\tgopAdri\tgo-pA@dri\tm'
+allnom.txt UNUSED: b'?\t67284.1\tgopASadAraka\tgo-pASa-dAraka\tm'
+allnom.txt UNUSED: b'?\t67284.2\tgopAsala\tgo-pA@sala\tm'
+allnom.txt UNUSED: b'1A\t69197\tglO\tglO\tm'
+allnom.txt UNUSED: b'?\t69985.1\tGftapfkta\tGfta-pfkta\tm:f:n'
+allnom.txt UNUSED: b'1A\t70238\tGna\tGna\tf'
+allnom.txt UNUSED: b'?\t70309.1\tcakitagati\tcakita-gati\tm:f:n'
+allnom.txt UNUSED: b'1A\t70343\tcakra\tcakra\tm'
+allnom.txt UNUSED: b'1A\t70345\tcakra\tcakra\tf#A'
+allnom.txt UNUSED: b'?\t70595.1\tcakraka\tcakraka\tm'
+allnom.txt UNUSED: b'?\t71916.01\tcandrArkamardana\tcan~drA@rka-mardana\tm'
+allnom.txt UNUSED: b'2A\t71951\tcandraka\tcandraka\tf#ikA'
+allnom.txt UNUSED: b'2A\t72105\tcamU\tcamU\tf'
+allnom.txt UNUSED: b'?\t72325.1\tcaritrapuzpa\tcaritra-puzpa\tm:f:n'
+allnom.txt UNUSED: b'?\t73624.1\tcittapa\tcittapa\tm'
+allnom.txt UNUSED: b'?\t73739.1\tcitrajavanikA\tcitra-javanikA\tf'
+allnom.txt UNUSED: b'?\t73805\tcitraPalaka\tcitra-Palaka\tf#A'
+allnom.txt UNUSED: b'?\t74139.1\tcintAvaSa\tcintA-vaSa\tm:f:n'
+allnom.txt UNUSED: b'?\t74303.1\tcirasTita\tcira-sTita\tm:f:n'
+allnom.txt UNUSED: b'?\t74839\tcUrRi\tcUrRi\tf'
+allnom.txt UNUSED: b'1A\t74946\tcela\tcela\tm:f#I:n'
+allnom.txt UNUSED: b'2A\t76400\tjaNgama\tjaNgama\tf#A'
+allnom.txt UNUSED: b'?\t76529.1\tjawAJAwa\tjawA-JAwa\tm'
+allnom.txt UNUSED: b'?\t76529.2\tjawAvarman\tjawA-varman\tm'
+allnom.txt UNUSED: b'?\t76572\tjawAyus\tjawA~yus\tm'
+allnom.txt UNUSED: b'3A\t76766\tjanapada\tjana-pada\tf#A'
+allnom.txt UNUSED: b'3A\t76939\tjanikartf\tjani-kartf\tf#trI'
+allnom.txt UNUSED: b'?\t77270.1\tjambUdvIpeSvara\tjambU-dvIpe@Svara\tm'
+allnom.txt UNUSED: b'3A\t77439\tjayamaNgala\tjaya-maNgala\tf#lA'
+allnom.txt UNUSED: b'3A\t78015\tjalamAnuza\tjala-mAnuza\tn'
+allnom.txt UNUSED: b'?\t78387.1\tjahANgIra\tjahANgIra\tm'
+allnom.txt UNUSED: b'?\t78564\tjAta\tjAta\tn'
+allnom.txt UNUSED: b'?\t78608.1\tjAtavidyA\tjAta-vidyA\tf'
+allnom.txt UNUSED: b'?\t78687.1\tjAtinirRaya\tjAti-nirRaya\tm'
+allnom.txt UNUSED: b'?\t78844.1\tjAnvantarA\tjA~nv-antarA\tind'
+allnom.txt UNUSED: b'2A\t79101\tjAlaka\tjAlaka\tm'
+allnom.txt UNUSED: b'?\t79250\tjitya\tjitya\tm'
+allnom.txt UNUSED: b'?\t79430.1\tjihANgIra\tjihANgIra\tm'
+allnom.txt UNUSED: b'?\t79647.1\tjIva\tjIva\tm'
+allnom.txt UNUSED: b'?\t79761.1\tjIvasUvarI\tjIva-sUvarI\tf'
+allnom.txt UNUSED: b'2A\t79785\tjIvaka\tjIvaka\tf#ikA'
+allnom.txt UNUSED: b'2A\t79787\tjIvaka\tjIvaka\tf#A'
+allnom.txt UNUSED: b'?\t80037.1\tjuzwA\tjuzwA\tf'
+allnom.txt UNUSED: b'2A\t80124\tjfmBa\tjfmBa\tf#A'
+allnom.txt UNUSED: b'3A\t80426.1\tjYAnapradIpa\tjYAna-pradIpa\tm'
+allnom.txt UNUSED: b'?\t80562.1\tjyezWalakzma\tjyezWa-lakzma\tn'
+allnom.txt UNUSED: b'?\t80562.2\tjyezWasAmaka\tjyezWa-sAmaka\tm'
+allnom.txt UNUSED: b'3A\t80720\tjyotirvid\tjyotir-vid\tm'
+allnom.txt UNUSED: b'2A\t80807\tjyotsnA\tjyotsnA\tf#A'
+allnom.txt UNUSED: b'?\t80927.71\tjvAla\tjvAla\tm'
+allnom.txt UNUSED: b'?\t80978.1\tJaNki\tJaNki\tf'
+allnom.txt UNUSED: b'?\t80978.2\tJaNkI\tJaNkI\tf'
+allnom.txt UNUSED: b'1A\t81080\tJAwa\tJAwa\tn'
+allnom.txt UNUSED: b'?\t81298.1\twolakamAhAtmya\twolaka-mAhAtmya\tn'
+allnom.txt UNUSED: b'1A\t81402.1\tqiRqika\tqiRqika\tm'
+allnom.txt UNUSED: b'2A\t81412.1\tqiRqIra\tqiRqIra\tf#A'
+allnom.txt UNUSED: b'?\t81502.01\tQilI\tQilI\tf'
+allnom.txt UNUSED: b'?\t81653.1\ttaNganaKatA\ttaNga-naKatA\tf'
+allnom.txt UNUSED: b'2A\t82704\ttapas\ttapas\tm'
+allnom.txt UNUSED: b'2A\t82896\ttamas\ttamas\tm'
+allnom.txt UNUSED: b'?\t85283.1\ttilaSama\ttilaSama\tm:f:n'
+allnom.txt UNUSED: b'?\t85990.1\tturagapAtaka\tturaga-pAtaka\tm'
+allnom.txt UNUSED: b'3A\t86119\ttulAkowi\ttulA-kowi\tf#wI'
+allnom.txt UNUSED: b'?\t86142\ttulApuruzadAna\ttulA-puruza-dAna\tn'
+allnom.txt UNUSED: b'3A\t87899\ttripada\ttri-pada\tf:f#padA'
+allnom.txt UNUSED: b'3A\t88332\ttriSata\ttri-Sata\tf#I'
+allnom.txt UNUSED: b'?\t88388.1\ttriSulapawwitaDara\ttri-Sula-pawwita-Dara\tm'
+allnom.txt UNUSED: b'?\t88561.1\ttrizprakAra\ttriz-prakAra\tm:f:n'
+allnom.txt UNUSED: b'3A\t88840\ttryanIka\ttry-anIka\tf#A'
+allnom.txt UNUSED: b'?\t89072\ttvaca\ttvaca\tn'
+allnom.txt UNUSED: b'?\t89435.1\tdakziRAprAYc\tdakziRA-prA@Yc\tm:f:n'
+allnom.txt UNUSED: b'?\t90036.1\tdantakaSa\tdanta-kaSa\tm'
+allnom.txt UNUSED: b'1A\t90457\tdaridra\tdaridra\tf#A'
+allnom.txt UNUSED: b'2A\t90493\tdarpaRa\tdarpaRa\tm:f:n'
+allnom.txt UNUSED: b'?\t91115.1\tdaSAvipAka\tdaSA-vipAka\tm'
+allnom.txt UNUSED: b'?\t91188.3\tdahanakalpa\tdahana-kalpa\tm'
+allnom.txt UNUSED: b'2A\t91363\tdAtu\tdAtu\tm:f:n'
+allnom.txt UNUSED: b'3A\t91524\tdAkziRAja\tdAkziRA-ja\tf#I'
+allnom.txt UNUSED: b'?\t91667.1\tdAragupti\tdAra-gupti\tf'
+allnom.txt UNUSED: b'?\t92075\tdityavah\tditya-vah\tf'
+allnom.txt UNUSED: b'?\t92313.1\tdivAtana\tdivA~tana\tm'
+allnom.txt UNUSED: b'?\t92604\tdiSoBAj\tdiSo-BAj\tm:f:n'
+allnom.txt UNUSED: b'?\t93105\tdIrGapad\tdIrGa-pad\tm'
+allnom.txt UNUSED: b'?\t93107\tdIrGapAd\tdIrGa-pAd\tm'
+allnom.txt UNUSED: b'?\t93905\tdurgADa\tdur-gADa\tm:f:n'
+allnom.txt UNUSED: b'?\t93905.1\tdurgADatva\tdur-gADa-tva\tn'
+allnom.txt UNUSED: b'?\t93906\tdurgAhya\tdur-gAhya\tm:f:n'
+allnom.txt UNUSED: b'?\t94634.1\tduzpraDarza\tduz-praDarza\tm'
+allnom.txt UNUSED: b'?\t94767\tduzwatva\tduzwa-tva\tn'
+allnom.txt UNUSED: b'?\t95193\tdfQAyus\tdfQA@~yus\tm'
+allnom.txt UNUSED: b'1A\t95242\tdfnBU\tdfnBU\tf'
+allnom.txt UNUSED: b'?\t95282.1\tdfgAyuDa\tdfg-AyuDa\tm'
+allnom.txt UNUSED: b'3A\t95477\tdfzadupala\tdfzad-upala\tf#A'
+allnom.txt UNUSED: b'?\t95539.1\tdevagama\tdeva-gama\tm:f:n'
+allnom.txt UNUSED: b'?\t95539.11\tdevatama\tdeva-tama\tm'
+allnom.txt UNUSED: b'?\t95539.2\tdevatara\tdeva-tara\tm'
+allnom.txt UNUSED: b'?\t95539.3\tdevayaSasa\tdeva-yaSasa\tn'
+allnom.txt UNUSED: b'?\t95539.4\tdevarAya\tdeva-rAya\tm'
+allnom.txt UNUSED: b'?\t95539.5\tdevasaMyukta\tdeva-saMyukta\tm:f:n'
+allnom.txt UNUSED: b'?\t95539.6\tdevendravarman\tde~ve@ndra-varman\tm'
+allnom.txt UNUSED: b'?\t95540\tdevA\tdevA\tf'
+allnom.txt UNUSED: b'?\t95540.1\tdevI\tdevI\tf'
+allnom.txt UNUSED: b'?\t95663\tdevatAti\tdeva-tAti\tf'
+allnom.txt UNUSED: b'?\t96169\tdevaheLana\tdeva-heLana\tn'
+allnom.txt UNUSED: b'1A\t96522\tdeSa\tdeSa\tf#A'
+allnom.txt UNUSED: b'1A\t96633\tdeha\tdeha\tf#A'
+allnom.txt UNUSED: b'1A\t97152\tdohada\tdohada\tf#A'
+allnom.txt UNUSED: b'?\t97213\tdOrvAsa\tdOr-vAsa\tn'
+allnom.txt UNUSED: b'?\t97214\tdOrvAsasa\tdOr-vA~sasa\tm:f#I:n'
+allnom.txt UNUSED: b'?\t97215\tdOrvAsasa\tdOr-vA~sasa\tn'
+allnom.txt UNUSED: b'2A\t98198\tdvAdaSa\tdvA-daSa\tf#A'
+allnom.txt UNUSED: b'?\t98311\tdvAHsTita\tdvAH-sTita\tm:f:n'
+allnom.txt UNUSED: b'?\t98311.1\tdvAHsTita\tdvAH-sTita\tm'
+allnom.txt UNUSED: b'2A\t98391\tdvArika\tdvArika\tf#ikA'
+allnom.txt UNUSED: b'3A\t98407\tdvikARqa\tdvi-kARqa\tf#A'
+allnom.txt UNUSED: b'?\t98435\tdvicAtvAriMSika\tdvi-cAtv~AriMSika\tm:f:n'
+allnom.txt UNUSED: b'?\t98452.1\tdvijAtipravara\tdvi-jAti-pravara\tm'
+allnom.txt UNUSED: b'?\t98636.1\tdviradagAmin\tdvi-rada-gAmin\tm:f:n'
+allnom.txt UNUSED: b'?\t98636.2\tdviradamaya\tdvi-rada-maya\tm:f#I:n'
+allnom.txt UNUSED: b'2A\t99898\tDartf\tDartf\tf#trI'
+allnom.txt UNUSED: b'?\t99968\tDarmakoza\tDarma-koza\tm'
+allnom.txt UNUSED: b'?\t100265.1\tDarmavIra\tDarma-vIra\tn'
+allnom.txt UNUSED: b'?\t100789\tDAnyakoza\tDAnya-koza\tm'
+allnom.txt UNUSED: b'?\t101180\tDAvanikA\tDAva~nikA\tf'
+allnom.txt UNUSED: b'2A\t101532\tDUpana\tDUpana\tm'
+allnom.txt UNUSED: b'?\t102698.1\tnEkamuKa\tnE@ka-muKa\tm:f:n'
+allnom.txt UNUSED: b'?\t103225.1\tnawwaka\tnawwaka\tm'
+allnom.txt UNUSED: b'?\t103236\tnaLa\tnaLa\tm:n'
+allnom.txt UNUSED: b'?\t103281\tnatanAqI\tnata-nAqI\tf'
+allnom.txt UNUSED: b'2A\t103311\tnada\tnada\tind#nadam'
+allnom.txt UNUSED: b'3A\t103620\tnandyAvarta\tnandy-Avarta\tn'
+allnom.txt UNUSED: b'?\t103695\tnapAtI\tnapAtI\tf'
+allnom.txt UNUSED: b'?\t103696\tnaptrI\tnaptrI\tf'
+allnom.txt UNUSED: b'?\t103696.1\tnaptf\tnaptf\tm:f'
+allnom.txt UNUSED: b'?\t103700.1\tnaBrAj\tnaB-rAj\tm'
+allnom.txt UNUSED: b'?\t103901.3\tnamAka\tnamAka\tm'
+allnom.txt UNUSED: b'?\t104213.2\tnarendraraja\tna~re@ndra~raja\tm'
+allnom.txt UNUSED: b'?\t104491\tnavagat\tnava-gat\tm:f:n'
+allnom.txt UNUSED: b'?\t104787\tnazwajAtaka\tnazwa-jAtaka\tn'
+allnom.txt UNUSED: b'1A\t104934\tnAga\tnAga\tf#I'
+allnom.txt UNUSED: b'1A\t104938\tnAga\tnAga\tf#I:f#A'
+allnom.txt UNUSED: b'?\t105507.1\tnAnAvasTa\tnAn~A@vasTa\tm:f:n'
+allnom.txt UNUSED: b'?\t105507.2\tnAnASraya\tnAn~A@Sraya\tm:f:n'
+allnom.txt UNUSED: b'2A\t105657\tnABi\tnABi\tm:f#BI'
+allnom.txt UNUSED: b'2A\t105659\tnABi\tnABi\tm'
+allnom.txt UNUSED: b'?\t105761.01\tnAmaDeyakaraRa\tnAma-Deya-karaRa\tn'
+allnom.txt UNUSED: b'?\t106099.11\tnArASaMsa\tnArASaMsa\tm'
+allnom.txt UNUSED: b'?\t106143\tnAlI\tnAlI\tm:f:n'
+allnom.txt UNUSED: b'?\t106143.1\tnAli\tnAli\tm:f:n'
+allnom.txt UNUSED: b'2A\t106272\tnAsikA\tnAsikA\tf#A:f#I'
+allnom.txt UNUSED: b'?\t106299.1\tnAsira\tnAsira\tm'
+allnom.txt UNUSED: b'?\t106299.3\tnAsIra\tnAsIra\tm'
+allnom.txt UNUSED: b'?\t107017\tnirdaqa\tnir-daqa\tm:f:n'
+allnom.txt UNUSED: b'3A\t107331\tnirviSeza\tnir-viSeza\tm'
+allnom.txt UNUSED: b'?\t107643\tnistandra\tnis-tandra\tm:f:n'
+allnom.txt UNUSED: b'3A\t108054\tnigama\tni~gama\tf#A'
+allnom.txt UNUSED: b'3A\t108130\tnigraha\tni~graha\tf#A'
+allnom.txt UNUSED: b'?\t108278.01\tniwalAkza\tniwalA@kza\tm'
+allnom.txt UNUSED: b'3A\t108590\tniDAna\tni~DAna\tm:f#I'
+allnom.txt UNUSED: b'1A\t108958\tnimitta\tnimitta\tm:f:n'
+allnom.txt UNUSED: b'?\t109522.2\tnirguRqI\tnirguRqI\tf'
+allnom.txt UNUSED: b'1A\t109530\tnirGAta\tnir-GAta\tf#A'
+allnom.txt UNUSED: b'1A\t109884\tniryUha\tnir-yUha\tf#A'
+allnom.txt UNUSED: b'3A\t110178\tnilaya\tni~laya\tf#A'
+allnom.txt UNUSED: b'?\t110266\tnivAnyavatsA\tni~vAnya-vatsA\tf'
+allnom.txt UNUSED: b'3A\t110396\tnivftta\tni~vftta\tn'
+allnom.txt UNUSED: b'?\t111754.4\tnIvI\tnIvI\tf'
+allnom.txt UNUSED: b'1A\t111784\tnUtana\tnUtana\tn'
+allnom.txt UNUSED: b'?\t111917\tnfzAhya\tnf-zAhya\tn'
+allnom.txt UNUSED: b'?\t111917.1\tnfzahya\tnf-zahya\tn'
+allnom.txt UNUSED: b'1A\t112217\tnema\tne@ma\tLEXID=pron,STEM=nema'
+allnom.txt UNUSED: b'?\t112277\tneyArTakatA\tneyA@r~Taka-tA\tf'
+allnom.txt UNUSED: b'?\t112277.1\tneyArTakatva\tneyA@r~Taka-tva\tn'
+allnom.txt UNUSED: b'2A\t113516\tpaYjara\tpaYjara\tm'
+allnom.txt UNUSED: b'?\t113571\tpaYcakroSI\tpaYca-kro~SI\tf'
+allnom.txt UNUSED: b'?\t113847\tpaYcarAtra\tpaYca-rAtra\tm:f:n'
+allnom.txt UNUSED: b'?\t113848\tpaYcarAtra\tpaYca-rAtra\tm'
+allnom.txt UNUSED: b'?\t113851\tpaYcarAtraka\tpaYca-rA~traka\tm'
+allnom.txt UNUSED: b'?\t113853\tpaYcarAtraka\tpaYca-rA~traka\tm'
+allnom.txt UNUSED: b'3A\t113887\tpaYcavarga\tpaYca-varga\tf#I'
+allnom.txt UNUSED: b'2A\t114131\tpaYcaka\tpaYcaka\tn'
+allnom.txt UNUSED: b'?\t114253.2\tpaYjI\tpaYjI\tf'
+allnom.txt UNUSED: b'?\t114253.3\tpaYjI\tpaYjI\tf'
+allnom.txt UNUSED: b'2A\t114315\tpawala\tpawala\tf#A'
+allnom.txt UNUSED: b'1A\t114438\tpawwa\tpawwa\tf#A'
+allnom.txt UNUSED: b'?\t114509\tpawwikAvAyaka\tpawwikA-vAyaka\tm'
+allnom.txt UNUSED: b'3A\t114768\tpatadgraha\tpatad-graha\tn'
+allnom.txt UNUSED: b'3A\t114969\tpattrorRa\tpattro@rRa\tf#RA'
+allnom.txt UNUSED: b'2A\t115225\tpada\tpada\tm'
+allnom.txt UNUSED: b'?\t115308.1\tpadavAmIka\tpada-vAmIka\tm'
+allnom.txt UNUSED: b'?\t115906.1\tpayaHvikAra\tpayaH-vikAra\tm'
+allnom.txt UNUSED: b'?\t115908.1\tpayogarBa\tpa~yo-garBa\tm'
+allnom.txt UNUSED: b'3A\t115965\tpayoDara\tpayo-Dara\tf#A'
+allnom.txt UNUSED: b'3A\t116356\tparAyaRa\tparA@yaRa\tf#A'
+allnom.txt UNUSED: b'1A\t117308\tpariGa\tpari-Ga\tn'
+allnom.txt UNUSED: b'3A\t117760.1\tpariDAna\tpari-DAna\tf#A'
+allnom.txt UNUSED: b'3A\t117760.2\tpariDAnA\tpari-DAnA\tf'
+allnom.txt UNUSED: b'?\t118585.01\tparivezabanDin\tpariveza-banDin\tm:f:n'
+allnom.txt UNUSED: b'3A\t118603\tparivAra\tpari-vAra\tf#A'
+allnom.txt UNUSED: b'3A\t118615.3\tparIvfta\tparI-vfta\tm:f:n'
+allnom.txt UNUSED: b'?\t118898.1\tparizkaRRa\tpari-zkaRRa\tm'
+allnom.txt UNUSED: b'?\t118899.1\tpariskanna\tpari-skanna\tm'
+allnom.txt UNUSED: b'?\t118932.5\tparisyanda\tpari-syanda\tm'
+allnom.txt UNUSED: b'?\t118932.6\tparisyanda\tpari-syanda\tm'
+allnom.txt UNUSED: b'?\t118932.7\tparisyanda\tpari-syanda\tm'
+allnom.txt UNUSED: b'?\t118932.8\tparisyanda\tpari-syanda\tm'
+allnom.txt UNUSED: b'?\t119376.2\tparuHSraMsa\tparuH-SraMsa\tm'
+allnom.txt UNUSED: b'2A\t119473\tparRa\tparRa\tf#A:f#I'
+allnom.txt UNUSED: b'1A\t119653\tparyanta\tpary-anta\tf#A'
+allnom.txt UNUSED: b'3A\t119899\tparyupAsana\tpary~upA@sana\tf#A'
+allnom.txt UNUSED: b'?\t120511.1\tpavIravat\tpavIra-vat\tm:f:n'
+allnom.txt UNUSED: b'?\t120661.1\tpaSusaMKya\tpaSu-saMKya\tm:f:n'
+allnom.txt UNUSED: b'?\t120876\tpAnagozWI\tpAna-gozWI\tf'
+allnom.txt UNUSED: b'?\t120940.1\tpAtracaya\tpAtra-caya\tm'
+allnom.txt UNUSED: b'?\t120940.2\tpAtracayana\tpAtra-cayana\tn'
+allnom.txt UNUSED: b'?\t120940.3\tpAtraprokza\tpAtra-pro@kza\tm'
+allnom.txt UNUSED: b'?\t121892\tpAdacatvara\tpAda-catvara\tm'
+allnom.txt UNUSED: b'?\t121959.1\tpAdaPalA\tpAda-PalA\tf'
+allnom.txt UNUSED: b'?\t122647.1\tpArAvata\tpArAvata\tm'
+allnom.txt UNUSED: b'?\t122686\tpArikzita\tpAri-kzita\tm'
+allnom.txt UNUSED: b'?\t123127\tpArzRivah\tpArzRi-vah\tm'
+allnom.txt UNUSED: b'?\t123128\tpArzRivAha\tpArzRi-vAha\tm'
+allnom.txt UNUSED: b'2A\t123138\tpAla\tpAla\tn'
+allnom.txt UNUSED: b'?\t123397.1\tpAScAtya\tpAScAtya\tm:f#A:n'
+allnom.txt UNUSED: b'2A\t123511\tpicCa\tpicCa\tm'
+allnom.txt UNUSED: b'?\t124093\tpitfyARa\tpitf-yARa\tm'
+allnom.txt UNUSED: b'?\t124095\tpitfyARa\tpitf-yARa\tn'
+allnom.txt UNUSED: b'?\t124096\tpitfyAna\tpitf-yAna\tm:f:n'
+allnom.txt UNUSED: b'?\t124098\tpitfyAna\tpitf-yAna\tn'
+allnom.txt UNUSED: b'3A\t124153\tpitAputra\tpitA-putra\tm'
+allnom.txt UNUSED: b'?\t124331\tpipIlikamaDyA\tpipIlika-maDyA\tf'
+allnom.txt UNUSED: b'?\t124332\tpipIlikamaDyama\tpipIlika-maDyama\tm:f#A:n'
+allnom.txt UNUSED: b'?\t124333\tpipIlikamaDyamA\tpipIlika-maDyamA\tf'
+allnom.txt UNUSED: b'?\t124405.1\tpiroja\tpiroja\tm'
+allnom.txt UNUSED: b'?\t124412\tpiluka\tpi~luka\tm'
+allnom.txt UNUSED: b'2A\t125194\tpuwa\tpuwa\tf#I'
+allnom.txt UNUSED: b'1A\t125263\tpuRqarIka\tpuRqarIka\tm'
+allnom.txt UNUSED: b'?\t126080\tpuroDa\tpuro-Da\tm'
+allnom.txt UNUSED: b'?\t126081\tpuroDas\tpuro-Das\tm'
+allnom.txt UNUSED: b'1A\t126269\tpurIza\tpurIza\tf#I'
+allnom.txt UNUSED: b'?\t126381\tpurumeDas\tpuru-me~Das\tm:f:n'
+allnom.txt UNUSED: b'2A\t126655\tpulaka\tpulaka\tf#A:n'
+allnom.txt UNUSED: b'2A\t126768\tpuzkara\tpuzkara\tf#A'
+allnom.txt UNUSED: b'1A\t127356\tpUga\tpUga\tn'
+allnom.txt UNUSED: b'?\t128347\tpftanAzAh\tpftanA-zAh\tm'
+allnom.txt UNUSED: b'?\t128347.1\tpftanAzah\tpftanA-zah\tm'
+allnom.txt UNUSED: b'?\t128870.1\tpfzWavah\tpfzWa-vah\tm:f:n'
+allnom.txt UNUSED: b'?\t128978.1\tperoja\tperoja\tm'
+allnom.txt UNUSED: b'?\t129619.1\tpOrRamAsyaDikaraRa\tpOrRa-mAsy-aDikaraRa\tn'
+allnom.txt UNUSED: b'?\t129938\tprakopaRa\tpra~kopaRa\tn'
+allnom.txt UNUSED: b'?\t129940\tprakopana\tpra~kopana\tm:f#I:n'
+allnom.txt UNUSED: b'?\t129941\tprakopana\tpra~kopana\tn'
+allnom.txt UNUSED: b'2A\t129989\tprakAra\tpra-kAra\tm:f:n'
+allnom.txt UNUSED: b'1A\t130204\tprakozWa\tpra-kozWa\tn'
+allnom.txt UNUSED: b'?\t131403\tpratikaRWikayA\tprati-kaR~WikayA\tind'
+allnom.txt UNUSED: b'?\t131617\tpratipUruza\tprati-pUr~uza\tm'
+allnom.txt UNUSED: b'?\t131634\tpratipratIkam\tprati-pratI~kam\tind'
+allnom.txt UNUSED: b'?\t131787.2\tpratilomam\tprati-lomam\tind'
+allnom.txt UNUSED: b'2A\t133534\tpratihAra\tprati-hAra\tf#I'
+allnom.txt UNUSED: b'3A\t133617\tpratItya\tpratI@tya\tm:f:n'
+allnom.txt UNUSED: b'3A\t133773\tpratAraRa\tpra~tAraRa\tf#A'
+allnom.txt UNUSED: b'?\t133961.1\tpratyagapavarga\tpratyag-apavarga\tm:f:n'
+allnom.txt UNUSED: b'?\t134516.1\tpraTamam\tpraTamam\tind'
+allnom.txt UNUSED: b'?\t134530\tpraTamajA\tpraTama-jA\tm:f:n'
+allnom.txt UNUSED: b'3A\t134656\tpradAtf\tpra~dAtf\tf#trI'
+allnom.txt UNUSED: b'2A\t134707\tpradeSa\tpra-deSa\tn'
+allnom.txt UNUSED: b'2A\t134891\tpraDAna\tpraDAna\tf#A'
+allnom.txt UNUSED: b'2A\t134896\tpraDAna\tpraDAna\tm'
+allnom.txt UNUSED: b'2A\t134897\tpraDAna\tpraDAna\tm'
+allnom.txt UNUSED: b'?\t134906\tpraDAnakArya\tpraDAna-kArya\tn'
+allnom.txt UNUSED: b'3A\t135319\tprabADana\tpra~bADana\tf#A'
+allnom.txt UNUSED: b'2A\t135805\tpramARa\tpramARa\tm:f'
+allnom.txt UNUSED: b'?\t135933\tpramayA\tpra~mayA\tf'
+allnom.txt UNUSED: b'1A\t135970\tpramuKa\tpra-muKa\tf#A'
+allnom.txt UNUSED: b'2A\t136016\tpramoda\tpra-moda\tn'
+allnom.txt UNUSED: b'3A\t136516\tpralApa\tpra~lApa\tn'
+allnom.txt UNUSED: b'?\t136627\tpralInatva\tpralIna-tva\tn'
+allnom.txt UNUSED: b'?\t137080.1\tpravizwadIkza\tpra-vizwadIkza\tm:f:n'
+allnom.txt UNUSED: b'3A\t137178\tpravAraRa\tpra~vAraRa\tf#A'
+allnom.txt UNUSED: b'2A\t137184\tpravara\tpra-vara\tf#I'
+allnom.txt UNUSED: b'3A\t137281\tpravftta\tpra~vftta\tn'
+allnom.txt UNUSED: b'2A\t138038\tprasava\tpra-sava\tn'
+allnom.txt UNUSED: b'?\t138239.2\tprastIma\tpra-stIma\tm:f:n'
+allnom.txt UNUSED: b'3A\t138639\tpraharaRa\tpra~haraRa\tf#A'
+allnom.txt UNUSED: b'?\t138668\tprahAya\tpra~hAya\tm:f:n'
+allnom.txt UNUSED: b'?\t139631\tprARarakzA\tprA@Ra-ra~kzA\tf'
+allnom.txt UNUSED: b'?\t139632\tprARarakzArTam\tprA@Ra-ra~kzA@rTam\tind'
+allnom.txt UNUSED: b'1A\t140126\tprAya\tprA@ya\tf#A'
+allnom.txt UNUSED: b'3A\t141071\tpreraRa\tpre@raRa\tf#A'
+allnom.txt UNUSED: b'?\t141579.1\tplok\tplok\tind'
+allnom.txt UNUSED: b'2A\t141625\tPaRa\tPaRa\tf#A'
+allnom.txt UNUSED: b'2A\t141626\tPaRa\tPaRa\tf#A'
+allnom.txt UNUSED: b'?\t142212.1\tPUt\tPUt\tind'
+allnom.txt UNUSED: b'2A\t142260\tPenaka\tPenaka\tf#A'
+allnom.txt UNUSED: b'2A\t142261\tPenaka\tPenaka\tf#ikA'
+allnom.txt UNUSED: b'?\t142284\tPela\tPela\tn'
+allnom.txt UNUSED: b'?\t142552\tbadDanisyanda\tbadDa-nisyanda\tm:f:n'
+allnom.txt UNUSED: b'3A\t142613.1\tbadDASaNka\tbadDA@SaNka\tm:f:n'
+allnom.txt UNUSED: b'2A\t143069\tbala\tbala\tf#A'
+allnom.txt UNUSED: b'?\t143333.7\tvalAhaka\tvalAhaka\tm:f#A'
+allnom.txt UNUSED: b'?\t143879.2\tbahuvEstika\tbahu-vEstika\tm:f:n'
+allnom.txt UNUSED: b'?\t143918.1\tbahusaMsTita\tbahu-saMsTita\tm:f:n'
+allnom.txt UNUSED: b'?\t144091.2\tbahirvESravaRa\tbahir-vESravaRa\tm'
+allnom.txt UNUSED: b'?\t144102.1\tbahirmAlA\tbahir-mAlA\tf'
+allnom.txt UNUSED: b'?\t144241.1\tbA|a\tbA|a\tm:f:n'
+allnom.txt UNUSED: b'?\t144541\tbAlacaritva\tbAla-cari~tva\tn'
+allnom.txt UNUSED: b'?\t144784\tbAlhika\tbAlhika\tm:f:n'
+allnom.txt UNUSED: b'?\t144785\tbAlhika\tbAlhika\tn'
+allnom.txt UNUSED: b'?\t144787\tbAhlika\tbAhlika\tm'
+allnom.txt UNUSED: b'?\t144791\tbAhlika\tbAhlika\tm:f:n'
+allnom.txt UNUSED: b'?\t144792\tbAhlika\tbAhlika\tn'
+allnom.txt UNUSED: b'?\t144802\tbAlhIkI\tbAlhIkI\tf'
+allnom.txt UNUSED: b'?\t144803\tbAlhIka\tbAlhIka\tm:f#I:n'
+allnom.txt UNUSED: b'?\t144804\tbAlhIka\tbAlhIka\tn'
+allnom.txt UNUSED: b'?\t144805\tbAhlIka\tbAhlIka\tm'
+allnom.txt UNUSED: b'?\t144812\tbAhlIkI\tbAhlIkI\tf'
+allnom.txt UNUSED: b'?\t144813\tbAhlIka\tbAhlIka\tm:f#I:n'
+allnom.txt UNUSED: b'?\t144814\tbAhlIka\tbAhlIka\tn'
+allnom.txt UNUSED: b'?\t144815\tvAhlIka\tvAhlIka\tm'
+allnom.txt UNUSED: b'?\t144822\tvAhlIkI\tvAhlIkI\tf'
+allnom.txt UNUSED: b'?\t144823\tvAhlIka\tvAhlIka\tm:f#I:n'
+allnom.txt UNUSED: b'?\t144824\tvAhlIka\tvAhlIka\tn'
+allnom.txt UNUSED: b'2A\t145251\tbimbaka\tbimbaka\tf#ikA'
+allnom.txt UNUSED: b'?\t145431\tbIjapUra\tbIja-pUra\tn'
+allnom.txt UNUSED: b'?\t145431.1\tbIjapUraka\tbIja-pUraka\tn'
+allnom.txt UNUSED: b'?\t145432\tbIjapUrarasa\tbIja-pU~ra-rasa\tn'
+allnom.txt UNUSED: b'?\t145871.1\tboDAyanIyagfhyamAlA\tboDAyanIya-gfhya-mAlA\tf'
+allnom.txt UNUSED: b'?\t146246.1\tbfhadAraRya\tbfhad-AraRya\tn'
+allnom.txt UNUSED: b'?\t146247.41\tbfhadAraRyakopanizad\tbfhad-AraRyakopanizad\tf'
+allnom.txt UNUSED: b'1A\t146552\tbrahman\tbrahman\tm'
+allnom.txt UNUSED: b'?\t147047\tbrahmavEvartaka\tbrahma-vEvar~taka\tn'
+allnom.txt UNUSED: b'?\t147097\tbrahmasAman\tbrahma-sAman\tn'
+allnom.txt UNUSED: b'?\t147398.1\tbrAhmaRasamBAza\tbrAhmaRa-samBAza\tm:f:n'
+allnom.txt UNUSED: b'3A\t147432.1\tbrAhmaRicelI\tbrAhmaRicelI\tf'
+allnom.txt UNUSED: b'?\t147547.1\tBakzacCandas\tBakza-cCandas\tn'
+allnom.txt UNUSED: b'?\t147557.1\tBakzavikAra\tBakza-vikAra\tm'
+allnom.txt UNUSED: b'2A\t147758\tBaga\tBaga\tf#A'
+allnom.txt UNUSED: b'2A\t147759\tBaga\tBaga\tn'
+allnom.txt UNUSED: b'2A\t147760\tBaga\tBaga\tf#A:n'
+allnom.txt UNUSED: b'?\t148024.1\tBaNgyA\tBaNgyA\tind'
+allnom.txt UNUSED: b'?\t148025\tBaNgI\tBaNgI\tf'
+allnom.txt UNUSED: b'?\t148038.1\tBaNgyA\tBaNgyA\tind'
+allnom.txt UNUSED: b'?\t148247.1\tBatila\tBatila\tm'
+allnom.txt UNUSED: b'3A\t148505\tBadrASva\tBadrA@Sva\tn'
+allnom.txt UNUSED: b'2A\t148804\tBartf\tBartf\tf#trI'
+allnom.txt UNUSED: b'1A\t149546\tBAga\tBAga\tn'
+allnom.txt UNUSED: b'?\t149655\tBAgineyI\tBAgineyI\tf'
+allnom.txt UNUSED: b'?\t149656\tBAgineyaka\tBAgine~yaka\tm'
+allnom.txt UNUSED: b'?\t150902.1\tBidaTa\tBidaTa\tm'
+allnom.txt UNUSED: b'?\t151610\tBUjambU\tBU-jam~bU\tf'
+allnom.txt UNUSED: b'?\t152159\tBUmijambukA\tBUmi-jam~bukA\tf'
+allnom.txt UNUSED: b'?\t152161\tBUmijambU\tBUmi-jam~bU\tf'
+allnom.txt UNUSED: b'?\t152283\tBUmyAmalI\tBUmy-AmalI\tf'
+allnom.txt UNUSED: b'?\t152706\tBfNgiriwi\tBfNgiri~wi\tm'
+allnom.txt UNUSED: b'?\t152707\tBfNgirIwi\tBfN~girIwi\tm'
+allnom.txt UNUSED: b'?\t152708\tBfNgIriwi\tBfN~gIriwi\tm'
+allnom.txt UNUSED: b'?\t152709\tBfNgeriwi\tBfN~geriwi\tm'
+allnom.txt UNUSED: b'?\t152962.2\tBEkzAhAra\tBE~kzA@hAra\tm:f:n'
+allnom.txt UNUSED: b'?\t153811\tBfkuwi\tBf-kuwi\tm'
+allnom.txt UNUSED: b'?\t153811.1\tBfkuwiDara\tBf-ku~wi-Dara\tm:f:n'
+allnom.txt UNUSED: b'?\t153812\tBfkuwI\tBf-kuwI\tf'
+allnom.txt UNUSED: b'?\t153814\tBfkuwI\tBf-kuwI\tf'
+allnom.txt UNUSED: b'?\t153829\tBrukuwi\tBru-kuwi\tm'
+allnom.txt UNUSED: b'?\t153830\tBrukuwI\tBru-kuwI\tf'
+allnom.txt UNUSED: b'?\t153833\tBrukuwImuKa\tBru-ku~wI-muKa\tm'
+allnom.txt UNUSED: b'1A\t153874.1\tma\tma\tLEXID=pron,STEM=asmad'
+allnom.txt UNUSED: b'1A\t153874.2\tma\tma\tLEXID=pron,STEM=asmad'
+allnom.txt UNUSED: b'1A\t153874.3\tma\tma\tLEXID=pron,STEM=asmad'
+allnom.txt UNUSED: b'1A\t154095\tmaGa\tmaGa\tf#A'
+allnom.txt UNUSED: b'2A\t154981\tmaRqalin\tmaRqalin\tm'
+allnom.txt UNUSED: b'2A\t155335\tmadA\tmadA\tf'
+allnom.txt UNUSED: b'?\t156115.1\tmaDusaMSlizwa\tmaDu-saMSlizwa\tm:f:n'
+allnom.txt UNUSED: b'?\t156687\tmatipUrvam\tmati-pUr~vam\tind'
+allnom.txt UNUSED: b'?\t156687.1\tmatipUrve\tmati-pUr~ve\tind'
+allnom.txt UNUSED: b'?\t156688\tmatipUrvaka\tmati-pUr~vaka\tm:f:n'
+allnom.txt UNUSED: b'?\t156689\tmatipUrvakam\tmati-pUr~vakam\tind'
+allnom.txt UNUSED: b'?\t157211\tmanotA\tmanotA\tf'
+allnom.txt UNUSED: b'?\t157212\tmanotA\tmanotA\tf'
+allnom.txt UNUSED: b'?\t157870\tmandArasaptamIvrata\tmandAra-saptamI-vrata\tn'
+allnom.txt UNUSED: b'1A\t158028\tmayUKa\tmayUKa\tf#A:n'
+allnom.txt UNUSED: b'1A\t158192\tmarIci\tmarIci\tf#cI'
+allnom.txt UNUSED: b'?\t158220\tmarIcopapurARa\tmarIco@papurARa\tn'
+allnom.txt UNUSED: b'?\t158336\tmarutsUnu\tmarut-sUnu\tm'
+allnom.txt UNUSED: b'2A\t158439\tmarkawaka\tmarkawaka\tf#ikA'
+allnom.txt UNUSED: b'?\t158700\tmalavisarjana\tmala-visarjana\tn'
+allnom.txt UNUSED: b'1A\t158877\tmalla\tmalla\tf#I'
+allnom.txt UNUSED: b'3A\t159845.1\tmahAnasa\tmahA@~nasa\tm'
+allnom.txt UNUSED: b'?\t160055\tmahApuruzavidyAyAMvizRurahasyekzetrakARqejagannATamAhAtmya\tmahA-puruza-vidyAyAM vizRu-rahasye kzetra-kARqe jagan-nATa-mAhAtmya\tn'
+allnom.txt UNUSED: b'?\t160093.1\tmahApraBa\tmahA-praBa\tm'
+allnom.txt UNUSED: b'?\t160206\tmahAbrahman\tmahA-brah~man\tm'
+allnom.txt UNUSED: b'?\t160544.1\tmahAratnahetu\tmahA-ratna-hetu\tm'
+allnom.txt UNUSED: b'?\t160608\tmahArAtrI\tmahA-rA~trI\tf'
+allnom.txt UNUSED: b'?\t162392\tmAtulaputraka\tmAtula-pu~traka\tm'
+allnom.txt UNUSED: b'1A\t162722\tmAna\tmAna\tn'
+allnom.txt UNUSED: b'?\t162868.1\tmAnABaraRa\tmAnA@BaraRa\tm'
+allnom.txt UNUSED: b'2A\t163365\tmArga\tmArga\tf#A:n'
+allnom.txt UNUSED: b'?\t163436\tmArgAyAta\tmArgA@yAta\tm:f:n'
+allnom.txt UNUSED: b'?\t163436.1\tmArgAyAta\tmArgA@yAta\tm'
+allnom.txt UNUSED: b'?\t163987\tmAhAjanIna\tmAhA-janIna\tm:f:n'
+allnom.txt UNUSED: b'?\t163998\tmAhAnAmika\tmAhA-nAmika\tm'
+allnom.txt UNUSED: b'?\t163999\tmAhAnAmnika\tmAhA-nAmnika\tm:f:n'
+allnom.txt UNUSED: b'?\t164000\tmAhAnAmnika\tmAhA-nAmnika\tm'
+allnom.txt UNUSED: b'?\t164192\tmitradvezin\tmitra-dvezin\tm:f:n'
+allnom.txt UNUSED: b'?\t164192.1\tmitradvezin\tmitra-dvezin\tm'
+allnom.txt UNUSED: b'?\t164484.3\tmiSI\tmiSI\tf'
+allnom.txt UNUSED: b'?\t164585\tmIQa\tmIQa\tn'
+allnom.txt UNUSED: b'?\t164586.1\tmI|a\tmI|a\tn'
+allnom.txt UNUSED: b'1A\t164838\tmuKa\tmuKa\tm:f:n:ind#am'
+allnom.txt UNUSED: b'1A\t164843\tmuKa\tmuKa\tm:f:n'
+allnom.txt UNUSED: b'?\t165202.3\tmuktAvalikiraRa\tmuktA@~vali-kiraRa\tm'
+allnom.txt UNUSED: b'?\t165202.31\tmuktAvaliwIkA\tmuktA@~vali-wIkA\tf'
+allnom.txt UNUSED: b'?\t165202.32\tmuktAvalidIpikA\tmuktA@~vali-dIpikA\tf'
+allnom.txt UNUSED: b'?\t165202.33\tmuktAvalipadDati\tmuktA@~vali-padDati\tf'
+allnom.txt UNUSED: b'?\t165202.34\tmuktAvaliprakASa\tmuktA@~vali-prakASa\tm'
+allnom.txt UNUSED: b'?\t165202.35\tmuktAvalipraBA\tmuktA@~vali-praBA\tf'
+allnom.txt UNUSED: b'?\t165202.4\tmuktAvalImaya\tmuktA@~valI-maya\tm:f#I:n'
+allnom.txt UNUSED: b'?\t165202.5\tmuktAvalivyAKyA\tmuktA@~vali-vyA@KyA\tf'
+allnom.txt UNUSED: b'?\t165202.51\tmuktAvalivyAptivAdadipikA\tmuktA@~vali-vyApti-vAda-dipikA\tf'
+allnom.txt UNUSED: b'?\t165203\tmuktAvalI\tmuktA@~va~lI\tf'
+allnom.txt UNUSED: b'1A\t165847\tmurmura\tmurmura\tm:f:n'
+allnom.txt UNUSED: b'2A\t167492\tmeKalA\tmeKalA\tf#A'
+allnom.txt UNUSED: b'?\t167537\tmeGagarjanA\tmeGa-garja~nA\tf'
+allnom.txt UNUSED: b'?\t167755.01\tmeWi\tmeWi\tf'
+allnom.txt UNUSED: b'?\t167755.11\tmeWI\tmeWI\tf'
+allnom.txt UNUSED: b'1A\t167784\tmeTi\tmeTi\tf#meTI'
+allnom.txt UNUSED: b'2A\t167791.2\tmeTI\tmeTI\tf'
+allnom.txt UNUSED: b'1A\t167958.1\tmeDi\tmeDi\tf'
+allnom.txt UNUSED: b'2A\t167959.1\tmeDI\tmeDI\tf'
+allnom.txt UNUSED: b'2A\t168048\tmelA\tmelA\tm#mela'
+allnom.txt UNUSED: b'1A\t168560\tmoza\tmoza\tf#A'
+allnom.txt UNUSED: b'?\t169702.1\tyaTAgIta\tyaTA-gIta\tm:f:n'
+allnom.txt UNUSED: b'?\t169750\tyaTAdiSam\tyaTA-diSam\tind'
+allnom.txt UNUSED: b'?\t169853.1\tyaTAbAlam\tyaTA-bAlam\tind'
+allnom.txt UNUSED: b'?\t169898.2\tyaTAyogam\tyaTA-yogam\tind'
+allnom.txt UNUSED: b'?\t169899.2\tyaTAyogenam\tyaTA-yo~genam\tind'
+allnom.txt UNUSED: b'?\t169954.2\tyaTAviBavamAnena\tyaTA-viBava-mAnena\tind'
+allnom.txt UNUSED: b'?\t169954.3\tyaTAviBavavistaram\tyaTA-viBava-vistaram\tind'
+allnom.txt UNUSED: b'?\t169954.4\tyaTAviBavavistarEs\tyaTA-viBava-vistarEs\tind'
+allnom.txt UNUSED: b'?\t169954.5\tyaTAviBavavistAram\tyaTA-viBava-vistAram\tind'
+allnom.txt UNUSED: b'?\t169954.6\tyaTAviBavasamBavAt\tyaTA-viBava-samBavAt\tind'
+allnom.txt UNUSED: b'?\t169998.1\tyaTAsaMvAdam\tyaTA-saMvAdam\tind'
+allnom.txt UNUSED: b'2A\t170295\tyantf\tyantf\tf#yantrI'
+allnom.txt UNUSED: b'?\t170405.2\tyamakowipurI\tyama-kowi-purI\tf'
+allnom.txt UNUSED: b'?\t170415\tyamajAta\tyama-jAta\tm:f:n'
+allnom.txt UNUSED: b'?\t170415.1\tyamajAta\tyama-jAta\tm'
+allnom.txt UNUSED: b'?\t170416\tyamajAtaka\tyama-jA~taka\tm:f:n'
+allnom.txt UNUSED: b'?\t170416.1\tyamajAtaka\tyama-jA~taka\tm'
+allnom.txt UNUSED: b'?\t170568\tyamalArjunaka\tyamalA@rju~naka\tm'
+allnom.txt UNUSED: b'?\t170569\tyamalArjunakaBaYjana\tyamalA@rju~naka-BaYjana\tm'
+allnom.txt UNUSED: b'?\t170569.1\tyamalArjunakahan\tyamalA@rju~naka-han\tm'
+allnom.txt UNUSED: b'?\t170882.1\tyaSoDarman\tyaSo-Darman\tm'
+allnom.txt UNUSED: b'?\t170882.2\tyaSoDavala\tyaSo-Davala\tm'
+allnom.txt UNUSED: b'?\t170882.3\tyaSoviSAla\tyaSo-viSAla\tm:f:n'
+allnom.txt UNUSED: b'?\t171034.3\tyAtayAmatva\tyAta-yA~ma-tva\tn'
+allnom.txt UNUSED: b'2A\t171839\tyuga\tyuga\tf#A'
+allnom.txt UNUSED: b'2A\t172747\tyojana\tyojana\tm:f#A'
+allnom.txt UNUSED: b'2A\t172953\tyODeya\tyODeya\tf#I'
+allnom.txt UNUSED: b'2A\t173268\tracana\tracana\tf#A'
+allnom.txt UNUSED: b'2A\t173862\traja\traja\tn'
+allnom.txt UNUSED: b'?\t173883.1\trajoviSAla\trajo-viSAla\tm:f:n'
+allnom.txt UNUSED: b'2A\t173991\trajasa\trajasa\tf#I'
+allnom.txt UNUSED: b'?\t174209.1\traRaMgaha\traRaM-gaha\tm'
+allnom.txt UNUSED: b'?\t174360.1\tratnamaYjarI\tratna-maYjarI\tf'
+allnom.txt UNUSED: b'3A\t174438\tratnAkara\tratnA@kara\tn'
+allnom.txt UNUSED: b'?\t174724\traTezWA\traTe-zWA\tm:f:n'
+allnom.txt UNUSED: b'?\t174947\tratanArIca\trata-nArIca\tm'
+allnom.txt UNUSED: b'?\t175572\trasajYatva\trasa-jYa-tva\tn'
+allnom.txt UNUSED: b'?\t176050.1\trAka\trAka\tm'
+allnom.txt UNUSED: b'3A\t176316\trAjagfha\trAja-gfha\tf#I'
+allnom.txt UNUSED: b'?\t176557\trAjayakzman\trAja-yakzman\tm'
+allnom.txt UNUSED: b'?\t176558\trAjayakzmannAman\trAja-yakzmannAman\tm'
+allnom.txt UNUSED: b'?\t176621.1\trAjavarman\trAja-varman\tm'
+allnom.txt UNUSED: b'3A\t177055\trAtricara\trAtri-cara\tf#I'
+allnom.txt UNUSED: b'3A\t177575\trAmAnuja\trAmA@nuja\tn'
+allnom.txt UNUSED: b'3A\t177679.1\trAmAyaRasaMkzepa\trAmA@yaRa-saM-kzepa\tm'
+allnom.txt UNUSED: b'?\t178463\trugRatva\trugRa-tva\tn'
+allnom.txt UNUSED: b'?\t179469.1\trePalakAropAnta\trePa-lakAro@pA@nta\tm:f:n'
+allnom.txt UNUSED: b'?\t179919\tromarAjI\troma-rAjI\tf'
+allnom.txt UNUSED: b'?\t180320\tlakuca\tlakuca\tm'
+allnom.txt UNUSED: b'?\t180320.1\tlakuca\tlakuca\tn'
+allnom.txt UNUSED: b'3A\t180982.1\tlaGuSivapurARa\tlaGu-Siva-purARa\tn'
+allnom.txt UNUSED: b'2A\t181130\tlaNGana\tlaNGana\tf#A'
+allnom.txt UNUSED: b'?\t181270\tlatAkastUrI\tlatA-kastU~rI\tf'
+allnom.txt UNUSED: b'?\t181538\tlambOzWa\tlam~bO@zWa\tm:f:n'
+allnom.txt UNUSED: b'?\t181538.1\tlambOzWa\tlam~bO@zWa\tm'
+allnom.txt UNUSED: b'1A\t181795\tlalAma\tlalAma\tf#A'
+allnom.txt UNUSED: b'?\t183361\tlokaBAvin\tloka-BA~vin\tm:f:n'
+allnom.txt UNUSED: b'?\t184571.1\tvaNka\tvaNka\tm:f:n'
+allnom.txt UNUSED: b'?\t184708\tvacaRqI\tvacaR~qI\tf'
+allnom.txt UNUSED: b'?\t184959\tvajraprastAvinI\tvajra-prastAvinI\tf'
+allnom.txt UNUSED: b'?\t184960\tvajraprastAvinImantra\tvajra-prastAvinI-mantra\tm'
+allnom.txt UNUSED: b'?\t185030.1\tvajrasaMsparSa\tvajra-saMsparSa\tm:f:n'
+allnom.txt UNUSED: b'?\t185064\tvajrAkfti\tvajrA@kfti\tm:f:n'
+allnom.txt UNUSED: b'2A\t185184\tvawa\tvawa\tf#I:n'
+allnom.txt UNUSED: b'2A\t185490\tvatsara\tvatsara\tf#I:n'
+allnom.txt UNUSED: b'?\t185852.1\tvanapratizWa\tvana-pratizWa\tm:f:n'
+allnom.txt UNUSED: b'?\t186288.1\tvapatra\tvapatra\tm'
+allnom.txt UNUSED: b"?\t186538\tvayotIta\tvayo-'tI@ta\tm:f#A:n"
+allnom.txt UNUSED: b'2A\t186625\tvarAwaka\tvarAwaka\tf#A'
+allnom.txt UNUSED: b'2A\t186750\tvarUTa\tvarUTa\tm'
+allnom.txt UNUSED: b'?\t186894\tvarayuvatI\tvara-yuva~tI\tf'
+allnom.txt UNUSED: b'1A\t187198.05\tvarga\tvarga\tf#A'
+allnom.txt UNUSED: b'?\t187307.1\tvarRasaMvarga\tvarRa-saMvarga\tm'
+allnom.txt UNUSED: b'?\t187307.2\tvarRAnupUrveRa\tvar~RA@nupUrveRa\tind'
+allnom.txt UNUSED: b'?\t187482\tvarRanA\tvarRa~nA\tf'
+allnom.txt UNUSED: b'?\t187898.1\tvarzapavitra\tvarza-pavitra\tm:f:n'
+allnom.txt UNUSED: b'?\t188332\tvallarI\tvallarI\tf'
+allnom.txt UNUSED: b'?\t188954\tvasuhawwaka\tvasu-hawwaka\tm'
+allnom.txt UNUSED: b'?\t188993\tvasvOkasArA\tvasv-OkasArA\tf'
+allnom.txt UNUSED: b'?\t189226.1\tvastI\tvastI\tf'
+allnom.txt UNUSED: b'?\t189386\tvahnilohaka\tvahni-lohaka\tn'
+allnom.txt UNUSED: b'?\t189533.1\tvAtayAna\tvAta-yAna\tn'
+allnom.txt UNUSED: b'?\t189653.1\tvAtezu\tvA~te@zu\tm:f:n'
+allnom.txt UNUSED: b'?\t189654\tvAteSvaratIrTa\tvAte@Svara-tIrTa\tn'
+allnom.txt UNUSED: b'?\t190146.1\tvAcaMniyama\tvAcaM-niyama\tm:f:n'
+allnom.txt UNUSED: b'?\t190327.2\tvAjaprasavIyahoma\tvAja-prasavIya-homa\tm'
+allnom.txt UNUSED: b'?\t190328.1\tvAjaprasavya\tvAja-prasa~vya\tn'
+allnom.txt UNUSED: b'3A\t190503\tvAwaDAna\tvAwa-DAna\tn'
+allnom.txt UNUSED: b'1A\t191590.25\tvAra\tvAra\tm'
+allnom.txt UNUSED: b'?\t191775.1\tvArI\tvArI\tf'
+allnom.txt UNUSED: b'2A\t192287\tvAsa\tvAsa\tf#A'
+allnom.txt UNUSED: b'?\t193185\tvinAsikA\tvi-nAsikA\tf'
+allnom.txt UNUSED: b'?\t193186\tvinAsika\tvi-nAsika\tm:f:n'
+allnom.txt UNUSED: b'?\t193187\tvinAsikA\tvi-nAsikA\tf'
+allnom.txt UNUSED: b'?\t193398.1\tvimfgvan\tvi-mfgvan\tm:f#arI:n'
+allnom.txt UNUSED: b'?\t193503.1\tvivatsA\tvivatsA\tf'
+allnom.txt UNUSED: b'?\t193656.1\tvizwAva\tvi-zwAva\tm'
+allnom.txt UNUSED: b'?\t193660.2\tvisaMzWulagamana\tvi-saMzWula-gamana\tm:f:n'
+allnom.txt UNUSED: b'2A\t193997\tvikfta\tvi-kfta\tm'
+allnom.txt UNUSED: b'2A\t194546\tvigraha\tvi-graha\tn'
+allnom.txt UNUSED: b'2A\t194616\tviGna\tvi-Gna\tn'
+allnom.txt UNUSED: b'?\t196118.1\tvidevam\tvi-devam\tind'
+allnom.txt UNUSED: b'?\t197371.1\tvinDyavAsin\tvinDya-vAsin\tm'
+allnom.txt UNUSED: b'?\t197388\tvinDyAvalI\tvinDyA@valI\tf'
+allnom.txt UNUSED: b'?\t197389\tvinDyAvalIputra\tvinDyA@va~lI-putra\tm'
+allnom.txt UNUSED: b'?\t197389.1\tvinDyAvalIsuta\tvinDyA@valI-suta\tm'
+allnom.txt UNUSED: b'3A\t197563\tvipaRi\tvi~paRi\tf#I'
+allnom.txt UNUSED: b'?\t198438\tviBu\tvi-Bu\tm:f:n'
+allnom.txt UNUSED: b'3A\t199740\tvilepana\tvi~lepana\tf#A'
+allnom.txt UNUSED: b'3A\t199797\tviloqana\tvi~loqana\tf#A'
+allnom.txt UNUSED: b'?\t199980.6\tvIvaDa\tvI-vaDa\tm'
+allnom.txt UNUSED: b'?\t199982\tvivaDika\tvi-vaDika\tm'
+allnom.txt UNUSED: b'?\t199983\tvIvaDika\tvI-vaDika\tm:f#I:n'
+allnom.txt UNUSED: b'?\t199984\tvIvaDika\tvI-vaDika\tm'
+allnom.txt UNUSED: b'4A\t201724\tvizaDaranilaya\tviza-Dara-nilaya\tf#A'
+allnom.txt UNUSED: b'?\t203049.1\tvisraMsikA\tvi-sraMsikA\tf'
+allnom.txt UNUSED: b'1A\t203445\tvIci\tvIci\tm:f#I'
+allnom.txt UNUSED: b'?\t203473\tvIqu\tvIqu\tn'
+allnom.txt UNUSED: b'?\t203474\tvILu\tvILu\tm:f#qvI:n'
+allnom.txt UNUSED: b'?\t203475\tvILu\tvILu\tn'
+allnom.txt UNUSED: b'?\t203524.8\tvITI\tvITI\tf'
+allnom.txt UNUSED: b'?\t203530\tvITikA\tvITi~kA\tf'
+allnom.txt UNUSED: b'2A\t204298\tvfkzaka\tvfkzaka\tf#A'
+allnom.txt UNUSED: b'3A\t205838\tvedasaMnyAsin\tveda-saMnyA~sin\tm'
+allnom.txt UNUSED: b'?\t205838.1\tvedasaMnyAsin\tveda-saMnyAsin\tm:f:n'
+allnom.txt UNUSED: b'3A\t207522\tvErayAtanA\tvEra-yAtanA\tn#a'
+allnom.txt UNUSED: b'?\t208262\tvyalIkatva\tvy-alIka-tva\tn'
+allnom.txt UNUSED: b'?\t208281\tvyahna\tvy-ahna\tm:f:n'
+allnom.txt UNUSED: b'?\t209425.1\tvyAkulavezwana\tvy-Akula-vezwana\tm:f:n'
+allnom.txt UNUSED: b'?\t209679.1\tvyALi\tvyALi\tm'
+allnom.txt UNUSED: b'?\t209679.2\tvyAli\tvyAli\tm'
+allnom.txt UNUSED: b'?\t210304\tvyU|a\tvy-U|a\tm:f:n'
+allnom.txt UNUSED: b'?\t210304.25\tvyU|acCandas\tvy-U|a-cCandas\tm:f:n'
+allnom.txt UNUSED: b'?\t210347.1\tvyeman\tvyeman\tn'
+allnom.txt UNUSED: b'?\t211995\tSatapAd\tSata-pAd\tm:f#adI:n'
+allnom.txt UNUSED: b'?\t213443\tSayyApAlaka\tSayyA-pAlaka\tm'
+allnom.txt UNUSED: b'?\t213444\tSayyApAlatva\tSayyA-pA~la-tva\tn'
+allnom.txt UNUSED: b'?\t213584\tSarEzIkA\tSarE@zIkA\tf'
+allnom.txt UNUSED: b'?\t214317.1\tSaSaDara\tSaSa-Dara\tm'
+allnom.txt UNUSED: b'?\t214837.1\tSAkunimitra\tSAkuni-mitra\tm'
+allnom.txt UNUSED: b'?\t216006\tSAlAdvAra\tSAlA-dvAra\tn'
+allnom.txt UNUSED: b'2A\t216204\tSAlmali\tSAlmali\tf#lyA'
+allnom.txt UNUSED: b'2A\t216599\tSiKaRqaka\tSiKaRqaka\tn'
+allnom.txt UNUSED: b'?\t216850\tSiYjadzaqaNGri\tSiYjad-zaqaNGri\tm:f:n'
+allnom.txt UNUSED: b'1A\t217437\tSilpa\tSilpa\tm'
+allnom.txt UNUSED: b'1A\t217438\tSilpa\tSilpa\tm'
+allnom.txt UNUSED: b'?\t217453\tSilpakAraka\tSilpa-kA~raka\tm'
+allnom.txt UNUSED: b'?\t217454\tSilpakArikA\tSilpa-kA~rikA\tf'
+allnom.txt UNUSED: b'3A\t217908\tSivAlaya\tSivA@laya\tn'
+allnom.txt UNUSED: b'3A\t218991.1\tSukravAsara\tSukra-vAsara\tm'
+allnom.txt UNUSED: b'?\t219548\tSunDyu\tSunDyu\tm'
+allnom.txt UNUSED: b'?\t219549\tSunDyu\tSunDyu\tn'
+allnom.txt UNUSED: b'?\t219550\tSunDyU\tSunDyU\tm:f:n'
+allnom.txt UNUSED: b'?\t219552\tSunDyU\tSunDyU\tm'
+allnom.txt UNUSED: b'?\t219553\tSunDyU\tSunDyU\tn'
+allnom.txt UNUSED: b'?\t219890\tSulba\tSulba\tm'
+allnom.txt UNUSED: b'?\t219891\tSulva\tSulva\tm:f#I:n'
+allnom.txt UNUSED: b'?\t219897\tSulva\tSulva\tm'
+allnom.txt UNUSED: b'1A\t220881\tSeza\tSeza\tf#A'
+allnom.txt UNUSED: b'2A\t220983\tSEKAvata\tSEKAvata\tf#I'
+allnom.txt UNUSED: b'?\t222096.1\tSyAmasujayanta\tSyAma-sujayanta\tm'
+allnom.txt UNUSED: b'?\t222222\tSyAvadanta\tSyAva-danta\tm:f:n'
+allnom.txt UNUSED: b'?\t222222.1\tSyAvadantatA\tSyAva-danta-tA\tf'
+allnom.txt UNUSED: b'?\t222481\tSrayitavya\tSrayitavya\tm:f:n'
+allnom.txt UNUSED: b'?\t223525\tSrutAyus\tSrutA@~yus\tm'
+allnom.txt UNUSED: b'?\t223818\tSroRiPalaka\tSroRi-Palaka\tn'
+allnom.txt UNUSED: b'?\t225559.5\tzwyUma\tzwyUma\tm'
+allnom.txt UNUSED: b'2A\t226048\tsaMvadana\tsaM-vadana\tf#A'
+allnom.txt UNUSED: b'2A\t228095\tsaMkara\tsaM-kara\tn'
+allnom.txt UNUSED: b'3A\t228935.1\tsacitra\tsa-citra\tm:f:n'
+allnom.txt UNUSED: b'3A\t229289.1\tsaMjAtanidrApralaya\tsaMjAta-nidrA-pra-laya\tm:f:n'
+allnom.txt UNUSED: b'?\t230098\tsatyasavana\tsatya-savana\tm:f:n'
+allnom.txt UNUSED: b'?\t230099\tsatyasavas\tsatya-savas\tm:f:n'
+allnom.txt UNUSED: b'3A\t232484\tsaptadaSa\tsapta-daSa\tLEXID=card,STEM=saptadaSan'
+allnom.txt UNUSED: b'2A\t233861\tsamavasTA\tsam-avasTA\tf#A'
+allnom.txt UNUSED: b'3A\t234786\tsamAhvaya\tsam~Ahvaya\tn'
+allnom.txt UNUSED: b'?\t235266\tsamudranavanItaka\tsam-udra-navanI~taka\tn'
+allnom.txt UNUSED: b'1A\t235427\tsamudga\tsamudga\tf#A:n'
+allnom.txt UNUSED: b'?\t235477.1\tsamudDuta\tsam-udDuta\tm:f:n'
+allnom.txt UNUSED: b'2A\t235809\tsamara\tsam-ara\tf#A'
+allnom.txt UNUSED: b'2A\t236794\tsambADa\tsam-bADa\tf#A'
+allnom.txt UNUSED: b'?\t237403.1\tsamvartavAta\tsam-vartavAta\tm'
+allnom.txt UNUSED: b'1A\t237439\tsara\tsara\tf#I'
+allnom.txt UNUSED: b'3A\t238214.1\tsarvaguRa\tsarva-guRa\tm:f:n'
+allnom.txt UNUSED: b'?\t238303.15\tsarvajYAnottara\tsarva-jYA~no@ttara\tn'
+allnom.txt UNUSED: b'3A\t238331.1\tsarvatIrTa\tsarva-tIrTa\tn'
+allnom.txt UNUSED: b'?\t239011\tsarvAnukramaRikA\tsarvA@nukra~maRikA\tf'
+allnom.txt UNUSED: b'?\t239014\tsarvAnukramaRI\tsarvA@nukra~maRI\tf'
+allnom.txt UNUSED: b'?\t240620\tsahasrapozA\tsahasra-pozA\tf'
+allnom.txt UNUSED: b'?\t240621\tsahasrapozakAma\tsahasra-po~za-kAma\tm:f:n'
+allnom.txt UNUSED: b'?\t240622\tsahasrapozapuzi\tsahasra-po~za-puzi\tm:f:n'
+allnom.txt UNUSED: b'?\t240723\tsahasraSIrzA\tsahasra-SIrzA\tf'
+allnom.txt UNUSED: b'1A\t242131.1\tsApta\tsApta\tm'
+allnom.txt UNUSED: b'?\t242246\tsAmagA\tsAma-gA\tm'
+allnom.txt UNUSED: b'?\t242248\tsAmagAnAMCandas\tsAma-gAnAM-Candas\tn'
+allnom.txt UNUSED: b'?\t243608.1\tsAhapadIna\tsAhapadIna\tm'
+allnom.txt UNUSED: b'?\t243608.2\tsAhavadIna\tsAhavadIna\tm'
+allnom.txt UNUSED: b'3A\t245697.1\tsuKapraboDaka\tsuKa-praboDaka\tm:f#ikA:n'
+allnom.txt UNUSED: b'?\t245749\tsuKarAtrikA\tsuKa-rAtrikA\tf'
+allnom.txt UNUSED: b'3A\t246734\tsudfS\tsu-dfS\tf'
+allnom.txt UNUSED: b'?\t246870\tsuDur\tsu-Dur\tm'
+allnom.txt UNUSED: b'?\t246872\tsuDura\tsu-Dura\tm'
+allnom.txt UNUSED: b'?\t248121\tsuBru\tsu-Bru\tm:f:n'
+allnom.txt UNUSED: b'?\t248125\tsuBrU\tsu-BrU\tf'
+allnom.txt UNUSED: b'?\t248126\tsuBrU\tsu-BrU\tm:f:n'
+allnom.txt UNUSED: b'?\t248127\tsuBrU\tsu-BrU\tf'
+allnom.txt UNUSED: b'?\t248129\tsuBrUnAsAkzikeSAnta\tsu-BrU-nAsA@kzi-keSA@nta\tm:f:n'
+allnom.txt UNUSED: b'?\t248360\tsumAlin\tsu-mAlin\tm'
+allnom.txt UNUSED: b'?\t248447.2\tsumfqIka\tsu-mfqIka\tn'
+allnom.txt UNUSED: b'?\t248497\tsumnayu\tsumnayu\tm:f:n'
+allnom.txt UNUSED: b'?\t249714\tsurApARa\tsurA-pARa\tm:f:n'
+allnom.txt UNUSED: b'?\t249716\tsurApARa\tsurA-pARa\tm'
+allnom.txt UNUSED: b'?\t249719\tsurApAna\tsurA-pAna\tn'
+allnom.txt UNUSED: b'?\t249720\tsurApAna\tsurA-pAna\tm:f:n'
+allnom.txt UNUSED: b'?\t249722\tsurApAna\tsurA-pAna\tm'
+allnom.txt UNUSED: b'?\t249917\tsuvarRaBARqaka\tsu-varRa-BAR~qaka\tn'
+allnom.txt UNUSED: b'?\t250244\tsuzumRa\tsu-zumRa\tm'
+allnom.txt UNUSED: b'?\t250245\tsuzumRA\tsu-zumRA\tf'
+allnom.txt UNUSED: b'?\t250246\tsuzumna\tsu-zumna\tm:f#A:n'
+allnom.txt UNUSED: b'?\t250247\tsuzumna\tsu-zumna\tm'
+allnom.txt UNUSED: b'?\t250248\tsuzumnA\tsu-zumnA\tf'
+allnom.txt UNUSED: b'?\t250317.2\tsuzima\tsuzima\tm'
+allnom.txt UNUSED: b'?\t250317.3\tsuzima\tsuzima\tm:f:n'
+allnom.txt UNUSED: b'2A\t250759\tsUtaka\tsUtaka\tf#akA:f#ikA'
+allnom.txt UNUSED: b'?\t251037\tsUci\tsUci\tm'
+allnom.txt UNUSED: b'?\t251039\tsUcI\tsUcI\tf'
+allnom.txt UNUSED: b'?\t251051\tsUcI\tsUcI\tm'
+allnom.txt UNUSED: b'1A\t251374\tsUpa\tsUpa\tf#I'
+allnom.txt UNUSED: b'?\t251824.4\tsUrmI\tsUrmI\tf'
+allnom.txt UNUSED: b'?\t251905\tsfgAlajambU\tsfgAla-jambU\tf'
+allnom.txt UNUSED: b'1A\t252004\tsfdAku\tsfdAku\tf'
+allnom.txt UNUSED: b'1A\t252148\tsenA\tsenA\tn#sena'
+allnom.txt UNUSED: b'2A\t252273\tsevana\tsevana\tf#A'
+allnom.txt UNUSED: b'?\t252505\tsEreya\tsEreya\tn'
+allnom.txt UNUSED: b'?\t252507\tsEreyaka\tsEreyaka\tn'
+allnom.txt UNUSED: b'?\t252585.1\tsotsAham\tso@tsAham\tind'
+allnom.txt UNUSED: b'?\t254732\tstotriya\tstotriya\tm'
+allnom.txt UNUSED: b'?\t254733\tstotriyA\tstotriyA\tf'
+allnom.txt UNUSED: b'?\t254734\tstotrIya\tsto~trIya\tm:f:n'
+allnom.txt UNUSED: b'?\t254735\tstotrIya\tsto~trIya\tm'
+allnom.txt UNUSED: b'?\t254736\tstotrIyA\tsto~trIyA\tf'
+allnom.txt UNUSED: b'?\t255919.1\tsTavimatas\tsTavima-tas\tind'
+allnom.txt UNUSED: b'?\t255993\tsTOReyaka\tsTORe~yaka\tn'
+allnom.txt UNUSED: b'?\t256110\tsTUlalakzya\tsTUla-lakzya\tm:f:n'
+allnom.txt UNUSED: b'?\t256113.1\tsTUlalakzyatva\tsTUla-lakzya-tva\tn'
+allnom.txt UNUSED: b'3A\t256334\tsnigDapattra\tsnigDa-pattra\tf#A'
+allnom.txt UNUSED: b'?\t256910\tsPuwI\tsPuwI\tf'
+allnom.txt UNUSED: b'?\t257061.11\tsmottara\tsmo@ttara\tm:f:n'
+allnom.txt UNUSED: b'?\t258787.01\tsvavokzita\tsv-avo@kzita\tm:f:n'
+allnom.txt UNUSED: b'?\t260646\thayaSIrza\thaya-SIrza\tm'
+allnom.txt UNUSED: b'?\t260648\thayaSIrzan\thaya-SIr~zan\tm:f:n'
+allnom.txt UNUSED: b'?\t260649\thayaSIrzan\thaya-SIr~zan\tm'
+allnom.txt UNUSED: b'3A\t260967\tharicandana\thari-candana\tn'
+allnom.txt UNUSED: b'?\t261992.1\thavyA\thavyA\tf'
+allnom.txt UNUSED: b'?\t262831\thiNguluka\thiNgu~luka\tm:n'
+allnom.txt UNUSED: b'?\t263545.3\thUm\thUm\tind'
+allnom.txt UNUSED: b'?\t263662\thfRIyA\thfRIyA\tf'
+allnom.txt UNUSED: b'?\t264764\thrAdunIvft\thrAdunI-vft\tm:f:n'
+verb_step0a.txt UNUSED: b'aGaya:1378.1:<H2>:N::<vlex>Nom.</vlex> <vlex>P.</vlex>'
+verb_step0a.txt UNUSED: b'aNkura:1472.1:<H2B>:N::<vlex>Nom.</vlex> <vlex>P.</vlex>'
+verb_step0a.txt UNUSED: b'aNkUyat:1481:<H2>:X::<vlex type="nhw">Nom.</vlex>'
+verb_step0a.txt UNUSED: b'atiTIkf:2996.2:<H3A>:K:<key2>atiTI--<root>kf</root></key2>:'
+verb_step0a.txt UNUSED: b'aDikf:4153.1:<H1A>:K:<key2>aDi-<root>kf</root></key2>:<vlex>A1.</vlex>'
+verb_step0a.txt UNUSED: b'aDizWA:4440.1:<H1A>:P::<vlex type="preverb"><s><root>sTA</root></s></vlex> <vlex>P.</vlex>'
+verb_step0a.txt UNUSED: b'anunirjihAna:6537:<H1>:X::<vlex type="nhw">A1.</vlex>'
+verb_step0a.txt UNUSED: b'anumimAna:6989:<H2>:X::<vlex type="nhw">A1.</vlex>'
+verb_step0a.txt UNUSED: b'apahnuvAna:9939:<H2>:X::<vlex type="nhw">A1.</vlex>'
+verb_step0a.txt UNUSED: b'aBijYa:11413.2:<H2B>:N::<vlex>Nom.</vlex> <vlex>P.</vlex>'
+verb_step0a.txt UNUSED: b'aBimanAya:12004.1:<H2A>:N::<vlex>Nom.</vlex>'
+verb_step0a.txt UNUSED: b'aBimuKaya:12075.1:<H2A>:N::<vlex>Nom.</vlex>'
+verb_step0a.txt UNUSED: b'aBizwuvat:12647:<H2>:X::<vlex type="nhw">P.</vlex>'
+verb_step0a.txt UNUSED: b'aBizwuvAna:12648:<H2>:X::<vlex type="nhw">A1.</vlex>'
+verb_step0a.txt UNUSED: b'aBrayantI:13720:<H2>:X::<vlex type="nhw">Nom.</vlex> <vlex type="nhw">P.</vlex>'
+verb_step0a.txt UNUSED: b'arka:15588.1:<H1A>:N::<vlex>Nom.</vlex> <vlex>P.</vlex>'
+verb_step0a.txt UNUSED: b'avedayAna:19193:<H2>:X::<vlex type="nhw">A1.</vlex>'
+verb_step0a.txt UNUSED: b'aSaknuvAna:19449:<H2>:X::<vlex type="nhw">A1.</vlex>'
+verb_step0a.txt UNUSED: b'aSraddaDAna:19781:<H1>:X::<vlex type="nhw">A1.</vlex>'
+verb_step0a.txt UNUSED: b'asaMpfYcAna:20735:<H1>:X::<vlex type="nhw">A1.</vlex>'
+verb_step0a.txt UNUSED: b'asriDAna:21558:<H2>:X::<vlex type="nhw">A1.</vlex>'
+verb_step0a.txt UNUSED: b'asreDat:21559:<H2>:X::<vlex type="nhw">P.</vlex>'
+verb_step0a.txt UNUSED: b'AGnat:22787:<H2>:X::<vlex type="nhw">P.</vlex>'
+verb_step0a.txt UNUSED: b'AGnAna:22788:<H2>:X::<vlex type="nhw">A1.</vlex>'
+verb_step0a.txt UNUSED: b'Amukulita:25545:<H1>:X::<vlex type="nhw">Nom.</vlex>'
+verb_step0a.txt UNUSED: b'ArDaDAtuka:26519:<H2>:X::<vlex type="nhw">P.</vlex> <vlex type="nhw">A1.</vlex>'
+verb_step0a.txt UNUSED: b'uttamAyya:31138:<H2>:X::<vlex type="nhw">Nom.</vlex>'
+verb_step0a.txt UNUSED: b'utpaTaya:31622.1:<H3>:N::<vlex>Nom.</vlex> <vlex>P.</vlex>'
+verb_step0a.txt UNUSED: b'udeyivas:32724:<H2>:X::<vlex type="nhw">P.</vlex>'
+verb_step0a.txt UNUSED: b'udDUpana:33146:<H1>:X::<vlex type="nhw">Nom.</vlex>'
+verb_step0a.txt UNUSED: b'upakurvARa:34161:<H2>:X::<vlex type="nhw">A1.</vlex>'
+verb_step0a.txt UNUSED: b'uB:37051.1:<H1A>:V::<vlex type="root"></vlex> <vlex>cl. 7.</vlex>'
+verb_step0a.txt UNUSED: b'fdDita:38945:<H2>:X::<vlex type="nhw">Nom.</vlex>'
+verb_step0a.txt UNUSED: b'okivas:40598:<H2>:X::<vlex type="nhw">P.</vlex>'
+verb_step0a.txt UNUSED: b'kapAwita:43379:<H2>:X::<vlex type="nhw">Nom.</vlex>'
+verb_step0a.txt UNUSED: b'kavIyat:46606:<H2>:X::<vlex type="nhw">P.</vlex>'
+verb_step0a.txt UNUSED: b'kavIyamAna:46607:<H2>:X::<vlex type="nhw">A1.</vlex>'
+verb_step0a.txt UNUSED: b'kAyamAna:48501:<H1>:X::<vlex type="nhw">A1.</vlex>'
+verb_step0a.txt UNUSED: b'kAlavidvas:49515:<H3>:X::<vlex type="nhw">P.</vlex>'
+verb_step0a.txt UNUSED: b'kimpuruzIkf:50448.4:<H4>:K:<key2>kim--pu/ruzI-<root>kf</root></key2>:'
+verb_step0a.txt UNUSED: b'kurvat:52803:<H1>:X::<vlex type="nhw">P.</vlex>'
+verb_step0a.txt UNUSED: b'kurvARa:52807:<H2>:X::<vlex type="nhw">A1.</vlex>'
+verb_step0a.txt UNUSED: b'kulAyayat:53126:<H2>:X::<vlex type="nhw">P.</vlex>'
+verb_step0a.txt UNUSED: b'kfzARa:55090:<H2>:X::<vlex type="nhw">A1.</vlex>'
+verb_step0a.txt UNUSED: b'krakzamARa:57648:<H2>:X::<vlex type="nhw">A1.</vlex>'
+verb_step0a.txt UNUSED: b'kramamARa:57856:<H2>:X::<vlex type="nhw">A1.</vlex>'
+verb_step0a.txt UNUSED: b'krAmat:57897:<H2>:X::<vlex type="nhw">P.</vlex>'
+verb_step0a.txt UNUSED: b'kraSita:57952:<H1>:X::<vlex type="nhw">Nom.</vlex> <vlex type="nhw">P.</vlex>'
+verb_step0a.txt UNUSED: b'kzipyat:59546:<H2A>:X::<vlex type="nhw">P.</vlex>'
+verb_step0a.txt UNUSED: b'kzipyamARa:59548:<H2A>:X::<vlex type="nhw">A1.</vlex>'
+verb_step0a.txt UNUSED: b'kzutavat:59864:<H3>:X::<vlex type="nhw">P.</vlex>'
+verb_step0a.txt UNUSED: b'kzemayat:60455:<H2>:X::<vlex type="nhw">Nom.</vlex> <vlex type="nhw">P.</vlex>'
+verb_step0a.txt UNUSED: b'Kidvas:61913:<H2>:X::<vlex type="nhw">P.</vlex>'
+verb_step0a.txt UNUSED: b'gacCat:62304:<H2>:X::<vlex type="nhw">P.</vlex>'
+verb_step0a.txt UNUSED: b'GaG:69217.1:<H1>:V::<vlex type="root"></vlex> <vlex>cl.1 P.</vlex>'
+verb_step0a.txt UNUSED: b'cakfvat:70310:<H1>:X::<vlex type="nhw">P.</vlex>'
+verb_step0a.txt UNUSED: b'caKvas:70733:<H1>:X::<vlex type="nhw">P.</vlex>'
+verb_step0a.txt UNUSED: b'canas:71516:<H2>:X::<vlex type="nhw">P.</vlex> <vlex type="nhw">A1.</vlex>'
+verb_step0a.txt UNUSED: b'cuRw:74558.01:<H1>:V::<vlex type="root"></vlex> <vlex>cl.6.10.</vlex> <vlex>cl.1.</vlex>'
+verb_step0a.txt UNUSED: b'cuRq:74558.02:<H1>:V::<vlex type="root"></vlex> <vlex>cl.6.10.</vlex> <vlex>cl.1.</vlex>'
+verb_step0a.txt UNUSED: b'jagmAna:76396:<H2>:X::<vlex type="nhw">A1.</vlex>'
+verb_step0a.txt UNUSED: b'jajYana:76508:<H1>:X::<vlex type="nhw">A1.</vlex>'
+verb_step0a.txt UNUSED: b'jAtavedas:78614:<H3>:X::<vlex type="nhw">cl._6</vlex> <vlex type="nhw">cl.2.</vlex>'
+verb_step0a.txt UNUSED: b'jAnAna:78828:<H3>:X::<vlex type="nhw">A1.</vlex>'
+verb_step0a.txt UNUSED: b'juhurARa:80045:<H1>:X::<vlex type="nhw">A1.</vlex>'
+verb_step0a.txt UNUSED: b'juhuvAna:80048:<H3>:X::<vlex type="nhw">A1.</vlex>'
+verb_step0a.txt UNUSED: b'juhvat:80066:<H2>:X::<vlex type="nhw">P.</vlex>'
+verb_step0a.txt UNUSED: b'juhvAna:80067:<H2>:X::<vlex type="nhw">A1.</vlex>'
+verb_step0a.txt UNUSED: b'tanmAnin:82211:<H3>:X::<vlex type="nhw">Nom.</vlex> <vlex type="nhw">P.</vlex>'
+verb_step0a.txt UNUSED: b'tasTAna:83674:<H1>:X::<vlex type="nhw">A1.</vlex>'
+verb_step0a.txt UNUSED: b'tasTivas:83677:<H2>:X::<vlex type="nhw">P.</vlex>'
+verb_step0a.txt UNUSED: b'dUta:94866:<H1>:X::<vlex type="nhw">Nom.</vlex> <vlex type="nhw">P.</vlex>'
+verb_step0a.txt UNUSED: b'dviguRaya:98426.40:<H4>:N::<vlex>Nom.</vlex> <vlex>P.</vlex>'
+verb_step0a.txt UNUSED: b'dviguRIkf:98426.60:<H4>:K:<key2>dvi--gu<sr1/>RI-<root>kf</root></key2>:'
+verb_step0a.txt UNUSED: b'dviDAkf:98495.20:<H4>:K:<key2>dvi/--DA---<root>kf</root></key2>:'
+verb_step0a.txt UNUSED: b'dviDAgam:98495.30:<H4>:K:<key2>dvi/--DA---<root>gam</root></key2>:'
+verb_step0a.txt UNUSED: b'Dana:99259:<H2A>:X::<vlex type="nhw">A1.</vlex>'
+verb_step0a.txt UNUSED: b'nakzatramAlA:102886:<H3A>:X::<vlex type="nhw">Nom.</vlex> <vlex type="nhw">A1.</vlex>'
+verb_step0a.txt UNUSED: b'nizpattrAkf:107528:<H4A>:K:<key2>niz--pat<sr1/>trA-<root>kf</root></key2>:'
+verb_step0a.txt UNUSED: b'nizPalIkf:107636:<H4A>:K:<key2>niz--Pa<sr1/>lI-<root>kf</root></key2>:'
+verb_step0a.txt UNUSED: b'nimittAyamAna:108991:<H3>:X::<vlex type="nhw">Nom.</vlex>'
+verb_step0a.txt UNUSED: b'pawIkzepeRapraviS:114299:<H4>:K:<key2>pawI-kze<sr1/>peRa pra-<root>viS</root></key2>:'
+verb_step0a.txt UNUSED: b'padmakoSa:115568:<H3>:X::<vlex type="nhw">Nom.</vlex> <vlex type="nhw">A1.</vlex>'
+verb_step0a.txt UNUSED: b'pAtrIkf:120856.2:<H3A>:K:<key2>pAtrI---<root>kf</root></key2>:'
+verb_step0a.txt UNUSED: b'prakzRu:130329.1:<H1A>:K:<key2>pra-<root>kzRu</root></key2>:<vlex>P.</vlex>'
+verb_step0a.txt UNUSED: b'pravaRAyita:136725:<H2>:X::<vlex type="nhw">Nom.</vlex>'
+verb_step0a.txt UNUSED: b'prasAda:137837:<H2>:X::<vlex type="nhw">Nom.</vlex> <vlex type="nhw">P.</vlex>'
+verb_step0a.txt UNUSED: b'prAleya:138936:<H3B>:X::<vlex type="nhw">Nom.</vlex> <vlex type="nhw">P.</vlex>'
+verb_step0a.txt UNUSED: b'prARaDAraRa:139572:<H3>:X::<vlex type="nhw">P.</vlex> <vlex type="nhw">A1.</vlex>'
+verb_step0a.txt UNUSED: b'prAyaScittIya:140173:<H3A>:X::<vlex type="nhw">Nom.</vlex> <vlex type="nhw">A1.</vlex>'
+verb_step0a.txt UNUSED: b'priya:140437:<H2>:X::<vlex type="nhw">A1.</vlex>'
+verb_step0a.txt UNUSED: b'barhAyita:142985:<H2>:X::<vlex type="nhw">Nom.</vlex>'
+verb_step0a.txt UNUSED: b'bruq:147486.1:<H1>:V::<vlex type="root"></vlex>'
+verb_step0a.txt UNUSED: b'brUs:147494.1:<H1>:V::<vlex type="root"></vlex>'
+verb_step0a.txt UNUSED: b'mamatva:157969:<H3>:X::<vlex type="nhw">P.</vlex>'
+verb_step0a.txt UNUSED: b'maraRa:158120:<H2>:X::<vlex type="nhw">A1.</vlex>'
+verb_step0a.txt UNUSED: b'miTuyA:164345:<H2>:X::<vlex type="nhw">P.</vlex>'
+verb_step0a.txt UNUSED: b'miTus:164346:<H2>:X::<vlex type="nhw">P.</vlex> <vlex type="nhw">P.</vlex>'
+verb_step0a.txt UNUSED: b'miTyA:164354:<H2>:X::<vlex type="nhw">A1.</vlex>'
+verb_step0a.txt UNUSED: b'raGuyat:173245:<H2>:X::<vlex type="nhw">Nom.</vlex>'
+verb_step0a.txt UNUSED: b'rayIyat:175286:<H2>:X::<vlex type="nhw">Nom.</vlex>'
+verb_step0a.txt UNUSED: b'lokAyata:183507:<H3B>:X::<vlex type="nhw">P.</vlex>'
+verb_step0a.txt UNUSED: b'virasIBU:193442:<H4A>:K:<key2>vi/--ra<sr1/>sI-<root>BU</root></key2>:'
+verb_step0a.txt UNUSED: b'vilakzIkf:193474:<H4A>:K:<key2>vi/--la<sr1/>kzI-<root>kf</root></key2>:'
+verb_step0a.txt UNUSED: b'vidAna:195996:<H2>:X::<vlex type="nhw">A1.</vlex>'
+verb_step0a.txt UNUSED: b'viSaNkA:200417:<H2A>:X::<vlex type="nhw">A1.</vlex>'
+verb_step0a.txt UNUSED: b'visPuliNga:202967:<H3>:X::<vlex type="nhw">P.</vlex>'
+verb_step0a.txt UNUSED: b'saMviBAga:226263:<H2A>:X::<vlex type="nhw">A1.</vlex>'
+verb_step0a.txt UNUSED: b'saMcinvAnaka:229174:<H2>:X::<vlex type="nhw">A1.</vlex>'
+verb_step0a.txt UNUSED: b'sanATIkf:231131:<H4A>:K:<key2>sa--nA<sr1/>TI-<root>kf</root></key2>:'
+verb_step0a.txt UNUSED: b'samakakzA:233024:<H3B>:X::<vlex type="nhw">P.</vlex>'
+verb_step0a.txt UNUSED: b'samaveza:233184:<H3>:X::<vlex type="nhw">A1.</vlex>'
+verb_step0a.txt UNUSED: b'sAmmuKya:242649:<H2>:X::<vlex type="nhw">A1.</vlex>'
+verb_step0a.txt UNUSED: b'sTira:255730:<H2B>:X::<vlex type="nhw">P.</vlex> <vlex type="nhw">A1.</vlex> <vlex type="nhw">A1.</vlex>'
+verb_step0a.txt UNUSED: b'sPurat:256978:<H2>:X::<vlex type="nhw">P.</vlex>'
+verb_step0a.txt UNUSED: b'sPuramARa:256990:<H2>:X::<vlex type="nhw">A1.</vlex>'
+verb_step0a.txt UNUSED: b'hiNkAra:262803:<H3>:X::<vlex type="nhw">P.</vlex>'
+icf.txt UNUSED: b'1A\t13022\taBIkzRa\taBIkzRa\tICF:aBIkzRam'
+icf.txt UNUSED: b'2\t20174\tazwa\tazwa\tICF:azwan'
+icf.txt UNUSED: b'2\t21497\tasmat\tasmat\tICF:asmad'
+icf.txt UNUSED: b'1\t22529\tAgaRqa\tA-gaRqa\tICF:AgaRqam'
+icf.txt UNUSED: b'3\t39787\tekAdaSa\tekAdaSa\tICF:ekAdaSan'
+icf.txt UNUSED: b'2\t40062\tetat\tetat\tICF:etad'
+icf.txt UNUSED: b'2\t50296\tkiM\tkiM\tICF:kim'
+icf.txt UNUSED: b'2\t50338\tkiM\tkiM\tICF:kim'
+icf.txt UNUSED: b'1\t72445\tcarma\tcarma\tICF:carman'
+icf.txt UNUSED: b'2\t74075\tcetI\tcetI\tICF:cetas'
+icf.txt UNUSED: b'2\t74849\tcUrRI\tcUrRI\tICF:cUrRa'
+icf.txt UNUSED: b'2\t75453\tCattrI\tCattrI\tICF:Cattra'
+icf.txt UNUSED: b'2A\t79890\tjIvanti\tjIvanti\tICF:jIvanti'
+icf.txt UNUSED: b'1\t81811\ttat\ttat\tICF:tad'
+icf.txt UNUSED: b'2\t81964\ttac\ttac\tICF:tad'
+icf.txt UNUSED: b'2\t82186\ttan\ttan\tICF:tad'
+icf.txt UNUSED: b'2A\t85109.1\ttiryak\ttiryak\tICF:tiryak'
+icf.txt UNUSED: b'2\t93272\tdIrGI\tdIrGI\tICF:dIrGa'
+icf.txt UNUSED: b'2\t95011\tdUrI\tdUrI\tICF:dUra'
+icf.txt UNUSED: b'2\t95210\tdfQI\tdfQI\tICF:dfQa'
+icf.txt UNUSED: b'2\t98211\tdvAdaSa\tdvA-daSa\tICF:dvAdaSa'
+icf.txt UNUSED: b'1\t113536\tpaYca\tpaYca\tICF:paYcan'
+icf.txt UNUSED: b'3\t113672\tpaYcadaSa\tpaYca-daSa\tICF:paYcadaSan'
+icf.txt UNUSED: b'2\t116675\tparA\tparA\tICF:para'
+icf.txt UNUSED: b'2\t120488\tpavitrI\tpavitrI\tICF:pavitra'
+icf.txt UNUSED: b'2\t120856\tpAtrI\tpAtrI\tICF:pAtra'
+icf.txt UNUSED: b'2\t123953\tpiRqI\tpiRqI\tICF:piRqa'
+icf.txt UNUSED: b'2\t143000\tbarhi\tbarhi\tICF:barhis'
+icf.txt UNUSED: b'2\t149114\tBavad\tBavad\tICF:Bavat'
+icf.txt UNUSED: b'2\t149128\tBavan\tBavan\tICF:Bavat'
+icf.txt UNUSED: b'2\t155261\tmat\tmat\tICF:mad'
+icf.txt UNUSED: b'2\t155285\tman\tman\tICF:mad'
+icf.txt UNUSED: b'2\t162519\tmAdri\tmAdri\tICF:mAdrI'
+icf.txt UNUSED: b'2\t170186\tyac\tyac\tICF:yad'
+icf.txt UNUSED: b'2\t170190\tyat\tyat\tICF:yad'
+icf.txt UNUSED: b'2\t170208\tyan\tyan\tICF:yad'
+icf.txt UNUSED: b'2\t172212\tyuzmat\tyuzmat\tICF:yuzmad'
+icf.txt UNUSED: b'2\t172222\tyuzmA\tyuzmA\tICF:yuzmad'
+icf.txt UNUSED: b'2\t225419\tzoqaSa\tzoqaSa\tICF:zoqaSan'
+icf.txt UNUSED: b'2\t232432\tsapta\tsapta\tICF:saptan'
+icf.txt UNUSED: b'2\t235784\tsamuhya\tsam-uhya\tICF:samUhya'

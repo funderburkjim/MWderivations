@@ -7,7 +7,7 @@ Re-runs
 
 and compares the result with the committed analysis2.txt.  The committed file
 is the oracle: it is the output this pipeline produced, and every number in
-readme.org (5,667 TODO, 86,717 cpd1, ...) is derived from it.
+readme.org (the TODO count, the cpd1 count, ...) is derived from it.
 
 A silent regression is the failure mode this guards against.  Porting the
 code from python2 to python3 once dropped 96%% of the analyses with exit code

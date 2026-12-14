@@ -451,18 +451,21 @@ same resolvers as cpd_verb/cpd_infl), recorded in the note as
 cpd_hub:verb / cpd_hub:infl -- 6 and 17 of the 35.
 todo_report.py classifies what still blocks the remaining TODO records.
 
-* TODO analysis, 14-12-2026 (5475 left)
+* TODO analysis, re-anchored 14-12-2026 (5432 left)
+The data files below were re-anchored on 14-12-2026 (H8966) from a pinned
+mw.xml snapshot (sha256 in the root README): every count on this page is
+from that regenerated pool, produced by the committed scripts.
 Buckets from todo_report.py:
- 1590 tail_absent            the second part is no headword at all
- 1071 no_parent              no parent record was identified
-  870 hub_no_parent_match    a hub boundary exists, the parent is inside it
-  812 parent_not_substantive the parent is a VERB/ICF/SEE record
-  499 hub_tail_unresolved    parent resolves at the hub, the rest does not
-  452 stem_variant           parent is not a prefix (agni vs agnI-)
-  179 boundary_mismatch      parent is a prefix, boundary misplaced (aMhas/aMhasas)
+ 1575 tail_absent            the second part is no headword at all
+ 1058 no_parent              no parent record was identified
+  871 hub_no_parent_match    a hub boundary exists, the parent is inside it
+  799 parent_not_substantive the parent is a VERB/ICF/SEE record
+  497 hub_tail_unresolved    parent resolves at the hub, the rest does not
+  460 stem_variant           parent is not a prefix (agni vs agnI-)
+  170 boundary_mismatch      parent is a prefix, boundary misplaced (aMhas/aMhasas)
     2 tail_verb_only         the second part exists only as a non-root VERB record
-Shipped against this pool (5667 -> 5475 = 192 rows, each verified as
-TODO -> DONE with no other record changed):
+Shipped against the previous pool (5667 -> 5475 = 192 rows, each verified as
+TODO -> DONE with no other record changed; historical record):
  - cpd_hub         41   hub boundary: exact parent 12, sandhi parent 6,
                         inflected second part 17, verbal second part 6
  - cpd_infl        51   second part is an inflected case form of a headword

@@ -43,9 +43,19 @@ readme with the full method, field definitions, and data provenance.
 
 Current data sizes: [`step3/analysis2.txt`](https://github.com/gasyoun/MWderivations/blob/master/step3/analysis2.txt)
 and [`step4/analysis2.txt`](https://github.com/gasyoun/MWderivations/blob/master/step4/analysis2.txt)
-each hold **220,248** records; [`compounds/compounds.txt`](https://github.com/gasyoun/MWderivations/blob/master/compounds/compounds.txt)
-holds **12,609** entries. In the step4 analysis, **5,475** records remain
+each hold **238,933** records; [`compounds/compounds.txt`](https://github.com/gasyoun/MWderivations/blob/master/compounds/compounds.txt)
+holds **12,586** entries. In the step4 analysis, **5,432** records remain
 unexplained (`TODO`).
+
+The committed data files were last regenerated on 14-12-2026 (H8966) from a
+pinned `mw.xml` snapshot of the Cologne MW digitization
+(67,290,943 bytes, sha256 `cba808f55caddeac72855f539ca6d812b234433644a76a2ca4d901af429be207`,
+from the `mwxml` source repository) plus the in-repo
+[`lexnorm-all.txt`](https://github.com/gasyoun/MWderivations/blob/master/step4/auxiliary/lexnorm-all.txt)
+and
+[`verb_step0a.txt`](https://github.com/gasyoun/MWderivations/blob/master/step4/auxiliary/verb_step0a.txt);
+[`redo_all.sh`](https://github.com/gasyoun/MWderivations/blob/master/redo_all.sh)
+read the same inputs into the same files.
 
 ### Output format (`analysis2.txt` / `analysis.txt`)
 
