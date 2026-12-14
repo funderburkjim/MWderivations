@@ -37942,7 +37942,7 @@
 2B	43778	kamaWI	kamaWI	f	kamaWI	DONE	noparts
 3	43779	kamaWapati	kamaWa-pati	m	kamaWa-pati	DONE	cpd1
 3	43780	kamaWAsuravaDa	kamaWA@sura-vaDa	m	kamaWa+asura-vaDa,kamaWa+Asura-vaDa	DONE	srs2?
-2	43781	kamadyU	kama-dyU	f		TODO	init:parent=kam:VERB
+2	43781	kamadyU	kama-dyU	f	kama-dyU	DONE	cpd_rootderiv:kama<-kam
 2	43782	kamana	kamana	m:f#A:n	kamana	DONE	noparts
 2B	43784	kamana	kamana	m	kamana	DONE	noparts
 3	43787	kamanacCada	kamana-cCada	m	kamana-Cada	DONE	cpd1:+cC
@@ -66860,8 +66860,8 @@
 1	80659	jyA	jyA	f	jyA	DONE	noparts
 1	80661	jyu	jyu	VERB:V		NTD	init
 1	80662	jyut	jyut	VERB:V		NTD	init
-3	80663	jyutimat	jyuti-mat	m:f:n		TODO	init:parent=jyut:VERB
-2	80664	jyotayamAmaka	jyotaya-mAmaka	m		TODO	init:parent=jyut:VERB
+3	80663	jyutimat	jyuti-mat	m:f:n	jyuti-mat	DONE	cpd_rootderiv:jyuti<-jyut
+2	80664	jyotayamAmaka	jyotaya-mAmaka	m	jyotaya-mAmaka	DONE	cpd_rootderiv:jyotaya<-jyut
 3	80665	jyotA	jyotA	f	jyotA	DONE	noparts
 2	80666	jyoti	jyoti	NONE		NTD	init
 3	80667	jyotidarSana	jyoti-darSana	NONE		NTD	init
@@ -73748,7 +73748,7 @@
 2	89152	tvizi	tvizi	f	tvizi	DONE	noparts
 3	89155	tvizimat	tvizi-mat	NONE		NTD	init
 2	89156	tvizita	tvizita	m:f:n	tvizita	DONE	noparts
-2	89157	tvizImat	tvizI-mat	m:f:n		TODO	init:parent=tviz:VERB
+2	89157	tvizImat	tvizI-mat	m:f:n	tvizI-mat	DONE	cpd_rootderiv:tvizi<-tviz
 2	89160	tveza	tveza	m:f#A:n	tveza	DONE	noparts
 3	89162	tvezadyumna	tveza-dyumna	m:f:n	tveza-dyumna	DONE	cpd1
 3	89163	tvezanfmRa	tveza-nfmRa	m:f:n	tveza-nfmRa	DONE	cpd1
@@ -96429,7 +96429,7 @@
 2B	115113	paTaka	paTaka	m:n	paTaka	DONE	noparts
 2	115114	paTat	paTat	m:f#ntI:n	paTat	DONE	noparts
 2B	115115	paTat	paTat	m	paTat	DONE	noparts
-2	115116	paTanvat	paTan-vat	m:f:n		TODO	init:parent=paT:VERB
+2	115116	paTanvat	paTan-vat	m:f:n	paTan-vat	DONE	cpd_rootderiv:paTan<-paT
 2	115117	paTi	paTi	ICF:paTin		NTD	init
 3	115118	paTikAra	paTi-kAra	m	paTi-kAra	DONE	cpd1
 3	115119	paTikft	paTi-kft	m:f:n	paTi-kft	DONE	cpd1
@@ -96506,7 +96506,7 @@
 3	115193	pattisEnya	patti-sEnya	n	patti-sEnya	DONE	cpd1
 2	115194	pattika	pattika	m:f:n	pattika	DONE	noparts
 2	115195	pattin	pattin	m	pattin	DONE	noparts
-2	115196	patsutas	patsu-tas	ind		TODO	init:parent=pad:VERB
+2	115196	patsutas	patsu-tas	ind	patsu-tas	DONE	cpd_rootderiv:patsu<-pad
 3	115197	patsutaHSI	patsu~taH-SI	m:f:n		TODO	init:parent=patsutas
 2	115198	pad	pad	m:f#pad:f#padI	pad	DONE	noparts
 3	115201	padanuzaNga	pad-anuzaNga	m	pad-anuzaNga	DONE	cpd1
@@ -121980,7 +121980,7 @@
 4	145769	buDAzwamIvrata	buDA@zwamI-vrata	n	buDAzwamI-vrata	DONE	cpd1
 4	145769.1	buDAzwamIvratakAlanirRaya	buDA@zwamI-vrata-kAla-nirRaya	m	buDAzwamI-vratakAlanirRaya	DONE	cpd1
 2	145770	buDaka	buDaka	m	buDaka	DONE	noparts
-2	145771	buDanvat	buDan-vat	m:f:n		TODO	init:parent=buD:VERB
+2	145771	buDanvat	buDan-vat	m:f:n	buDan-vat	DONE	cpd_rootderiv:buDan<-buD
 2	145772	buDAna	buDAna	m:f:n	buDAna	DONE	noparts
 2B	145776	buDAna	buDAna	m	buDAna	DONE	noparts
 2	145777	buDita	buDita	m:f:n	buDita	DONE	noparts
@@ -175455,7 +175455,7 @@
 3	211023	Saktihetika	Sakti-hetika	m:f:n	Sakti-hetika	DONE	cpd1
 2	211024	Saktin	Saktin	m:f:n	Saktin	DONE	noparts
 2	211025	Saktin	Saktin	m	Saktin	DONE	noparts
-2	211026	SaktIvat	SaktI-vat	m:f:n		TODO	init:parent=Sak:VERB
+2	211026	SaktIvat	SaktI-vat	m:f:n	SaktI-vat	DONE	cpd_rootderiv:Sakti<-Sak
 2	211027	Sakty	Sakty	ICF:Sakti		NTD	init
 3	211028	Saktyapekza	Sakty-ape@kza	m:f:n	Sakty-apekza	DONE	cpd1
 3	211029	SaktyarDa	Sakty-arDa	m	Sakty-arDa	DONE	cpd1
@@ -186470,7 +186470,7 @@
 2	224396	SvasAna	SvasAna	m:f:n	SvasAna	DONE	noparts
 2	224397	Svasita	Svasita	m:f:n	Svasita	DONE	noparts
 2B	224399	Svasita	Svasita	n	Svasita	DONE	noparts
-2	224400	SvasIvat	SvasI-vat	m:f:n		TODO	init:parent=Svas:VERB
+2	224400	SvasIvat	SvasI-vat	m:f:n	SvasI-vat	DONE	cpd_rootderiv:Svasi<-Svas
 2	224401	SvAsa	SvAsa	m	SvAsa	DONE	noparts
 2B	224407	SvAsA	SvAsA	f	SvAsA	DONE	noparts
 3	224409	SvAsakarmaprakASa	SvAsa-karma-prakASa	m	SvAsa-karmaprakASa	DONE	cpd1:*
@@ -191544,7 +191544,7 @@
 3	230635	sannakadruma	sannaka-druma	m	sannaka-druma	DONE	cpd1
 2	230636	sanni	sanni	f	sanni	DONE	noparts
 3	230637	sannimat	sanni-mat	m:f:n	sanni-mat	DONE	wsfx:mat:w1235
-2	230638	sannIkfta	sannI-kfta	m:f:n		TODO	init:parent=sad:VERB
+2	230638	sannIkfta	sannI-kfta	m:f:n	sannI-kfta	DONE	cpd_rootderiv:sanni<-sad
 2	230639	sAda	sAda	m	sAda	DONE	noparts
 3	230646	sAdada	sAda-da	m:f:n	sAda-da	DONE	cpd1
 3	230647	sAdamaya	sAda-maya	m:f#I:n	sAda-maya	DONE	cpd1
@@ -203633,7 +203633,7 @@
 3	244739	sidDISvara	sidDI@Svara	m	sidDi+ISvara	DONE	srs2
 3B	244740	sidDISvara	sidDI@Svara	n	sidDISvara	DONE	gender:n of sidDISvara
 2	244741	sidDika	sidDika	NONE		NTD	init
-2	244742	sidDIkfta	sidDI-kfta	m:f:n		TODO	init:parent=siD:VERB
+2	244742	sidDIkfta	sidDI-kfta	m:f:n	sidDI-kfta	DONE	cpd_rootderiv:sidDi<-siD
 2	244743	sidDy	sidDy	ICF:sidDi		NTD	init
 3	244744	sidDyarTam	sidDy-arTam	ind	sidDy-arTam	DONE	cpd1
 3	244745	sidDyasidDi	sidDy-asidDi	f	sidDy-asidDi	DONE	cpd1
@@ -215956,7 +215956,7 @@
 2	259846	svedayu	svedayu	m:f:n	svedayu	DONE	noparts
 2	259847	svedita	svedita	m:f:n	svedita	DONE	noparts
 2	259849	svedin	svedin	m:f:n	svedin	DONE	noparts
-2	259850	sveduhavya	svedu-havya	m:f:n		TODO	init:parent=svid:VERB
+2	259850	sveduhavya	svedu-havya	m:f:n	svedu-havya	DONE	cpd_rootderiv:svedu<-svid
 2	259851	svedya	svedya	m:f:n	svedya	DONE	noparts
 1	259852	sviDma	sv-iDma	m:f#A:n	sv-iDma	DONE	pfx1:sv
 1	259853	svizu	sv-izu	m:f:n	sv-izu	DONE	pfx1:sv

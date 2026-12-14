@@ -443,6 +443,28 @@ def init_verbdict(recs):
    drec[rec.key1] = rec
  return drec
 
+def init_derivdict(filein):
+ """ derivdict maps a Whitney verbal derivative to the MW roots it belongs
+     to.  deriv.txt has 3 tab-delimited fields:
+       whitney root spelling, corresponding MW root spelling, derivatives
+ """
+ drec = {}
+ with codecs.open(filein,'r','utf-8') as f:
+  for line in f:
+   if line.startswith('#') or (not line.strip()):
+    continue
+   parts = re.split('\t',line.rstrip('\r\n'))
+   if len(parts) < 3:
+    continue
+   (wroot,mwroot,derivs) = parts[0:3]
+   for root in re.split(' +',mwroot):
+    for x in re.split(' +',derivs):
+     if x not in drec:
+      drec[x] = []
+     if root not in drec[x]:
+      drec[x].append(root)
+ return drec
+
 
 vowels = 'aAiIuUfFxXeEoO'
 soft_consonants = 'gGNjJYqQRdDnbBmyrlv'
@@ -820,6 +842,42 @@ presandhi_hash["o"] = (("a","u"),("a","U"),("A","u"),("A","U"))
 presandhi_hash["e"] = (("a","i"),("a","I"),("A","i"),("A","I"))
 presandhi_hash["O"] = (("a","o"),("a","O"),("A","o"),("A","O"))
 presandhi_hash["E"] = (("a","e"),("a","E"),("A","e"),("A","E"))
+
+def analysis2_cpd_rootderiv(rec):
+  """ uses parent.  The parent is a root record and the first part of the
+      compound is a verbal derivative of that root (kama-dyU, parent kam;
+      jyuti-mat, parent jyut).  deriv.txt (Whitney's derivatives) supplies
+      the root -> derivative link.  The final vowel may be lengthened
+      (tvizI from tvizi).
+  """
+  parentRec = rec.parent
+  if (not parentRec) or parentRec.substantiveP():
+   return
+  parentKeys = [parentRec.key1]
+  for r in parentRec.childrena:
+   parentKeys.append(r.key1)
+  parts = re.split(r'-',rec.key2)
+  nparts = len(parts)
+  for ipart in range(1,nparts):
+   firstpart = re.sub(r'[~@-]','',''.join(parts[0:ipart]))
+   lastpart = re.sub(r'[~@-]','',''.join(parts[ipart:]))
+   if not firstpart or not lastpart:
+    continue
+   if lastpart not in hwcpd_dict:
+    continue
+   forms = [firstpart]
+   if firstpart[-1:] in 'AIU':
+    forms.append(firstpart[0:-1]+firstpart[-1].lower())
+   for form in forms:
+    roots = derivdict.get(form,[])
+    for root in roots:
+     if root not in parentKeys:
+      continue
+     # success
+     rec.analysis = "%s-%s" %(firstpart,lastpart)
+     rec.status = 'DONE'
+     rec.note = 'cpd_rootderiv:%s<-%s'%(form,root)
+     return
 
 def analysis2_cpd_verb(rec):
   """ uses parent.  The second part of the compound is a verbal record
@@ -1759,6 +1817,10 @@ def analysis_all(recs):
    continue
   # the second part is a verbal record (-vfD), excluded from hwcpd_dict
   analysis2_cpd_verb(rec)
+  if rec.status != 'TODO': # we solved it
+   continue
+  # the first part is a verbal derivative of the parent root
+  analysis2_cpd_rootderiv(rec)
 
 if __name__ == "__main__":
  option = sys.argv[1]
@@ -1772,6 +1834,7 @@ if __name__ == "__main__":
  init_parentsa(recs)
  hwcpd_dict = init_hwcpd_dict(recs) 
  verbdict = init_verbdict(recs)
+ derivdict = init_derivdict('auxiliary/deriv.txt')
 
  if option == 'init':
   fileout = sys.argv[3]

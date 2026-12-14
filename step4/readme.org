@@ -433,12 +433,12 @@ other side is an attested headword -- no further guessing.
   12 DONE cpd_hub   (TODO 5667 -> 5655)
 todo_report.py classifies what still blocks the remaining TODO records.
 
-* TODO analysis, 13-12-2026 (5565 left)
+* TODO analysis, 13-12-2026 (5553 left)
 The buckets from todo_report.py, and what each one needs:
  1590 tail_absent            the second part is no headword at all
  1071 no_parent              no parent record was identified
   883 hub_no_parent_match    a hub boundary exists, the parent is inside it
-  824 parent_not_substantive the parent is a VERB/ICF/SEE record
+  812 parent_not_substantive the parent is a VERB/ICF/SEE record
   522 hub_tail_unresolved    parent resolves at the hub, the rest does not
   494 stem_variant           parent is not a prefix (agni vs agnI-)
   179 boundary_mismatch      parent is a prefix, boundary misplaced (aMhas/aMhasas)
@@ -453,13 +453,17 @@ Interventions measured against this taxonomy (all on the same oracle):
  - verbal second part, root category only (cpd_verb)      39 rows  SHIPPED
  - sandhi-engine parent match at the boundary (ScharfSandhi) 23 rows, but 0
    of them have a resolvable second part -- not worth a step
- - verbal parent (parent_not_substantive, 824 rows): pfx1_main(), the prefix
+ - verbal parent by prefix (parent_not_substantive): pfx1_main(), the prefix
    logic that ignores the parent entirely, resolves 0 of them.  Matching the
    first member against the root by prefix gives 91 rows where the member
    merely starts with the root, 32 with a lengthened final vowel, 24 where the
    root starts with the member -- none of those is a compound relation, so
-   none was shipped.  This bucket needs morphology (which kft suffix turns
-   the root into the member), not string matching.
+   none was shipped.
+ - verbal parent by Whitney derivative (cpd_rootderiv)     12 rows  SHIPPED
+   deriv.txt links a root to its verbal derivatives, so kama-dyU (parent kam)
+   is attestable rather than a string coincidence.  Only 12 of the bucket.
+ - sandhi-engine parent match, re-measured after cpd_infl/cpd_verb
+   enriched the second-part resolvers                     1 row -- not a step
 Each remaining row needs a linguistic decision, not more code: the code has
 no cheap win left in this pool.
 
@@ -477,6 +481,17 @@ them differently (akAla-hIna vs akAla-hInam).
   51 DONE cpd_infl   (TODO 5655 -> 5604)
 The case in the note is inflected_form()'s label; for a few records the stem
 is right but the label is not (putrO is a nominative, not a locative).
+
+* analysis: cpd_rootderiv (2026)
+Runs after cpd_verb, as the last step of the per-record chain.
+The parent is a root record and the first part of the compound is a verbal
+derivative of that root:
+  kama-dyU   parent kam   kama is a derivative of kam
+  jyuti-mat  parent jyut  jyuti is a derivative of jyut
+auxiliary/deriv.txt (Whitney) supplies the root -> derivative link; the
+final vowel may be lengthened (tvizI from tvizi).  The second part must still
+be a headword.
+  12 DONE cpd_rootderiv   (TODO 5565 -> 5553)
 
 * analysis: cpd_verb (2026)
 Runs after cpd_infl, as the last step of the per-record chain.
