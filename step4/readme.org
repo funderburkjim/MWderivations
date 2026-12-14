@@ -453,6 +453,13 @@ Interventions measured against this taxonomy (all on the same oracle):
  - verbal second part, root category only (cpd_verb)      39 rows  SHIPPED
  - sandhi-engine parent match at the boundary (ScharfSandhi) 23 rows, but 0
    of them have a resolvable second part -- not worth a step
+ - verbal parent (parent_not_substantive, 824 rows): pfx1_main(), the prefix
+   logic that ignores the parent entirely, resolves 0 of them.  Matching the
+   first member against the root by prefix gives 91 rows where the member
+   merely starts with the root, 32 with a lengthened final vowel, 24 where the
+   root starts with the member -- none of those is a compound relation, so
+   none was shipped.  This bucket needs morphology (which kft suffix turns
+   the root into the member), not string matching.
 Each remaining row needs a linguistic decision, not more code: the code has
 no cheap win left in this pool.
 
