@@ -97,7 +97,7 @@
 2	126	aMhu	aMhu	m:f:n	aMhu	DONE	noparts
 2B	127	aMhu	aMhu	n	aMhu	DONE	noparts
 2E	128	aMhu	aMhu	NONE		NTD	init
-3	129	aMhuBedI	aMhu-BedI	f		TODO	init:parent=aMhu
+3	129	aMhuBedI	aMhu-BedI	f	aMhu-BedI	DONE	cpd_stemderiv:BedI<-Beda(gen)
 2	130	aMhura	aMhura	m:f:n	aMhura	DONE	noparts
 2	131	aMhUraRa	aMhUraRa	m:f#A:n	aMhUraRa	DONE	noparts
 2B	132	aMhUraRa	aMhUraRa	n	aMhUraRa	DONE	noparts
@@ -858,8 +858,8 @@
 1	883	agOkas	agOkas	NONE		NTD	init
 1	884	agDAd	agDA@d	m:f:n		TODO	init
 1	885	agnA	agnA	ICF:agni		NTD	init
-3	886	agnAmarutO	agnA-marutO	INFLECTID=m1d,STEM=agnAmarut		TODO	init:parent=agnA
-3	887	agnAvizRU	agnA-vizRU	INFLECTID=m1d,STEM=agnAvizRu		TODO	init:parent=agnA
+3	886	agnAmarutO	agnA-marutO	INFLECTID=m1d,STEM=agnAmarut	agnA-marutO	DONE	cpd_stemderiv:marutO<dual of marut
+3	887	agnAvizRU	agnA-vizRU	INFLECTID=m1d,STEM=agnAvizRu	agnA-vizRU	DONE	cpd_stemderiv:vizRU<-viz(root)
 2	888	agnAyI	agnAyI	f	agnAyI	DONE	noparts
 1	890	agni	agni	m	agni	DONE	noparts
 1E	897.1	agni	agni	NONE		NTD	init
@@ -1143,10 +1143,10 @@
 3	1152	agnihvara	agni-hvara	m:f:n	agni-hvara	DONE	cpd1
 3	1153	agnID	agnI@D	m	agni+iD	DONE	srs2
 4	1154	agnIDra	agnI@Dra	m	agnID+ra	DONE	+wsfx1:ra
-3	1155	agnIndrO	agnI@ndrO	INFLECTID=m1d,STEM=agnIndra		TODO	init:parent=agni
+3	1155	agnIndrO	agnI@ndrO	INFLECTID=m1d,STEM=agnIndra	agni-indrO	DONE	cpd_stemderiv:indrO<dual of indra
 3	1156	agnInDana	agnI@nDana	n	agni+inDana	DONE	srs2
-3	1157	agnIparjanyO	agnI-parjanyO	INFLECTID=m1d,STEM=agnIparjanya		TODO	init:parent=agni
-3	1158	agnIvaruRO	agnI-varuRO	INFLECTID=m1d,STEM=agnIvaruRa		TODO	init:parent=agni
+3	1157	agnIparjanyO	agnI-parjanyO	INFLECTID=m1d,STEM=agnIparjanya	agnI-parjanyO	DONE	cpd_stemderiv:parjanyO<dual of parjanya
+3	1158	agnIvaruRO	agnI-varuRO	INFLECTID=m1d,STEM=agnIvaruRa	agnI-varuRO	DONE	cpd_stemderiv:varuRO<dual of varuRa
 3	1159	agnIzomA	agnI-zomA	INFLECTID=m1d,STEM=agnIzoma		TODO	init:parent=agni
 3	1161	agnIzomO	agnI-zomO	INFLECTID=m1d,STEM=agnIzoma		TODO	init:parent=agni
 4	1162	agnIzomapraRayana	agnI~zoma-praRayana	n		TODO	init:parent=agnIzomO
@@ -1314,8 +1314,8 @@
 3	1315	agregU	agre-gU	m:f:n	agre-gU	DONE	cpd1
 3	1316	agreRI	agre-RI	m		TODO	init:parent=agre
 3	1317	agretana	agre-tana	m:f:n	agre-tana	DONE	wsfx:tana:w1245
-3	1318	agredaDus	agre-daDus	m		TODO	init:parent=agre
-3	1318.1	agredaDus	agre-daDus	f		TODO	init:parent=agre
+3	1318	agredaDus	agre-daDus	m	agre-daDus	DONE	cpd_stemderiv:daDus<-DA(root)
+3	1318.1	agredaDus	agre-daDus	f	agre-daDus	DONE	cpd_stemderiv:daDus<-DA(root)
 3	1318.2	agrediDizu	agre—diDizu	NONE		NTD	init
 3	1319	agredaDizu	agre-daDizu	m	agre-daDizu	DONE	cpd1
 3	1319.1	agredaDizu	agre-daDizu	f	agre-daDizu	DONE	cpd1
@@ -1932,7 +1932,7 @@
 3	1960	ajatA	aja-tA	f	aja-tA	DONE	wsfx:tA:w1237
 3	1962	ajatva	aja—tva	NONE		NTD	init
 3	1963	ajAtva	ajA-tva	n	ajA-tva	DONE	cpd1:*
-3	1964	ajadaRqI	aja-daRqI	f		TODO	init:parent=aja
+3	1964	ajadaRqI	aja-daRqI	f	aja-daRqI	DONE	cpd_stemderiv:daRqI<-daRqa(gen)
 3	1965	ajadevatA	aja-devatA	f	aja-devatA	DONE	cpd1
 3	1966	ajanAmaka	aja-nAmaka	m	aja-nAmaka	DONE	cpd1
 3	1967	ajapa	aja-pa	m	aja-pa	DONE	cpd1
@@ -1973,7 +1973,7 @@
 3	2010	ajAjIva	ajA-jIva	m	ajA-jIva	DONE	cpd1:*
 3	2011	ajAtOlvali	ajA-tOlvali	m	ajA-tOlvali	DONE	cpd1:*
 3	2012	ajAda	ajA@da	m	aja+ada,aja+Ada	DONE	srs2?
-3	2013	ajAdanI	ajA@danI	f		TODO	init:parent=aja
+3	2013	ajAdanI	ajA@danI	f	aja-adanI	DONE	cpd_stemderiv:adanI<-adana(gen)
 3	2014	ajAdi	ajAdi	NONE		NTD	init
 3	2015	ajAntrI	ajA@ntrI	f	aja+antrI	DONE	srs2
 3	2016	ajApayas	ajA-payas	n	ajA-payas	DONE	cpd1:*
@@ -3774,7 +3774,7 @@
 2	3822	adma	adma	ICF:adman		NTD	init
 3	3823	admasad	adma-sad	m	adma-sad	DONE	cpd1
 3	3824	admasadya	adma-sadya	n	adma-sadya	DONE	cpd1
-3	3825	admasadvan	adma-sadvan	m:f:n		TODO	init:parent=adma
+3	3825	admasadvan	adma-sadvan	m:f:n	adma-sadvan	DONE	cpd_stemderiv:sadvan<-sad(root)
 2	3826	admani	admani	m	admani	DONE	noparts
 2	3827	admara	admara	m:f:n	admara	DONE	noparts
 2	3828	adya	adya	m:f:n	adya	DONE	noparts
@@ -4465,7 +4465,7 @@
 2B	4492	aDIyAna	aDIyAna	NONE		NTD	init
 2	4493	aDyayana	aDy-ayana	n	aDy-ayana	DONE	pfx1:aDy
 3	4493.2	aDyayanasaMvftti	aDyayana-saMvftti	f	aDyayana-saMvftti	DONE	cpd1
-3	4494	aDyayanatapasI	aDy-ayana-tapasI	n		TODO	init:parent=aDyayana
+3	4494	aDyayanatapasI	aDy-ayana-tapasI	n	aDyayana-tapasI	DONE	cpd_stemderiv:tapasI<-tapasa(gen)
 3	4495	aDyayanapuRya	aDy-ayana-puRya	n	aDyayana-puRya	DONE	cpd1
 2	4496	aDyayanIya	aDy-ayanIya	m:f:n	aDy-ayanIya	DONE	pfx1:aDy
 2	4497	aDyApaka	aDy-Apaka	m:f:n	aDy-Apaka	DONE	pfx1:aDy
@@ -6469,7 +6469,7 @@
 3	6527	anunAsikalopa	anu-nAsika-lopa	m	anunAsika-lopa	DONE	cpd1
 3	6528	anunAsikAdi	anunAsikA@di	m	anunAsika+Adi	DONE	srs2
 3	6529	anunAsikAnta	anunAsikA@nta	m	anunAsika+anta,anunAsika+Anta	DONE	srs2?
-3	6530	anunAsikopaDa	anunAsiko@paDa	m:f:n		TODO	init:parent=anunAsika
+3	6530	anunAsikopaDa	anunAsiko@paDa	m:f:n	anunAsika-upaDa	DONE	cpd_stemderiv:upaDa<-upa+DA(pfxderiv)
 1	6532	anunikram	anunikram	VERB:K		NTD	init
 1	6533	anunikz	anunikz	VERB:K		NTD	init
 1	6534	anunitud	anunitud	VERB:K		NTD	init
@@ -10426,9 +10426,9 @@
 1	10409	aponaptf	apo-naptf	NONE		NTD	init
 1	10410	apoB	apoB	NONE		NTD	init
 2	10411	apobDa	apo@bDa	m:f:n		TODO	init:parent=apoB
-2	10412	apomBana	apo@mBana	n		TODO	init:parent=apoB
+2	10412	apomBana	apo@mBana	n	apA-umBana	DONE	cpd_stemderiv:umBana<-uB(root)
 1	10413	aporRu	aporRu	VERB:P		NTD	init
-2	10414	aporRavana	apo@rRavana	n		TODO	init:parent=aporRu:VERB
+2	10414	aporRavana	apo@rRavana	n	apA-UrRavana	DONE	cpd_stemderiv:UrRavana<-vf(root)
 1	10415	apoz	apoz	NONE		NTD	init
 1	10416	apoh	apoh	VERB:P		NTD	init
 2	10417	apoha	apo@ha	m	apa+Uha	DONE	srs3
@@ -13656,7 +13656,7 @@
 3	13993.1	amalAnvaya	a-ma~lA@nvaya	m:f:n	amala+anvaya	DONE	srs2
 3	13993.2	amalAnvaya	a-ma—lAnvaya	NONE		NTD	init
 3	13994	amalIkf	amalIkf	VERB:K		NTD	init
-3	13995	amalodarI	amalo@darI	f		TODO	init:parent=amala
+3	13995	amalodarI	amalo@darI	f	amala-udarI	DONE	cpd_stemderiv:udarI<-ud+f(pfxderiv)
 2	13996	amalaya	amalaya	VERB:N		NTD	init
 2	13997	amalina	a-malina	m:f:n	a-malina	DONE	cpd_nan
 3	13998	amalinaDI	a-malina-DI	m:f:n	amalina-DI	DONE	cpd1
@@ -14309,7 +14309,7 @@
 3	14585.1	amBojabanDu	amBo-ja-banDu	m	amBo-ja-banDu	DONE	cpd3
 3	14586	amBojayoni	amBo-ja-yoni	m	amBo-ja-yoni	DONE	cpd3
 3	14586.1	amBojavadanA	amBo-ja-vadanA	f	amBo-ja-vadanA	DONE	cpd3
-3	14587	amBojinI	amBo-jinI	f		TODO	init:parent=amBo
+3	14587	amBojinI	amBo-jinI	f	amBo-jinI	DONE	cpd_stemderiv:jinI<-jina(gen)
 3	14588.1	amBoda	amBo-da	m	amBo-da	DONE	cpd1
 3	14589	amBoDara	amBo-Dara	m	amBo-Dara	DONE	cpd1
 3	14590	amBoDi	amBo-Di	m	amBo-Di	DONE	cpd1
@@ -15545,7 +15545,7 @@
 3	15814	arRavamala	arRava-mala	n	arRava-mala	DONE	cpd1
 3	15815	arRavayAna	arRava-yAna	n	arRava-yAna	DONE	cpd1
 3	15816	arRavavarRana	arRava-varRana	n	arRava-varRana	DONE	cpd1
-3	15816.1	arRavaSakkarI	arRava-SakkarI	f		TODO	init:parent=arRava
+3	15816.1	arRavaSakkarI	arRava-SakkarI	f	arRava-SakkarI	DONE	cpd_stemderiv:SakkarI<-Sakkara(gen)
 3	15817	arRavasaridASrita	arRava-sarid-ASrita	m:f:n	arRava-saridASrita	DONE	cpd1
 3	15818	arRavAnta	arRavA@nta	m	arRava+anta,arRava+Anta	DONE	srs2?
 3	15819	arRavodBava	arRavo@dBava	m	arRava+udBava	DONE	srs2
@@ -16017,7 +16017,7 @@
 3	16292	arDArDa	arDA@rDa	m:f:n	arDa+arDa,arDa+ArDa	DONE	srs2?
 4	16293	arDArDaBAga	arDA@rDa-BAga	m	arDArDa-BAga	DONE	cpd1
 4	16294	arDArDahAni	arDA@rDa-hAni	f	arDArDa-hAni	DONE	cpd1
-3	16295	arDAvaBeda	arDA@vaBeda	m		TODO	init:parent=arDa
+3	16295	arDAvaBeda	arDA@vaBeda	m	arDa-avaBeda	DONE	cpd_stemderiv:avaBeda<-ava+Bid(pfxderiv)
 3	16295.1	arDAvaBedaka	arDAvaBedaka	NONE		NTD	init
 3	16299	arDAvalIQa	arDA@valIQa	m:f:n	arDa+avalIQa	DONE	srs2
 3	16300	arDAvaSeza	arDA@vaSeza	m:f:n	arDa+avaSeza	DONE	srs2
@@ -19560,7 +19560,7 @@
 3	20062	aSvahfdaya	aSva-hfdaya	n	aSva-hfdaya	DONE	cpd1
 3B	20063	aSvahfdayA	aSva-hfdayA	f	aSvahfdayA	DONE	gender:f of aSvahfdaya
 3	20064	aSvAkza	aSvA@kza	m	aSva+akza,aSva+Akza	DONE	srs2?
-3	20065	aSvAjanI	aSvA@janI	f		TODO	init:parent=aSva
+3	20065	aSvAjanI	aSvA@janI	f	aSva-ajanI	DONE	cpd_stemderiv:ajanI<-ajana(gen)
 3	20065.1	aSvAjAneya	aS—vAjAneya	NONE		NTD	init
 3	20066	aSvAdi	aSvAdi	NONE		NTD	init
 3	20067	aSvADika	aSvA@Dika	m:f:n	aSva+aDika	DONE	srs2
@@ -19823,7 +19823,7 @@
 4	20311	azwANgahfdaya	azwA@Nga-hfdaya	n	azwANga-hfdaya	DONE	cpd1
 4	20312	azwANgArGya	azwA@N~gA@rGya	n	azwANga+arGya,azwANga+ArGya	DONE	srs2?
 4	20312.1	azwANgopeta	azwA@N~go@pe@ta	m:f:n	azwANga+upeta	DONE	srs2
-3	20313	azwADyAyI	azwA@DyAyI	f		TODO	init:parent=azwa
+3	20313	azwADyAyI	azwA@DyAyI	f	azwa-aDyAyI	DONE	cpd_stemderiv:aDyAyI<-aDyAya(gen)
 3	20315	azwAra	azwA@ra	m:f:n	azwa+ara,azwa+Ara	DONE	srs2?
 4	20316	azwAracakravat	azwA@ra-cakra-vat	m:f:n	azwAra-cakravat	DONE	cpd1
 3	20317	azwASIti	azwA@SIti	LEXID=card,STEM=azwASIti	azwa+aSIti	DONE	srs2
@@ -19882,7 +19882,7 @@
 1	20369	asaMyukta	a-saMyukta	m:f:n	a-saMyukta	DONE	cpd_nan
 2	20371	asaMyoga	a-saMyoga	m	a-saMyoga	DONE	cpd_nan
 2B	20374	asaMyoga	a-saMyoga	m:f:n	asaMyoga	DONE	gender:m of asaMyoga
-3	20374.1	asaMyogopaDa	a-saMyogo@paDa	m:f:n		TODO	init:parent=asaMyoga
+3	20374.1	asaMyogopaDa	a-saMyogo@paDa	m:f:n	asaMyoga-upaDa	DONE	cpd_stemderiv:upaDa<-upa+DA(pfxderiv)
 1	20375	asaMyuta	a-saMyuta	m:f:n	a-saMyuta	DONE	cpd_nan
 1B	20377	asaMyuta	a-saMyuta	m	asaMyuta	DONE	gender:m of asaMyuta
 1	20378	asaMroDa	a-saMroDa	m	a-saMroDa	DONE	cpd_nan
@@ -20878,7 +20878,7 @@
 3	21412.3	asTisaMGAta	asTi-saMGAta	m	asTi-saMGAta	DONE	cpd1
 3	21412.4	asTisaMnahana	asTi—saMnahana	NONE		NTD	init
 3	21413	asTisaMhAra	asTi-saMhAra	m	asTi-saMhAra	DONE	cpd1
-3	21414	asTisaMhArI	asTi-saMhArI	f		TODO	init:parent=asTi
+3	21414	asTisaMhArI	asTi-saMhArI	f	asTi-saMhArI	DONE	cpd_stemderiv:saMhArI<-saMhAra(gen)
 3	21415	asTisaMhAraka	asTi-saMhAraka	m	asTi-saMhAraka	DONE	cpd1
 3	21417	asTisaMcaya	asTi-saMcaya	m	asTi-saMcaya	DONE	cpd1
 3	21418	asTisaMcayana	asTi-saMcayana	n	asTi-saMcayana	DONE	cpd1
@@ -21309,7 +21309,7 @@
 3	21877	ahIndra	ahI@ndra	m	ahi+indra	DONE	srs2
 3	21878	ahIvatI	ahI-vatI	f	ahI-vatI*	DONE	cpd5
 3	21879	ahISvara	ahI@Svara	m	ahi+ISvara	DONE	srs2
-3	21880	ahyarzu	ahy-arzu	m:f:n		TODO	init:parent=ahi
+3	21880	ahyarzu	ahy-arzu	m:f:n	ahy-arzu	DONE	cpd_stemderiv:arzu<-fz(root)
 2	21881	ahirbuDnyas	ahir buDnyas	m	ahir buDnyas	DONE	noparts
 2	21884	ahirbuDnya	ahir-buDnya	m		TODO	init:parent=ahi
 2B	21886	ahirbuDnya	ahir-buDnya	n	ahirbuDnya	DONE	gender:n of ahirbuDnya
@@ -25654,7 +25654,7 @@
 2	26903	Aloka	A-loka	m	A-loka	DONE	pfx1:A
 3	26911	Alokakara	A-loka-kara	m:f:n	Aloka-kara	DONE	cpd1
 3B	26911.1	Alokakara	A-loka-kara	m	Alokakara	DONE	gender:m of Alokakara
-3	26912	AlokagadADarI	A-loka-gadADarI	f		TODO	init:parent=Aloka
+3	26912	AlokagadADarI	A-loka-gadADarI	f	Aloka-gadADarI	DONE	cpd_stemderiv:gadADarI<-gadADara(gen)
 3	26913	AlokapaTa	A-loka-paTa	m	Aloka-paTa	DONE	cpd1
 3	26914	AlokamArga	A-loka-mArga	m	Aloka-mArga	DONE	cpd1
 3	26915	Alokavat	A-loka-vat	m:f:n	Aloka-vat	DONE	wsfx:vat:w1233
@@ -27348,7 +27348,7 @@
 3	28975	indraGoza	indra-Goza	m	indra-Goza	DONE	cpd1
 3	28976	indracandana	indra-candana	n	indra-candana	DONE	cpd1
 3	28977	indracApa	indra-cApa	m:n	indra-cApa	DONE	cpd1
-3	28978	indracirBiwI	indra-cirBiwI	f		TODO	init:parent=indra
+3	28978	indracirBiwI	indra-cirBiwI	f	indra-cirBiwI	DONE	cpd_stemderiv:cirBiwI<-cirBiwa(gen)
 3	28979	indracCanda	indra-cCanda	m	indra-Canda	DONE	cpd1:+cC
 3	28980	indraja	indra-ja	m	indra-ja	DONE	cpd1
 3	28981	indrajatu	indra-jatu	n	indra-jatu	DONE	cpd1
@@ -30145,7 +30145,7 @@
 3	32212	udakeviSIrRa	udake-viSIrRa	m:f:n	udake+viSIrRa	DONE	cpd1a:udake<-udaka
 3	32213	udakeSaya	udake-Saya	m:f:n	udake+Saya	DONE	cpd1a:udake<-udaka
 3	32213.1	udakotsecana	uda~ko@tsecana	n	udaka+utsecana	DONE	srs2
-3	32214	udakodaYjana	udako@daYjana	n		TODO	init:parent=udaka
+3	32214	udakodaYjana	udako@daYjana	n	udaka-udaYjana	DONE	cpd_stemderiv:udaYjana<-ud+aYj(pfxderiv)
 3	32215	udakodara	udako@dara	n	udaka+udara	DONE	srs2
 3	32216	udakodarin	udakodarin	m:f:n	udakodarin	DONE	noparts
 3	32217	udakopasparSana	udako@pasparSana	n	udaka+upasparSana	DONE	srs2
@@ -31532,7 +31532,7 @@
 1	34051	unmfj	unmfj	VERB:K		NTD	init
 2	34052	unmArjana	un-mArjana	m:f:n	un-mArjana	DONE	pfx1:un
 2	34053	unmArjita	un-mArjita	m:f:n	un-mArjita	DONE	pfx1:un
-2	34054	unmfjAvamfjA	unmfjA@vamfjA	f		TODO	init:parent=unmfj:VERB
+2	34054	unmfjAvamfjA	unmfjA@vamfjA	f	unmfja-avamfjA	DONE	cpd_stemderiv:avamfjA<-ava+mfj(pfxderiv)
 2	34055	unmfzwa	un-mfzwa	m:f:n	un-mfzwa	DONE	pfx1:un
 1	34057	unmfd	unmfd	VERB:K		NTD	init
 2	34058	unmarda	un-marda	m	un-marda	DONE	pfx1:un
@@ -32865,7 +32865,7 @@
 1	35794	upaviD	upaviD	VERB:K		NTD	init
 1	35795	upavindu	upa-vindu	NONE		NTD	init
 1	35796	upavinDya	upa-vinDya	m	upa-vinDya	DONE	pfx1:upa
-2	35796.1	upavinDyAdrA	upa-vinDyA@drA	ind		TODO	init:parent=upavinDya
+2	35796.1	upavinDyAdrA	upa-vinDyA@drA	ind	upavinDya-AdrA	DONE	cpd_stemderiv:AdrA<-A+dF(pfxderiv)
 1	35797	upavipASam	upa-vipASam	NONE		NTD	init
 1	35798	upavimokam	upa-vi-mokam	NONE		NTD	init
 1	35799	upaviS	upaviS	VERB:K		NTD	init
@@ -34959,7 +34959,7 @@
 3	38252	UrDvaveRIDara	UrDva-veRI-Dara	m:f:n	UrDva-veRI-Dara	DONE	cpd3
 3B	38253	UrDvaveRIDarA	UrDva-veRI-DarA	f	UrDvaveRIDarA	DONE	gender:f of UrDvaveRIDara
 3	38254	UrDvaSAyin	UrDva-SAyin	m	UrDva-SAyin	DONE	cpd1
-3	38254.1	UrDvaSuzI	UrDva-SuzI	f		TODO	init:parent=UrDva
+3	38254.1	UrDvaSuzI	UrDva-SuzI	f	UrDva-SuzI	DONE	cpd_stemderiv:SuzI<-Suza(gen)
 3	38255	UrDvaSocis	UrDva-Socis	m:f:n	UrDva-Socis	DONE	cpd1
 3	38256	UrDvaSoDana	UrDva-SoDana	n	UrDva-SoDana	DONE	cpd1
 3	38257	UrDvaSozam	UrDva—Sozam	NONE		NTD	init
@@ -35273,7 +35273,7 @@
 4	38617.2	ftvikpaTa	ftv-ik-paTa	m	ftvik-paTa	DONE	cpd1
 4	38617.3	ftvikPala	ftv-ik-Pala	n	ftvik-Pala	DONE	cpd1
 4	38617.31	ftvigASis	ftvig-ASis	f	ftvik-ASis	DONE	cpd3:ftvig<-ftvik(sandhi)
-3	38618	ftvij	ftv-ij	m:f:n		TODO	init:parent=ftu
+3	38618	ftvij	ftv-ij	m:f:n	ftv-ij	DONE	cpd_stemderiv:ij<-yaj(root)
 3B	38619	ftvij	ftv-ij	m	ftvij	DONE	gender:m of ftvij
 2	38620	ftuTA	ftuTA	ind	ftuTA	DONE	noparts
 2	38621	fte	fte	ind	fte	DONE	noparts
@@ -35683,7 +35683,7 @@
 3	39077	fzicAndrAyaRa	fzi-cAndrAyaRa	n	fzi-cAndrAyaRa	DONE	cpd1
 3	39078	fzicodana	fzi-codana	m:f:n	fzi-codana	DONE	cpd1
 3	39079	fzicCandas	fzi-cCandas	n	fzi-Candas	DONE	cpd1:+cC
-3	39080	fzijANgalikI	fzi-jANgalikI	f		TODO	init:parent=fzi
+3	39080	fzijANgalikI	fzi-jANgalikI	f	fzi-jANgalikI	DONE	cpd_stemderiv:jANgalikI<-jANgalika(gen)
 3	39081	fzitarpaRa	fzi-tarpaRa	n	fzi-tarpaRa	DONE	cpd1
 3	39084	fzitIrTa	fzi-tIrTa	n	fzi-tIrTa	DONE	cpd1
 3	39085	fzitva	fzi-tva	n	fzi-tva	DONE	wsfx:tva:w1239
@@ -36451,7 +36451,7 @@
 4	39898	ekASrayaguRa	ekA@Sraya-guRa	m	ekASraya-guRa	DONE	cpd5
 4	39898.1	ekASritaguRa	ekASrita—guRa	NONE		NTD	init
 3	39901	ekAzwakA	ekA@zwakA	f	eka+azwakA,eka+AzwakA*	DONE	srs2?
-3	39902	ekAzwI	ekA@zwI	f		TODO	init:parent=eka
+3	39902	ekAzwI	ekA@zwI	f	eka-azwI	DONE	cpd_stemderiv:azwI<-aS(root)
 3	39903	ekAzWIla	ekA@zWIla	m	eka+azWIla	DONE	srs2
 3B	39904	ekAzWIlA	ekA@zWIlA	f	ekAzWIlA	DONE	gender:f of ekAzWIla
 3B	39905	ekAzWIlA	ekAzWIlA	NONE		NTD	init
@@ -38086,7 +38086,7 @@
 3	41622	kaNkapattrin	kaNka~pattrin	m:f:n	kaNka-pattrin	DONE	cpd1:+fauxcpd
 3	41623	kaNkaparvan	kaNka-parvan	m	kaNka-parvan	DONE	cpd1
 3	41623.1	kaNkaparvan	kaNka—parvan	NONE		NTD	init
-3	41624	kaNkapfzWI	kaNka-pfzWI	f		TODO	init:parent=kaNka
+3	41624	kaNkapfzWI	kaNka-pfzWI	f	kaNka-pfzWI	DONE	cpd_stemderiv:pfzWI<-pfzWa(gen)
 3	41625	kaNkamAlA	kaNka-mAlA	f	kaNka-mAlA	DONE	cpd1
 3	41626	kaNkamuKa	kaNka-muKa	m:f:n	kaNka-muKa	DONE	cpd1
 3	41626.1	kaNkaraNka	kaNka-raNka	m	kaNka-raNka	DONE	cpd1
@@ -38989,7 +38989,7 @@
 3	42711.1	kaTAcCala	kaTA-cCala	n	kaTA-Cala	DONE	cpd1:+cC
 3	42712	kaTAjava	kaTA-java	m	kaTA-java	DONE	cpd1
 3	42712.1	kaTAtrayI	kaTA-trayI	f	kaTA-trayI	DONE	cpd1
-3	42713	kaTAdi	kaTA~di	m		TODO	init:parent=kaTA
+3	42713	kaTAdi	kaTA~di	m	kaTA-di	DONE	cpd_stemderiv:di<-dA,dad(root)
 3	42714	kaTAnurAga	kaTA@~nurAga	m	kaTA+anurAga	DONE	srs2
 3	42715	kaTAnta	kaTA@~nta	m	kaTA+anta,kaTA+Anta	DONE	srs2?
 3	42716	kaTAntara	kaTA@~ntara	n	kaTA+antara,kaTA+Antara	DONE	srs2?
@@ -39602,7 +39602,7 @@
 3	43399	kapAlanAlikA	kapAla-nAlikA	f	kapAla-nAlikA	DONE	cpd1
 3	43400	kapAlapARitva	kapAla-pARi-tva	n	kapAla-pARi-tva	DONE	cpd3
 3	43401	kapAlapASin	kapAla~pASin	m:f:n	kapAla-pASin	DONE	cpd1:+fauxcpd
-3	43402	kapAlaBAtI	kapAla-BAtI	f		TODO	init:parent=kapAla
+3	43402	kapAlaBAtI	kapAla-BAtI	f	kapAla-BAtI	DONE	cpd_stemderiv:BAtI<-BA(root)
 3	43403	kapAlaBft	kapAla-Bft	m	kapAla-Bft	DONE	cpd1
 3	43404	kapAlamAlA	kapAla-mAlA	f	kapAla-mAlA	DONE	cpd1
 3	43405	kapAlamAlin	kapAla~mAlin	m:f:n	kapAla-mAlin	DONE	cpd1:+fauxcpd
@@ -40459,9 +40459,9 @@
 3	44288	karaBapriya	karaBa-priya	m	karaBa-priya	DONE	cpd1
 3B	44289	karaBapriyA	karaBa-priyA	f	karaBapriyA	DONE	gender:f of karaBapriya
 3	44290	karaBavallaBa	karaBa-vallaBa	m	karaBa-vallaBa	DONE	cpd1
-3	44291	karaBAdanI	karaBA@danI	f		TODO	init:parent=karaBa
+3	44291	karaBAdanI	karaBA@danI	f	karaBa-adanI	DONE	cpd_stemderiv:adanI<-adana(gen)
 3	44292	karaBAzwaka	karaBA@zwaka	n	karaBa+azwaka,karaBa+Azwaka	DONE	srs2?
-3	44293	karaBorU	karaBo@rU	f		TODO	init:parent=karaBa
+3	44293	karaBorU	karaBo@rU	f	karaBa-urU	DONE	cpd_stemderiv:urU<-vf(root)
 2	44294	karaBaka	karaBaka	m	karaBaka	DONE	noparts
 2	44296	karaBin	karaBin	m	karaBin	DONE	noparts
 2	44296.1	karaBIya	karaBIya	m:f:n	karaBIya	DONE	noparts
@@ -41765,7 +41765,7 @@
 2	45785	kalaSi	kalaSi	f	kalaSi	DONE	noparts
 2	45788	kalaSI	kalaSI	f	kalaSI	DONE	noparts
 3	45789	kalaSIkaRWa	kalaSI-kaRWa	m	kalaSI-kaRWa	DONE	cpd1
-3	45790	kalaSIpadI	kalaSI-padI	f		TODO	init:parent=kalaSI
+3	45790	kalaSIpadI	kalaSI-padI	f	kalaSI-padI	DONE	cpd_stemderiv:padI<-pad(root)
 3	45791	kalaSImuKa	kalaSI-muKa	m	kalaSI-muKa	DONE	cpd1
 3	45792	kalaSIsuta	kalaSI-suta	m	kalaSI-suta	DONE	cpd1
 1	45793	kalasa	kalasa	NONE		NTD	init
@@ -42421,7 +42421,7 @@
 3	46541.1	kavikaRWABaraRa	kavi-kaRWA@BaraRa	n	kavi-kaRWABaraRa	DONE	cpd1
 3	46542	kavikamalasadman	kavi-kamala-sadman	m	kavi-kamala-sadman	DONE	cpd3
 3	46543	kavikarRapUrRa	kavi-karRa-pUrRa	m	kavi-karRa-pUrRa	DONE	cpd3
-3	46544	kavikarpawI	kavi-karpawI	f		TODO	init:parent=kavi
+3	46544	kavikarpawI	kavi-karpawI	f	kavi-karpawI	DONE	cpd_stemderiv:karpawI<-karpawa(gen)
 3	46545	kavikalpadruma	kavi-kalpa-druma	m	kavi-kalpadruma	DONE	cpd1
 3	46546	kavikalpalatA	kavi-kalpa-latA	f	kavi-kalpalatA	DONE	cpd1
 3	46547	kavikratu	kavi-kratu	m:f:n	kavi-kratu	DONE	cpd1
@@ -42466,7 +42466,7 @@
 3	46586	kavilASikA	kavi-lASikA	f		TODO	init:parent=kavi
 3	46587	kavilAsikA	kavi-lAsikA	f	kavi-lAsikA	DONE	cpd1
 3	46588	kavivallaBa	kavi-vallaBa	m	kavi-vallaBa	DONE	cpd1
-3	46589	kavivfDa	kavi-vfDa	m:f:n		TODO	init:parent=kavi
+3	46589	kavivfDa	kavi-vfDa	m:f:n	kavi-vfDa	DONE	cpd_stemderiv:vfDa<-vfD(root)
 3	46590	kavivfzan	kavi-vfzan	m	kavi-vfzan	DONE	cpd1
 3	46591	kaviSasta	kavi-Sasta	m:f:n	kavi-Sasta	DONE	cpd1
 3	46592	kaviSikzA	kavi-SikzA	m	kavi-SikzA	DONE	cpd1
@@ -42927,7 +42927,7 @@
 4	47096.2	kAkAkzivat	kAkA@kzi-vat	ind	kAkAkzi-vat	DONE	wsfx:vat:w1233
 3	47098	kAkANgA	kAkA@NgA	f	kAka+aNgA,kAka+ANgA	DONE	srs2?
 3	47099	kAkANgI	kAkA@NgI	f	kAka+aNgI,kAka+ANgI	DONE	srs2?
-3	47100	kAkAYcI	kAkA@YcI	f		TODO	init:parent=kAka
+3	47100	kAkAYcI	kAkA@YcI	f	kAka-aYcI	DONE	cpd_stemderiv:aYcI<-aYca(gen)
 3	47102	kAkARqa	kAkA@Rqa	m	kAka+aRqa,kAka+ARqa	DONE	srs2?
 3B	47105	kAkARqA	kAkA@RqA	f	kAkARqA	DONE	gender:f of kAkARqa
 3B	47106	kAkARqA	kAkARqA	NONE		NTD	init
@@ -42935,8 +42935,8 @@
 3	47108	kAkARqaka	kAkA@Rqaka	m	kAka+aRqaka	DONE	srs2
 3B	47109	kAkARqakA	kAkA@RqakA	f	kAkARqakA	DONE	gender:f of kAkARqaka
 3	47110	kAkARqolA	kAkA@RqolA	f		TODO	init:parent=kAka
-3	47111	kAkAtanI	kAkA@tanI	f		TODO	init:parent=kAka
-3	47112	kAkAdanI	kAkA@danI	f		TODO	init:parent=kAka
+3	47111	kAkAtanI	kAkA@tanI	f	kAka-atanI	DONE	cpd_stemderiv:atanI<-atana(gen)
+3	47112	kAkAdanI	kAkA@danI	f	kAka-adanI	DONE	cpd_stemderiv:adanI<-adana(gen)
 3	47115	kAkAyu	kAkA@yu	m	kAka+Ayu	DONE	srs2
 3	47116	kAkAri	kAkA@ri	m	kAka+ari	DONE	srs2
 3	47117	kAkAsyA	kAkA@syA	f	kAka+asyA,kAka+AsyA	DONE	srs2?
@@ -43082,7 +43082,7 @@
 3	47307	kAcamaRi	kAca-maRi	m	kAca-maRi	DONE	cpd1
 3	47308	kAcamala	kAca-mala	n	kAca-mala	DONE	cpd1
 3	47310	kAcamAcI	kAca-mAcI	f	kAca-mAcI	DONE	cpd1
-3	47311	kAcamAlI	kAca-mAlI	f		TODO	init:parent=kAca
+3	47311	kAcamAlI	kAca-mAlI	f	kAca-mAlI	DONE	cpd_stemderiv:mAlI<-mAla(gen)
 3	47312	kAcamAza	kAca-mAza	m	kAca-mAza	DONE	cpd1
 3	47313	kAcalavaRa	kAca-lavaRa	n	kAca-lavaRa	DONE	cpd1
 3	47314	kAcavakayantra	kAca—vaka-yantra	NONE		NTD	init
@@ -43542,7 +43542,7 @@
 1	47804	kAnTaka	kAnTaka	n	kAnTaka	DONE	noparts
 2	47805	kAnTika	kAnTika	m:f:n	kAnTika	DONE	noparts
 1	47806	kAnTakya	kAnTakya	m	kAnTakya	DONE	noparts
-3	47807	kAnTakyAyanI	kAnTa~kyA@yanI	f		TODO	init:parent=kAnTakya
+3	47807	kAnTakyAyanI	kAnTa~kyA@yanI	f	kAnTakya-ayanI	DONE	cpd_stemderiv:ayanI<-ayana(gen)
 1	47808	kAnda	kAnda	NONE		NTD	init
 2	47809	kAndakAyana	kAndakAyana	m	kAndakAyana	DONE	noparts
 2	47810	kAndaki	kAndaki	m	kAndaki	DONE	noparts
@@ -43819,7 +43819,7 @@
 3	48117	kAmaprasTa	kAma-prasTa	m	kAma-prasTa	DONE	cpd1
 3	48118	kAmaprasTIya	kAma~prasTIya	m:f:n	kAmaprasTa+Iya	DONE	+wsfx1:Iya
 3	48119	kAmapri	kAma-pri	m		TODO	init:parent=kAma
-3	48120	kAmapriyakarI	kAma-priyakarI	f		TODO	init:parent=kAma
+3	48120	kAmapriyakarI	kAma-priyakarI	f	kAma-priyakarI	DONE	cpd_stemderiv:priyakarI<-priyakara(gen)
 3	48121	kAmaPala	kAma-Pala	m	kAma-Pala	DONE	cpd1
 3	48122	kAmabadDa	kAma-badDa	m:f:n	kAma-badDa	DONE	cpd1
 3B	48123	kAmabadDa	kAma-badDa	n	kAmabadDa	DONE	gender:n of kAmabadDa
@@ -43924,7 +43924,7 @@
 3B	48223	kAmAKyA	kAmA@KyA	f	kAmAKyA	DONE	gender:f of kAmAKya
 3B	48224	kAmAKyA	kAmAKyA	NONE		NTD	init
 4	48225	kAmAkuyatantra	kAmA@kuya-tantra	n		TODO	init:parent=kAmAKya
-3	48225.1	kAmAgAyin	kA~mA@gAyin	m:f:n		TODO	init:parent=kAma
+3	48225.1	kAmAgAyin	kA~mA@gAyin	m:f:n	kAma-AgAyin	DONE	cpd_stemderiv:AgAyin<-A+gE(pfxderiv)
 3	48226	kAmAgni	kAmA@gni	m	kAma+agni	DONE	srs2
 4	48227	kAmAgnisaMdIpana	kAmA@gni-saMdIpana	n	kAmAgni-saMdIpana	DONE	cpd1
 3	48228	kAmANkuSa	kAmA@NkuSa	m	kAma+aNkuSa	DONE	srs2
@@ -44389,7 +44389,7 @@
 1	48744	kArRAwaBAzA	kArRAwa-BAzA	f		TODO	init
 1	48745	kArta	kArta	m:f:n	kArta	DONE	noparts
 1	48746	kArta	kArta	m	kArta	DONE	noparts
-3	48748	kArtakOjapO	kArta-kOjapO	INFLECTID=m1d,STEM=kArtakOjapa		TODO	init:parent=kArta
+3	48748	kArtakOjapO	kArta-kOjapO	INFLECTID=m1d,STEM=kArtakOjapa	kArta-kOjapO	DONE	cpd_stemderiv:kOjapO<dual of kOjapa
 2	48749	kArtayaSa	kArtayaSa	n	kArtayaSa	DONE	noparts
 2	48750	kArtayuga	kArtayuga	m:f:n	kArtayuga	DONE	noparts
 2	48751	kArtavIrya	kArtavIrya	m	kArtavIrya	DONE	noparts
@@ -44784,7 +44784,7 @@
 3	49222	kAlAnusArin	kAlA@nusArin	m	kAla+anusArin	DONE	srs2
 3B	49223	kAlAnusAriRI	kAlA@nusAriRI	f	kAlAnusAriRI	DONE	gender:f of kAlAnusArin
 3	49224	kAlAnusArivA	kAlA@nusArivA	f		TODO	init:parent=kAla
-3	49225	kAlAnusArya	kAlA@nusArya	m:n		TODO	init:parent=kAla
+3	49225	kAlAnusArya	kAlA@nusArya	m:n	kAla-anusArya	DONE	cpd_stemderiv:anusArya<-anu+sf(pfxderiv)
 3B	49226	kAlAnusAryA	kAlA@nusAryA	f	kAlAnusAryA	DONE	gender:f of kAlAnusArya
 3B	49227	kAlAnusArya	kAlA@nusArya	m:n	kAlAnusArya	DONE	gender:m of kAlAnusArya
 3B	49228	kAlAnusArya	kAlAnusArya	NONE		NTD	init
@@ -47061,7 +47061,7 @@
 1B	51814	kuRi	kuRi	NONE		NTD	init
 1B	51815	kuRi	kuRi	NONE		NTD	init
 3	51816	kuRitva	kuRi-tva	n	kuRi-tva	DONE	wsfx:tva:w1239
-3	51817	kuRipadI	kuRi-padI	f		TODO	init:parent=kuRi
+3	51817	kuRipadI	kuRi-padI	f	kuRi-padI	DONE	cpd_stemderiv:padI<-pad(root)
 3	51818	kuRibAhu	kuRi-bAhu	m	kuRi-bAhu	DONE	cpd1
 2	51819	kuRika	kuRika	m	kuRika	DONE	noparts
 1	51820	kuRin	kuRin	m	kuRin	DONE	noparts
@@ -47266,7 +47266,7 @@
 2	52042	kuTita	kuTita	m:f:n	kuTita	DONE	noparts
 1	52043	kuTa	kuTa	m:f#A:n	kuTa	DONE	noparts
 1B	52044	kuTa	kuTa	m	kuTa	DONE	noparts
-3	52045	kuTodarI	kuTo@darI	f		TODO	init:parent=kuTa
+3	52045	kuTodarI	kuTo@darI	f	kuTa-udarI	DONE	cpd_stemderiv:udarI<-ud+f(pfxderiv)
 2	52046	kuTaka	kuTaka	m	kuTaka	DONE	noparts
 1	52047	kuTuma	kuTuma	m	kuTuma	DONE	noparts
 2	52048	kuTumi	kuTumi	m	kuTumi	DONE	noparts
@@ -47697,7 +47697,7 @@
 3	52538	kumBaDAnya	kumBa-DAnya	m:f:n	kumBa-DAnya	DONE	cpd1
 3	52538.1	kumBaDArikA	kumBa-DArikA	f	kumBa-DArikA	DONE	cpd1
 3	52539	kumBanABa	kumBa-nABa	m	kumBa-nABa	DONE	cpd1
-3	52540	kumBapadI	kumBa-padI	f		TODO	init:parent=kumBa
+3	52540	kumBapadI	kumBa-padI	f	kumBa-padI	DONE	cpd_stemderiv:padI<-pad(root)
 3	52541	kumBapAda	kumBa-pAda	m:f#padI:n	kumBa-pAda	DONE	cpd1
 3	52542	kumBaPalA	kumBa-PalA	f	kumBa-PalA	DONE	cpd1
 3	52543	kumBabAhu	kumBa-bAhu	m	kumBa-bAhu	DONE	cpd1
@@ -49351,7 +49351,7 @@
 3	54400	kftasambanDa	kfta-sambanDa	m:f:n	kfta-sambanDa	DONE	cpd1
 3	54401	kftasavya	kfta-savya	m:f:n	kfta-savya	DONE	cpd1
 3	54402	kftasApatnikA	kfta-sApatnikA	f	kfta-sApatnikA	DONE	cpd1:sApatnikA<-sApatnaka
-3	54403	kftasApatnI	kfta-sApatnI	f		TODO	init:parent=kfta
+3	54403	kftasApatnI	kfta-sApatnI	f	kfta-sApatnI	DONE	cpd_stemderiv:sApatnI<-sApatna(gen)
 3	54404	kftasApatnIkA	kfta-sApatnIkA	f		TODO	init:parent=kfta
 3	54405	kftastoma	kfta-stoma	m	kfta-stoma	DONE	cpd1
 3	54406	kftasTalA	kfta-sTalA	f	kfta-sTalA	DONE	cpd1
@@ -49419,7 +49419,7 @@
 3B	54474	kftABizeka	kftA@Bizeka	m	kftABizeka	DONE	gender:m of kftABizeka
 3B	54475	kftABizekA	kftA@BizekA	f	kftABizekA	DONE	gender:f of kftABizeka
 3	54476	kftABisaraRaveza	kftA@BisaraRa-veza	m:f:n	kfta+aBisaraRa-veza	DONE	srs2
-3	54476.1	kftAByanujYa	kf~tA@ByanujYa	m:f:n		TODO	init:parent=kfta
+3	54476.1	kftAByanujYa	kf~tA@ByanujYa	m:f:n	kfta-aByanujYa	DONE	cpd_stemderiv:aByanujYa<-aBy-anu+jYA(pfxderiv)
 3	54477	kftAByAsa	kftA@ByAsa	m:f:n	kfta+aByAsa	DONE	srs2
 3	54478	kftAya	kftA@ya	m	kfta+aya,kfta+Aya	DONE	srs2?
 3	54479	kftAyAsa	kftA@yAsa	m:f:n	kfta+AyAsa	DONE	srs2
@@ -49598,7 +49598,7 @@
 2	54686	kfti	kfti	f	kfti	DONE	noparts
 2B	54687	kfti	kfti	m:f	kfti	DONE	noparts
 1	54688	kfka	kfka	m	kfka	DONE	noparts
-3	54690	kfkadASU	kfka-dASU	m:f		TODO	init:parent=kfka
+3	54690	kfkadASU	kfka-dASU	m:f	kfka-dASU	DONE	cpd_stemderiv:dASU<-dAS(root)
 1	54691	kfkaRa	kfkaRa	m	kfkaRa	DONE	noparts
 2	54696	kfkaRIya	kfkaRIya	m:f:n	kfkaRIya	DONE	noparts
 2	54697	kfkaReyu	kfkaReyu	m	kfkaReyu	DONE	noparts
@@ -50167,7 +50167,7 @@
 3	55308	kfzRapakzIya	kfzRa~pakzIya	m:f:n	kfzRa-pakzIya	DONE	cpd1:+fauxcpd
 3	55309	kfzRapaRqita	kfzRa-paRqita	m	kfzRa-paRqita	DONE	cpd1
 3	55310.1	kfzRapadAmfta	kfzRa-padA@mfta	n	kfzRa-pada+amfta,kfzRa-pada+Amfta	DONE	cpd1:srs
-3	55311	kfzRapadI	kfzRa-padI	f		TODO	init:parent=kfzRa
+3	55311	kfzRapadI	kfzRa-padI	f	kfzRa-padI	DONE	cpd_stemderiv:padI<-pad(root)
 3	55312	kfzRaparRI	kfzRa-parRI	f	kfzRa-parRI	DONE	cpd1
 3	55313	kfzRapavi	kfzRa-pavi	m:f:n	kfzRa-pavi	DONE	cpd1
 3	55314	kfzRapAMsu	kfzRa-pAMsu	m:f:n	kfzRa-pAMsu	DONE	cpd1
@@ -50747,7 +50747,7 @@
 3	55972	keSamiSra	keSa-miSra	m:f#A:n	keSa-miSra	DONE	cpd1
 3	55973	keSamuzwi	keSa-muzwi	f	keSa-muzwi	DONE	cpd1
 3	55976	keSamuzwika	keSa-muzwika	m	keSa-muzwika	DONE	cpd1
-3	55977	keSayantrI	keSa-yantrI	f		TODO	init:parent=keSa
+3	55977	keSayantrI	keSa-yantrI	f	keSa-yantrI	DONE	cpd_stemderiv:yantrI<-yantra(gen)
 3	55978	keSaracanA	keSa-racanA	f	keSa-racanA	DONE	cpd1
 3	55979	keSaraYjana	keSa-raYjana	n	keSa-raYjana	DONE	cpd1
 3B	55980	keSaraYjana	keSa-raYjana	m	keSaraYjana	DONE	gender:m of keSaraYjana
@@ -52209,7 +52209,7 @@
 3	57627	krakacatvac	krakaca-tvac	m	krakaca-tvac	DONE	cpd1
 3	57628	krakacapattra	krakaca-pattra	m	krakaca-pattra	DONE	cpd1
 3	57629	krakacapad	krakaca-pad	m	krakaca-pad	DONE	cpd1
-3	57630	krakacapfzWI	krakaca-pfzWI	f		TODO	init:parent=krakaca
+3	57630	krakacapfzWI	krakaca-pfzWI	f	krakaca-pfzWI	DONE	cpd_stemderiv:pfzWI<-pfzWa(gen)
 3	57631	krakacavyavahAra	krakaca-vyavahAra	m	krakaca-vyavahAra	DONE	cpd1
 2	57632	krAkacika	krAkacika	m	krAkacika	DONE	noparts
 2	57633	krAkacya	krAkacya	m:f:n	krAkacya	DONE	noparts
@@ -52419,7 +52419,7 @@
 2	57896	krAmaRa	krAmaRa	n	krAmaRa	DONE	noparts
 2	57897	krAmat	krAmat	m:f:n	krAmat	DONE	noparts
 2	57898	krAmika	krAmika	m:f:n	krAmika	DONE	noparts
-2	57899	krAmetaraka	krAme@taraka	m:f:n		TODO	init:parent=kram:VERB
+2	57899	krAmetaraka	krAme@taraka	m:f:n	krAma-itaraka	DONE	cpd_stemderiv:itaraka<-itara(gen)
 1	57900	krami	krami	NONE		NTD	init
 1	57901	kramu	kramu	m	kramu	DONE	noparts
 2	57903	kramuka	kramuka	m	kramuka	DONE	noparts
@@ -52929,7 +52929,7 @@
 3	58489.2	krOYcanizUdana	krOYca-nizUdana	m	krOYca-nizUdana	DONE	cpd1
 3	58490	krOYcapakza	krOYca-pakza	m:f:n	krOYca-pakza	DONE	cpd1
 3	58491	krOYcapadA	krOYca-padA	f	krOYca-padA	DONE	cpd1:padA<-pada
-3	58492	krOYcapadI	krOYca-padI	f		TODO	init:parent=krOYca
+3	58492	krOYcapadI	krOYca-padI	f	krOYca-padI	DONE	cpd_stemderiv:padI<-pad(root)
 3	58493	krOYcapura	krOYca-pura	n	krOYca-pura	DONE	cpd1
 3	58494	krOYcabanDam	krOYca-banDam	ind	krOYca-banDa	DONE	cpd1:+m
 3	58495	krOYcabraDna	krOYca-braDna	m	krOYca-braDna	DONE	cpd1
@@ -54172,7 +54172,7 @@
 4	59960	kzudrapaSumat	kzudra-paSu-mat	m:f:n	kzudrapaSu-mat	DONE	wsfx:mat:w1235
 3	59961	kzudrapAzARaBedaka	kzudra-pAzARa-Bedaka	m	kzudra-pAzARaBedaka	DONE	cpd1
 3	59962	kzudrapAzARaBedA	kzudra-pAzARa-BedA	f	kzudra-pAzARaBedA	DONE	cpd1:pAzARaBedA<-pAzARaBeda
-3	59963	kzudrapAzARaBedI	kzudra-pAzARa-BedI	f		TODO	init:parent=kzudra
+3	59963	kzudrapAzARaBedI	kzudra-pAzARa-BedI	f	kzudra-pAzARaBedI	DONE	cpd_stemderiv:pAzARaBedI<-pAzARaBeda(gen)
 3	59964	kzudrapippalI	kzudra-pippalI	f	kzudra-pippalI	DONE	cpd1
 3	59965	kzudrapfzatI	kzudra-pfzatI	f	kzudra-pfzatI	DONE	cpd1
 3	59966	kzudrapotikA	kzudra-potikA	f	kzudra-potikA	DONE	cpd1
@@ -54471,7 +54471,7 @@
 3	60309	kzetraliptA	kzetra-liptA	f	kzetra-liptA	DONE	cpd1
 4	60310	kzetraliptIkaraRa	kzetra-li~ptI-karaRa	n		TODO	init:parent=kzetraliptA
 3	60311	kzetravasuDA	kzetra-vasuDA	f	kzetra-vasuDA	DONE	cpd1
-3	60311.1	kzetravitfRRI	kzetra-vitfRRI	f		TODO	init:parent=kzetra
+3	60311.1	kzetravitfRRI	kzetra-vitfRRI	f	kzetra-vitfRRI	DONE	cpd_stemderiv:vitfRRI<-vitfRRa(gen)
 3	60312	kzetravid	kzetra-vid	m:f:n	kzetra-vid	DONE	cpd1
 3B	60315	kzetravid	kzetra-vid	m	kzetravid	DONE	gender:m of kzetravid
 3B	60316	kzetravid	kzetra—vid	NONE		NTD	init
@@ -54483,7 +54483,7 @@
 3B	60325	kzetrasamBavA	kzetra-samBavA	f	kzetrasamBavA	DONE	gender:f of kzetrasamBava
 3	60326	kzetrasamBUta	kzetra-samBUta	m	kzetra-samBUta	DONE	cpd1
 3	60327	kzetrasAti	kzetra-sAti	f	kzetra-sAti	DONE	cpd1
-3	60328	kzetrasADas	kzetra-sADas	m		TODO	init:parent=kzetra
+3	60328	kzetrasADas	kzetra-sADas	m	kzetra-sADas	DONE	cpd_stemderiv:sADas<-sAD(root)
 3	60328.2	kzetrasiMha	kzetra-siMha	m	kzetra-siMha	DONE	cpd1
 3	60328.3	KetasiMha	Keta—siMha	NONE		NTD	init
 3	60329	kzetrasImA	kzetra-sImA	f	kzetra-sImA	DONE	cpd1
@@ -56328,7 +56328,7 @@
 3	62392	gajavara	gaja-vara	m	gaja-vara	DONE	cpd1
 3	62393	gajavallaBA	gaja-vallaBA	f	gaja-vallaBA	DONE	cpd1
 3	62395	gajavAja	gaja-vAja	n	gaja-vAja	DONE	cpd1
-3	62396	gajavikASI	gaja-vikASI	f		TODO	init:parent=gaja
+3	62396	gajavikASI	gaja-vikASI	f	gaja-vikASI	DONE	cpd_stemderiv:vikASI<-vikASa(gen)
 3	62397	gajavilasitA	gaja-vilasitA	f	gaja-vilasitA	DONE	cpd1
 3	62398	gajavITi	gaja-vITi	f	gaja-vITi	DONE	cpd1
 3	62399	gajavITI	gaja-vITI	f	gaja-vITI	DONE	cpd1
@@ -56996,7 +56996,7 @@
 3	63184	ganDavihvala	ganDa-vihvala	m	ganDa-vihvala	DONE	cpd1
 3	63185	ganDavfkzaka	ganDa-vfkzaka	m	ganDa-vfkzaka	DONE	cpd1
 3	63186	ganDavyAkula	ganDa-vyAkula	n	ganDa-vyAkula	DONE	cpd1
-3	63187	ganDaSawI	ganDa-SawI	f		TODO	init:parent=ganDa
+3	63187	ganDaSawI	ganDa-SawI	f	ganDa-SawI	DONE	cpd_stemderiv:SawI<-Sawa(gen)
 3	63188	ganDaSAka	ganDa-SAka	n	ganDa-SAka	DONE	cpd1
 3	63189	ganDaSAli	ganDa-SAli	m	ganDa-SAli	DONE	cpd1
 3	63190	ganDaSuRqinI	ganDa-SuRqinI	f	ganDa-SuRqinI	DONE	cpd1:SuRqinI<-SuRqin
@@ -57005,7 +57005,7 @@
 3	63193	ganDasAra	ganDa-sAra	m	ganDa-sAra	DONE	cpd1
 3	63195	ganDasAraRa	ganDa-sAraRa	m	ganDa-sAraRa	DONE	cpd1
 3	63196	ganDasuKI	ganDa-suKI	f	ganDa-suKI	DONE	cpd1
-3	63197	ganDasUyI	ganDa-sUyI	f		TODO	init:parent=ganDa
+3	63197	ganDasUyI	ganDa-sUyI	f	ganDa-sUyI	DONE	cpd_stemderiv:sUyI<-sUya(gen)
 3	63198	ganDasevaka	ganDa-sevaka	m:f:n	ganDa-sevaka	DONE	cpd1
 3	63199	ganDasoma	ganDa-soma	n	ganDa-soma	DONE	cpd1
 3	63200	ganDasragdAmavat	ganDa-srag-dAma-vat	m:f:n	ganDa-srag-dAma-vat	DONE	cpd3
@@ -57549,7 +57549,7 @@
 3	63930	gardaBarUpa	gardaBa-rUpa	m	gardaBa-rUpa	DONE	cpd1
 3	63931	gardaBavallI	gardaBa-vallI	f	gardaBa-vallI	DONE	cpd1
 3	63932	gardaBaSAka	gardaBa-SAka	m	gardaBa-SAka	DONE	cpd1
-3	63933	gardaBaSAKI	gardaBa-SAKI	f		TODO	init:parent=gardaBa
+3	63933	gardaBaSAKI	gardaBa-SAKI	f	gardaBa-SAKI	DONE	cpd_stemderiv:SAKI<-SAKa(gen)
 3	63934	gardaBAkza	gardaBA@kza	m	gardaBa+akza,gardaBa+Akza	DONE	srs2?
 3	63935	gardaBARqa	gardaBA@Rqa	m	gardaBa+aRqa,gardaBa+ARqa	DONE	srs2?
 3B	63937	gardaBARqa	gardaBA@Rqa	m:f:n	gardaBARqa	DONE	gender:m of gardaBARqa
@@ -57817,8 +57817,8 @@
 3B	64245.2	galagaRqa	gala—gaRqa	NONE		NTD	init
 3	64246	galagaRqin	gala~gaRqin	m:f:n	gala+gaRqin	DONE	cpd1a:last:gaRqin<-gaRqinI:+fauxcpd
 3	64247	galagoqikA	gala-goqikA	f	gala-goqa+ikA	DONE	cpd1:+wsfx:ikA
-3	64248	galagoqI	gala-goqI	f		TODO	init:parent=gala
-3	64249	galagolI	gala-golI	f		TODO	init:parent=gala
+3	64248	galagoqI	gala-goqI	f	gala-goqI	DONE	cpd_stemderiv:goqI<-goqa(gen)
+3	64249	galagolI	gala-golI	f	gala-golI	DONE	cpd_stemderiv:golI<-gola(gen)
 3	64249.1	galagranTi	gala—granTi	NONE		NTD	init
 3	64250	galagraha	gala-graha	m	gala-graha	DONE	cpd1
 3	64255	galacarman	gala-carman	n	gala-carman	DONE	cpd1
@@ -57920,7 +57920,7 @@
 3	64352	gavAkzita	gavA@kzita	m:f:n	gava+akzita	DONE	srs2
 3	64356	gavAkzin	gavA@kzin	m	gavAkza+in	DONE	+wsfx1:in
 3	64357	gavAgra	gavA@gra	n	gava+agra	DONE	srs2
-3	64358	gavAcI	gavA@cI	f		TODO	init:parent=gava
+3	64358	gavAcI	gavA@cI	f	gava-AcI	DONE	cpd_stemderiv:AcI<-Aca(gen)
 3	64359	gavAYc	gavA@Yc	m:f#gocI:n	gava+aYc	DONE	srs2
 3	64360	gavAdana	gavA@dana	n	gava+adana	DONE	srs2
 3B	64361	gavAdanI	gavA@danI	f	gavAdanI	DONE	gender:f of gavAdana
@@ -58083,7 +58083,7 @@
 3	64531	gAtrasaMkocin	gAtra-saMkocin	m	gAtra-saMkocin	DONE	cpd1
 3	64532	gAtrasamplava	gAtra-samplava	m	gAtra-samplava	DONE	cpd1
 3	64533	gAtrasparSa	gAtra-sparSa	m	gAtra-sparSa	DONE	cpd1
-3	64534	gAtrAnulepanI	gAtrA@nulepanI	f		TODO	init:parent=gAtra
+3	64534	gAtrAnulepanI	gAtrA@nulepanI	f	gAtra-anulepanI	DONE	cpd_stemderiv:anulepanI<-anulepana(gen)
 3	64535	gAtrAvara	gAtrAvara	NONE		NTD	init
 3	64536	gAtrAvaraRa	gAtrA@varaRa	n	gAtra+AvaraRa	DONE	srs2
 3	64537	gAtrotsAdana	gAtro@tsAdana	n	gAtra+utsAdana	DONE	srs2
@@ -58963,7 +58963,7 @@
 3B	65535	guRakAra	guRa—kAra	NONE		NTD	init
 3	65536	guRakAraka	guRa-kAraka	m	guRa-kAraka	DONE	cpd1
 3	65537	guRakiraRAvalI	guRa-kiraRA@valI	f	guRa-kiraRAvalI	DONE	cpd1
-3	65538	guRakirI	guRa-kirI	f		TODO	init:parent=guRa
+3	65538	guRakirI	guRa-kirI	f	guRa-kirI	DONE	cpd_stemderiv:kirI<-kF(root)
 3	65539	guRakIrtana	guRa-kIrtana	n	guRa-kIrtana	DONE	cpd1
 3	65540	guRakftya	guRa-kftya	n	guRa-kftya	DONE	cpd1
 3	65541	guRaketu	guRa-ketu	m	guRa-ketu	DONE	cpd1
@@ -59006,7 +59006,7 @@
 3	65584	guRaDarma	guRa-Darma	m	guRa-Darma	DONE	cpd1
 3	65584.1	guRaDfta	guRa-Dfta	m:f:n	guRa-Dfta	DONE	cpd1
 3	65585	guRaniDi	guRa-niDi	m	guRa-niDi	DONE	cpd1
-3	65587	guRapadI	guRa-padI	f		TODO	init:parent=guRa
+3	65587	guRapadI	guRa-padI	f	guRa-padI	DONE	cpd_stemderiv:padI<-pad(root)
 3	65588	guRapAlita	guRa-pAlita	m	guRa-pAlita	DONE	cpd1
 3	65589	guRapUga	guRa-pUga	n	guRa-pUga	DONE	cpd1
 3	65590	guRaprakarza	guRa-prakarza	m	guRa-prakarza	DONE	cpd1
@@ -59041,7 +59041,7 @@
 3	65624	guRardDa	guRa-rdDa	m:f:n	guRa+fdDa	DONE	cpd1:+a-r
 3	65625	guRalakzaRa	guRa-lakzaRa	n	guRa-lakzaRa	DONE	cpd1
 3	65626	guRalayanikA	guRa-layanikA	f	guRa-layana+ikA	DONE	cpd1:+wsfx:ikA
-3	65627	guRalayanI	guRa-laya~nI	f		TODO	init:parent=guRa
+3	65627	guRalayanI	guRa-laya~nI	f	guRa-layanI	DONE	cpd_stemderiv:layanI<-layana(gen)
 3	65628	guRaleSasuKada	guRa—leSa-suKa-da	NONE		NTD	init
 3	65629	guRalubDa	guRa-lubDa	m:f:n	guRa-lubDa	DONE	cpd1
 3	65630	guRavacana	guRa-vacana	n	guRa-vacana	DONE	cpd1
@@ -59072,7 +59072,7 @@
 3	65656	guRavfkza	guRa-vfkza	m	guRa-vfkza	DONE	cpd1
 3	65657	guRavfkzaka	guRa-vf~kzaka	m	guRa-vfkzaka	DONE	cpd1
 3	65658	guRavftti	guRa-vftti	f	guRa-vftti	DONE	cpd1
-3	65661	guRavfdDI	guRa-vfdDI	INFLECTID=f1d,STEM=guRavfdDi		TODO	init:parent=guRa
+3	65661	guRavfdDI	guRa-vfdDI	INFLECTID=f1d,STEM=guRavfdDi	guRa-vfdDI	DONE	cpd_stemderiv:vfdDI<-vfD(root)
 3	65662	guRavedin	guRa-vedin	m:f:n	guRa-vedin	DONE	cpd1
 3	65664	guRavEcitrya	guRa-vEcitrya	n	guRa-vEcitrya	DONE	cpd1
 3	65665	guRavESezya	guRa-vESezya	n	guRa-vESezya	DONE	cpd1
@@ -59198,7 +59198,7 @@
 2B	65829	guRqA	guRqA	f	guRqA	DONE	noparts
 3	65830	guRqakanda	guRqa-kanda	m	guRqa-kanda	DONE	cpd1
 3	65831	guRqArocanikA	guRqA@rocanikA	f	guRqa+Arocana+ikA	DONE	srs2:+wsfx:ikA
-3	65832	guRqArocanI	guRqA@rocanI	f		TODO	init:parent=guRqa
+3	65832	guRqArocanI	guRqA@rocanI	f	guRqa-ArocanI	DONE	cpd_stemderiv:ArocanI<-Arocana(gen)
 3	65833	guRqASinI	guRqA@SinI	f	guRqa+aSinI,guRqa+ASinI	DONE	srs2?
 2	65834	guRqaka	guRqaka	m	guRqaka	DONE	noparts
 2B	65838	guRqikA	guRqikA	f	guRqikA	DONE	noparts
@@ -59962,7 +59962,7 @@
 3	66681	gfhArUQacetas	gfhA@rUQa-cetas	m:f:n	gfha+ArUQa-cetas	DONE	srs2
 3	66682	gfhArTa	gfhA@rTa	m	gfha+arTa,gfha+ArTa	DONE	srs2?
 3	66683	gfhAlika	gfhA@lika	m	gfha+alika	DONE	srs2
-3	66684	gfhAlikI	gfhA@~likI	f		TODO	init:parent=gfha
+3	66684	gfhAlikI	gfhA@~likI	f	gfha-alikI	DONE	cpd_stemderiv:alikI<-alika(gen)
 3	66685	gfhAlI	gfhA@~lI	f	gfha+AlI	DONE	srs2
 3	66686	gfhAvagrahaRI	gfhA@vagrahaRI	f	gfha+avagrahaRI	DONE	srs2
 3	66687	gfhAvagrahiRI	gfhA@vagrahiRI	f		TODO	init:parent=gfha
@@ -60219,7 +60219,7 @@
 3	66922	gokAma	go-kAma	m:f:n	go-kAma	DONE	cpd1
 3	66923	gokAmyA	go-kAmyA	f	go-kAmyA	DONE	cpd1
 3	66924	gokirAwikA	go-kirAwikA	f	go-kirAwa+ikA	DONE	cpd1:+wsfx:ikA
-3	66925	gokirAwI	go-kirA~wI	f		TODO	init:parent=go
+3	66925	gokirAwI	go-kirA~wI	f	go-kirAwI	DONE	cpd_stemderiv:kirAwI<-kirAwa(gen)
 3	66926	gokila	go-kila	m	go-kila	DONE	cpd1
 3	66928	gokIla	go-kIla	m	go-kIla	DONE	cpd1
 3	66930	gokuYjara	go-kuYjara	m	go-kuYjara	DONE	cpd1
@@ -60738,7 +60738,7 @@
 4	67522	golokavarRana	go-loka-varRana	n	goloka-varRana	DONE	cpd1
 3	67525	goloman	go-loman	n	go-loman	DONE	cpd1
 3	67526	golomikA	go-lomikA	f	go-lomikA	DONE	cpd1:lomikA<-lomaka
-3	67527	golomI	go-lomI	f		TODO	init:parent=go
+3	67527	golomI	go-lomI	f	go-lomI	DONE	cpd_stemderiv:lomI<-loma(gen)
 3	67529	govatsa	go-vatsa	m	go-vatsa	DONE	cpd1
 4	67530	govatsadvAdaSIvrata	go-vatsa-dvAdaSI-vrata	n	govatsa-dvAdaSIvrata	DONE	cpd1
 4	67531	govatsAdin	go-va~tsA@din	m	govatsa+Adin	DONE	srs2
@@ -61005,7 +61005,7 @@
 3	67809	goRItarI	goRI-tarI	f	goRI-tarI	DONE	cpd1
 3	67810	goRIpaTa	goRI—paTa	NONE		NTD	init
 1	67811	goRqa	goRqa	m	goRqa	DONE	noparts
-3	67814	goRqakirI	goRqa-kirI	f		TODO	init:parent=goRqa
+3	67814	goRqakirI	goRqa-kirI	f	goRqa-kirI	DONE	cpd_stemderiv:kirI<-kF(root)
 3	67815	goRqavana	goRqa-vana	n	goRqa-vana	DONE	cpd1
 3	67816	goRqavAra	goRqa—vAra	NONE		NTD	init
 3	67817	goRqAkrI	goRqA-krI	f	goRqA+krI	DONE	cpd1a:goRqA<-goRqa
@@ -61025,7 +61025,7 @@
 1	67832	goDana	go-Dana	NONE		NTD	init
 1	67833	goDA	goDA	f	goDA	DONE	noparts
 3	67839	goDApadikA	goDA-padikA	f	goDA-padikA	DONE	cpd1
-3	67840	goDApadI	goDA-padI	f		TODO	init:parent=goDA
+3	67840	goDApadI	goDA-padI	f	goDA-padI	DONE	cpd_stemderiv:padI<-pad(root)
 3	67841	goDAvatI	goDA-vatI	f	goDA-vatI	DONE	cpd1:vatI<-vat
 3	67842	goDAvIRAkA	goDA-vIRAkA	f		TODO	init:parent=goDA
 3	67843	goDASana	goDA@~Sana	m	goDA+aSana,goDA+ASana	DONE	srs2?
@@ -61083,7 +61083,7 @@
 3	67904	gopAditya	gopA@ditya	m	gopa+Aditya	DONE	srs2
 3	67906	gopAdri	gopA@dri	m	gopa+adri	DONE	srs2
 3	67907	gopADyakza	gopA@Dyakza	m	gopa+aDyakza	DONE	srs2
-3	67908	gopAnasI	gopA@nasI	f		TODO	init:parent=gopa
+3	67908	gopAnasI	gopA@nasI	f	gopa-AnasI	DONE	cpd_stemderiv:AnasI<-Anasa(gen)
 3	67910	gopAputra	gopA-putra	NONE		NTD	init
 3	67911	gopAzwamI	gopA@zwamI	f	gopa+azwamI	DONE	srs2
 3	67912	gopendra	gope@ndra	m	gopa+indra	DONE	srs2
@@ -61765,7 +61765,7 @@
 3	68674	grahAdi	grahAdi	NONE		NTD	init
 3	68675	grahADAra	grahA@DAra	m	graha+ADAra	DONE	srs2
 3	68676	grahADipati	grahA@Dipati	m	graha+aDipati	DONE	srs2
-3	68677	grahADizWApana	grahA@DizWApana	n		TODO	init:parent=graha
+3	68677	grahADizWApana	grahA@DizWApana	n	graha-aDizWApana	DONE	cpd_stemderiv:aDizWApana<-aDi+sTA(pfxderiv)
 3	68678	grahADIna	grahA@DIna	m:f:n	graha+aDIna,graha+ADIna	DONE	srs2?
 3	68679	grahADyAya	grahA@DyAya	m	graha+aDyAya	DONE	srs2
 3	68679.1	grahAntarukTya	grahA@ntar-ukTya	n	graha+antar-ukTya	DONE	srs2
@@ -62548,7 +62548,7 @@
 3	69570	Ganodaya	Gano@daya	m	Gana+udaya	DONE	srs2
 3	69571	GanoparudDa	Gano@parudDa	m:f:n	Gana+uparudDa	DONE	srs2
 3	69572	Ganopala	Gano@pala	m	Gana+upala	DONE	srs2
-3	69573	GanorU	Gano@rU	f		TODO	init:parent=Gana
+3	69573	GanorU	Gano@rU	f	Gana-urU	DONE	cpd_stemderiv:urU<-vf(root)
 3	69574	GanOGa	GanO@Ga	m	Gana+oGa,Gana+OGa	DONE	srs2?
 2	69575	GanAGana	GanAGana	m:f:n	GanAGana	DONE	noparts
 2B	69577	GanAGana	GanAGana	m	GanAGana	DONE	noparts
@@ -62881,7 +62881,7 @@
 3	69963	Gftapa	Gfta-pa	m:f:n	Gfta-pa	DONE	cpd1
 3	69964	Gftapakva	Gfta-pakva	m:f:n	Gfta-pakva	DONE	cpd1
 3B	69965	GftapakvA	Gfta-pakvA	f	GftapakvA	DONE	gender:f of Gftapakva
-3	69966	GftapadI	Gfta-padI	f		TODO	init:parent=Gfta
+3	69966	GftapadI	Gfta-padI	f	Gfta-padI	DONE	cpd_stemderiv:padI<-pad(root)
 3	69967	GftaparRa	Gfta—parRa	NONE		NTD	init
 3	69968	GftaparRaka	Gfta-parRaka	m	Gfta-parRaka	DONE	cpd1
 3	69969	GftapaSu	Gfta-paSu	m	Gfta-paSu	DONE	cpd1
@@ -62957,7 +62957,7 @@
 3	70034	GftAkta	GftA@kta	m:f:n	Gfta+akta,Gfta+Akta	DONE	srs2?
 3	70035	GftAcala	GftA@cala	m	Gfta+acala	DONE	srs2
 3	70036	GftAci	GftA@ci	m	Gfta-Aci	DONE	cpd_hub:verb
-3	70037	GftAcI	GftA@cI	f		TODO	init:parent=Gfta
+3	70037	GftAcI	GftA@cI	f	Gfta-AcI	DONE	cpd_stemderiv:AcI<-Aca(gen)
 4	70042	GftAcIgarBasamBavA	GftA@cI-garBa-samBavA	f	GftAcI-garBasamBavA	DONE	cpd1
 3	70043	GftAdi	GftAdi	NONE		NTD	init
 3	70044	GftAnuzikta	GftA@nuzikta	m:f#A:n	Gfta+anuzikta	DONE	srs2
@@ -62984,7 +62984,7 @@
 1	70066	Gf	Gf	VERB:V		NTD	init
 2	70067	Gfta	Gfta	m:f:n	Gfta	DONE	noparts
 1	70068	GfN	GfN	ind	GfN	DONE	noparts
-3	70069	GfNkarikra	GfN-karikra	m:f:n		TODO	init:parent=GfN
+3	70069	GfNkarikra	GfN-karikra	m:f:n	GfN-karikra	DONE	cpd_stemderiv:karikra<-kf(root)
 1	70070	GfR	GfR	VERB:V		NTD	init
 2	70071	GfRa	GfRa	m	GfRa	DONE	noparts
 2C	70072	GfRA	GfRA	ind	GfRA	DONE	noparts
@@ -63963,7 +63963,7 @@
 3	71142	caturaRuka	catur-aRuka	n	catur-aRuka	DONE	cpd1
 3	71143	caturaDyAyika	catur-aDyAyika	n	catur-aDyAyi+ka	DONE	cpd1:+wsfx:ka
 3	71144	caturaDyAyikA	catur-aDyA~yikA	f	catur-aDyAya+ikA	DONE	cpd1:+wsfx:ikA
-3	71145	caturaDyAyI	catur-aDyA~yI	f		TODO	init:parent=catur
+3	71145	caturaDyAyI	catur-aDyA~yI	f	catur-aDyAyI	DONE	cpd_stemderiv:aDyAyI<-aDyAya(gen)
 3	71146	caturanIka	catur-anIka	m:f:n	catur-anIka	DONE	cpd1
 3	71147	caturanugAna	catur-anugAna	n	catur-anugAna	DONE	cpd1
 3	71148	caturanta	catur-anta	m:f#A:n	catur-anta	DONE	cpd1
@@ -64314,12 +64314,12 @@
 3B	71419.55	catuzpada	catuz-pada	n	catuzpada	DONE	gender:n of catuzpada
 3B	71419.6	catuzpadA	catuz-padA	f	catuzpadA	DONE	gender:f of catuzpada
 3	71420	catuzpadikA	catuz~padikA	f	catuz-padikA	DONE	cpd1:+fauxcpd
-3	71421	catuzpadI	catuz-padI	f		TODO	init:parent=catuz
+3	71421	catuzpadI	catuz-padI	f	catuz-padI	DONE	cpd_stemderiv:padI<-pad(root)
 3	71422	catuzparRI	catuz-parRI	f	catuz-parRI	DONE	cpd1
 3	71423	catuzparyAya	catuz-paryAya	m:f:n	catuz-paryAya	DONE	cpd1
 3	71424	catuzparva	catuz-parva	m:f#A:n	catuz-parva	DONE	cpd1
 3	71425	catuzpAwI	catuz-pAwI	f	catuz-pAwI	DONE	cpd1
-3	71426	catuzpAWI	catuz-pAWI	f		TODO	init:parent=catuz
+3	71426	catuzpAWI	catuz-pAWI	f	catuz-pAWI	DONE	cpd_stemderiv:pAWI<-pAWa(gen)
 3	71427	catuzpARi	catuz-pARi	m	catuz-pARi	DONE	cpd1
 3	71428	catuzpAd	catuz—pAd	NONE		NTD	init
 3	71429	catuzpAda	catuz-pAda	m:f#I:n	catuz-pAda	DONE	cpd1
@@ -64784,7 +64784,7 @@
 3	71935	candreSaliNga	candre@Sa-liNga	n	candra+ISa-liNga	DONE	srs2
 3	71936	candreSvaratIrTa	candre@Svara-tIrTa	n	candra+ISvara-tIrTa	DONE	srs2
 3	71937	candrezwA	candre@zwA	f	candra+izwA	DONE	srs2
-3	71938	candrottarya	candro@ttarya	m		TODO	init:parent=candra
+3	71938	candrottarya	candro@ttarya	m	candra-uttarya	DONE	cpd_stemderiv:uttarya<-ut+tF(pfxderiv)
 3	71939	candrodaya	candro@daya	m	candra+udaya	DONE	srs2
 3B	71943	candrodayA	candro@dayA	f	candrodayA	DONE	gender:f of candrodaya
 4	71944	candrodayamakaraDvaja	candro@daya-makara-Dvaja	m	candrodaya-makaraDvaja	DONE	cpd1:*
@@ -65247,7 +65247,7 @@
 3	72468	carmacawaka	carma-cawaka	m	carma-cawaka	DONE	cpd1
 3B	72469	carmacawakA	carma-cawakA	f	carmacawakA	DONE	gender:f of carmacawaka
 3	72470	carmacawikA	carma-cawikA	f	carma-cawikA	DONE	cpd1
-3	72471	carmacawI	carma-cawI	f		TODO	init:parent=carma
+3	72471	carmacawI	carma-cawI	f	carma-cawI	DONE	cpd_stemderiv:cawI<-cawa(gen)
 3	72473	carmacitraka	carma-citraka	n	carma-citraka	DONE	cpd1
 3	72474	carmacela	carma—cela	NONE		NTD	init
 3	72475	carmaja	carma-ja	m:f:n	carma-ja	DONE	cpd1
@@ -65691,7 +65691,7 @@
 3	72965	cApavawa	cApa-vawa	m	cApa-vawa	DONE	cpd1
 3	72966	cApaveda	cApa-veda	m	cApa-veda	DONE	cpd1
 3	72967	cApAcArya	cApA@cArya	m	cApa+AcArya	DONE	srs2
-3	72968	cApADiropa	cApA@Diropa	m		TODO	init:parent=cApa
+3	72968	cApADiropa	cApA@Diropa	m	cApa-aDiropa	DONE	cpd_stemderiv:aDiropa<-aDi+ruh(pfxderiv)
 3	72969	cApAropaRa	cApA@ropaRa	n	cApa+aropaRa,cApa+AropaRa	DONE	srs2?
 3	72970	cApotkawa	cApo@tkawa	m	cApa+utkawa	DONE	srs2
 2	72971	cApaya	cApaya	VERB:N		NTD	init
@@ -66271,7 +66271,7 @@
 4	73614.1	cittAnuvfttitva	cittA@nuvftti-tva	n	cittAnuvftti-tva	DONE	wsfx:tva:w1239
 3	73615	cittApahAraka	cittA@pahAraka	m:f:n	citta+apahAraka	DONE	srs2
 3	73616	cittApahArin	cittA@pa~hArin	m:f:n	citta+apahArin	DONE	srs2
-3	73617	cittABijvalana	cittA@Bijvalana	n		TODO	init:parent=citta
+3	73617	cittABijvalana	cittA@Bijvalana	n	citta-aBijvalana	DONE	cpd_stemderiv:aBijvalana<-aBi+jval(pfxderiv)
 3	73618	cittABoga	cittA@Boga	m	citta+aBoga,citta+ABoga	DONE	srs2?
 3	73619	cittArpita	cittA@rpita	m:f:n	citta+arpita,citta+Arpita	DONE	srs2?
 3	73620	cittAsaNga	cittA@saNga	m	citta+asaNga,citta+AsaNga	DONE	srs2?
@@ -69989,7 +69989,7 @@
 3	77854	jalajambukA	jala-jambukA	f	jala-jambukA	DONE	cpd1
 4	77855	jalajambukAlatA	jala-jambukA-latA	f	jalajambukA-latA	DONE	cpd1
 3	77856	jalajAta	jala-jAta	m	jala-jAta	DONE	cpd1
-3	77857	jalajinI	jala~jinI	f		TODO	init:parent=jala
+3	77857	jalajinI	jala~jinI	f	jala-jinI	DONE	cpd_stemderiv:jinI<-jina(gen)
 4	77858	jalajinIbanDu	jala~jinI-banDu	m	jalajinI-banDu	DONE	cpd1
 3	77859	jalajihva	jala-jihva	m	jala-jihva	DONE	cpd1
 3	77860	jalajIvin	jala-jIvin	m:f:n	jala-jIvin	DONE	cpd1
@@ -70312,7 +70312,7 @@
 3B	78213	jalASrayA	jalA@SrayA	f	jalASrayA	DONE	gender:f of jalASraya
 3B	78214	jalASrayA	jalASrayA	NONE		NTD	init
 3	78215	jalAzah	jalA-zah	m:f:n	jalA+sah	DONE	cpd1:*:+z
-3	78216	jalAzWIlI	jalA@zWIlI	f		TODO	init:parent=jala
+3	78216	jalAzWIlI	jalA@zWIlI	f	jala-azWIlI	DONE	cpd_stemderiv:azWIlI<-azWIla(gen)
 3	78217	jalAsah	jalA-sah	m:f:n	jalA-sah	DONE	cpd1:*
 3	78218	jalAsAha	jalA-sAha	m:f:n	jalA-sAha	DONE	cpd1:*
 3	78219	jalAsukA	jalA@sukA	f	jala+AsukA*	DONE	srs2
@@ -70694,7 +70694,7 @@
 3	78634	jAtahAriRI	jAta-hAriRI	f	jAta-hAriRI	DONE	cpd1:hAriRI<-hArin
 3	78635	jAtahArda	jAta-hArda	m:f:n	jAta-hArda	DONE	cpd1
 3	78636	jAtAgas	jAtA@gas	m:f:n	jAta+Agas	DONE	srs2
-3	78636.1	jAtAnukampa	jA~tA@nukampa	m:f:n		TODO	init:parent=jAta
+3	78636.1	jAtAnukampa	jA~tA@nukampa	m:f:n	jAta-anukampa	DONE	cpd_stemderiv:anukampa<-anu+kamp(pfxderiv)
 3	78637	jAtApatyA	jAtA@patyA	f	jAta+apatyA,jAta+ApatyA	DONE	srs2?
 3	78638	jAtAparADa	jAtA@parADa	m:f:n	jAta+aparADa	DONE	srs2
 3	78639	jAtABizaNga	jAtA@BizaNga	m:f:n	jAta+aBizaNga	DONE	srs2
@@ -70997,7 +70997,7 @@
 3	78982	jAyAjIva	jAyA@~jIva	m:f:n	jAyA+ajIva,jAyA+AjIva	DONE	srs2?
 3	78983	jAyAtva	jAyA-tva	n	jAyA-tva	DONE	wsfx:tva:w1239
 3	78984	jAyAnujIvin	jAyA@~nujIvin	m	jAyA+anujIvin	DONE	srs2
-3	78985	jAyApatI	jAyA-patI	INFLECTID=m1d,STEM=jAyApati		TODO	init:parent=jAyA
+3	78985	jAyApatI	jAyA-patI	INFLECTID=m1d,STEM=jAyApati	jAyA-patI	DONE	cpd_stemderiv:patI<-pA(root)
 3	78986	jAyAmpatika	jAyA-m-patika	n	jAyAm-pati+ka	DONE	cpd1:+wsfx:ka
 1	78988	jAyala	jAyala	m	jAyala	DONE	noparts
 1	78989	jAyA	jAyA	NONE		NTD	init
@@ -71689,7 +71689,7 @@
 2B	79799	jIvikA	jIvikA	NONE		NTD	init
 2	79800	jIvat	jIvat	m:f:n	jIvat	DONE	noparts
 3	79801	jIvattokA	jIvat-tokA	f	jIvat-tokA	DONE	cpd1:tokA<-toka
-3	79802	jIvattokI	jIvat-to~kI	f		TODO	init:parent=jIvat
+3	79802	jIvattokI	jIvat-to~kI	f	jIvat-tokI	DONE	cpd_stemderiv:tokI<-toka(gen)
 3	79803	jIvatpati	jIvat-pati	f	jIvat-pati	DONE	cpd1
 3	79804	jIvatpatikA	jIvat-patikA	f	jIvat-patikA	DONE	cpd1:patikA<-pataka
 3	79805	jIvatpatnI	jIvat-patnI	f	jIvat-patnI	DONE	cpd1
@@ -72802,7 +72802,7 @@
 3	81071	JazarAja	Jaza-rAja	m	Jaza-rAja	DONE	cpd1
 3	81072	JazaSrezWa	Jaza-SrezWa	m	Jaza-SrezWa	DONE	cpd1
 3	81073	JazASana	JazA@Sana	m	Jaza+aSana,Jaza+ASana	DONE	srs2?
-3	81074	JazodarI	Jazo@darI	f		TODO	init:parent=Jaza
+3	81074	JazodarI	Jazo@darI	f	Jaza-udarI	DONE	cpd_stemderiv:udarI<-ud+f(pfxderiv)
 1	81075	JAM	JAM	ind	JAM	DONE	noparts
 3	81076	JAMkAra	JAM-kAra	m	JAM-kAra	DONE	cpd1
 3	81077	JAMkArin	JAM-kArin	m:f:n	JAM-kArin	DONE	cpd1
@@ -74508,7 +74508,7 @@
 4	82988	tamorivivara	tamo-'ri-vivara	m	tamori-vivara	DONE	cpd3:tamo'ri<-tamori(sandhi)
 3	82989	tamorUpa	tamo-rUpa	m:f#A:n	tamo-rUpa	DONE	cpd1
 3	82990	tamorUpin	tamo~rUpin	m:f:n	tamo-rUpin	DONE	cpd1:+fauxcpd
-3	82991	tamoliptI	tamo-liptI	f		TODO	init:parent=tamo
+3	82991	tamoliptI	tamo-liptI	f	tamo-liptI	DONE	cpd_stemderiv:liptI<-lip(root)
 3	82992	tamovat	tamo-vat	m:f:n	tamo-vat	DONE	wsfx:vat:w1233
 3	82993	tamovAsas	tamo-vAsas	n	tamo-vAsas	DONE	cpd1
 3	82994	tamovikAra	tamo-vikAra	m	tamo-vikAra	DONE	cpd1
@@ -74864,7 +74864,7 @@
 3	83388	tarkasamaya	tarka-samaya	m	tarka-samaya	DONE	cpd1
 3	83389	tarkasADya	tarka-sADya	n	tarka-sADya	DONE	cpd1
 3	83390	tarkAwa	tarkA@wa	m	tarka+Awa	DONE	srs2
-3	83391	tarkAnuBAzA	tarkA@nuBAzA	f		TODO	init:parent=tarka
+3	83391	tarkAnuBAzA	tarkA@nuBAzA	f	tarka-anuBAzA	DONE	cpd_stemderiv:anuBAzA<-anu+BAz(pfxderiv)
 3	83392	tarkABAsa	tarkA@BAsa	m	tarka+ABAsa	DONE	srs2
 3	83393	tarkAmfta	tarkA@mfta	n	tarka+amfta,tarka+Amfta	DONE	srs2?
 4	83394	tarkAmftacazaka	tarkA@mfta-cazaka	m	tarkAmfta-cazaka	DONE	cpd1
@@ -75003,7 +75003,7 @@
 3	83530	talasTita	tala-sTita	m:f:n	tala-sTita	DONE	cpd1
 3	83531	talahfdaya	tala-hfdaya	n	tala-hfdaya	DONE	cpd1
 3	83532	talANgulitravat	talA@Nguli-tra-vat	m:f:n	tala+aNguli-tra-vat	DONE	srs2
-3	83533	talAcI	talA@cI	f		TODO	init:parent=tala
+3	83533	talAcI	talA@cI	f	tala-AcI	DONE	cpd_stemderiv:AcI<-Aca(gen)
 3	83534	talAtala	talA@tala	n	tala+atala	DONE	srs2
 3	83536	talAtali	talA-tali	ind	talA-tali	DONE	cpd1:*
 3	83537	talArakza	talA@rakza	m	tala+Arakza	DONE	srs2
@@ -75029,7 +75029,7 @@
 1	83560	talina	talina	m:f#A:n	talina	DONE	noparts
 1B	83566	talina	talina	m	talina	DONE	noparts
 1B	83567	talina	talina	n	talina	DONE	noparts
-3	83568	talinodarI	talino@darI	f		TODO	init:parent=talina
+3	83568	talinodarI	talino@darI	f	talina-udarI	DONE	cpd_stemderiv:udarI<-ud+f(pfxderiv)
 1	83569	talima	talima	n	talima	DONE	noparts
 1	83573	talIdya	talIdya	n	talIdya	DONE	noparts
 1	83574	talukza	talukza	m	talukza	DONE	noparts
@@ -75924,7 +75924,7 @@
 3	84603	tAlADyAya	tAlA@DyAya	m	tAla+aDyAya	DONE	srs2
 3	84604	tAlApacara	tAlA@pacara	m	tAla+apaca+ra	DONE	srs2:+wsfx:ra
 3	84605	tAlAvacara	tAlA@vacara	m	tAla+avacara	DONE	srs2
-3	84606	tAlAvacaraRa	tAlA@vacaraRa	m		TODO	init:parent=tAla
+3	84606	tAlAvacaraRa	tAlA@vacaraRa	m	tAla-avacaraRa	DONE	cpd_stemderiv:avacaraRa<-ava+car(pfxderiv)
 3	84607	tAlodGAwinI	tAlo@dGAwinI	f	tAla+udGAwinI	DONE	srs2
 3	84608	tAlopanizad	tAlo@panizad	f	tAla+upanizad	DONE	srs2
 2	84609	tAlaka	tAlaka	m	tAlaka	DONE	noparts
@@ -75977,7 +75977,7 @@
 3	84654	tAlupIqaka	tAlu—pIqaka	NONE		NTD	init
 3	84655	tAlupuppuwa	tAlu-puppuwa	m	tAlu-puppuwa	DONE	cpd1
 3	84656	tAlumUla	tAlu-mUla	n	tAlu-mUla	DONE	cpd1
-3	84657	tAluvidraDI	tAlu-vidraDI	f		TODO	init:parent=tAlu
+3	84657	tAluvidraDI	tAlu-vidraDI	f	tAlu-vidraDI	DONE	cpd_stemderiv:vidraDI<-vidraDa(gen)
 3	84658	tAluviSozaRa	tAlu-viSozaRa	n	tAlu-viSozaRa	DONE	cpd1
 3	84659	tAluSoza	tAlu-Soza	m	tAlu-Soza	DONE	cpd1
 3	84660	tAlusTAna	tAlu-sTAna	m:f:n	tAlu-sTAna	DONE	cpd1
@@ -76759,7 +76759,7 @@
 3	85548	tIrita	tIrita	m:f:n	tIrita	DONE	noparts
 2	85549	tIrRa	tIrRa	m:f:n	tIrRa	DONE	noparts
 2B	85557	tIrRA	tIrRA	f	tIrRA	DONE	noparts
-3	85558	tIrRapadI	tIrRa-padI	f		TODO	init:parent=tIrRa
+3	85558	tIrRapadI	tIrRa-padI	f	tIrRa-padI	DONE	cpd_stemderiv:padI<-pad(root)
 3	85559	tIrRapratijYa	tIrRa-pratijYa	m:f:n	tIrRa-pratijYa	DONE	cpd1
 3	85561	tIrtvA	tIrtvA	NONE		NTD	init
 2	85562	tIrTa	tIrTa	m:n	tIrTa	DONE	noparts
@@ -76927,7 +76927,7 @@
 3	85766	tuNganABa	tuNga-nABa	m	tuNga-nABa	DONE	cpd1
 3	85767	tuNganAsa	tuNga-nAsa	m	tuNga+nAsa	DONE	cpd1a:last:nAsa<-nAsA
 3	85768	tuNganAsikA	tuNga-nAsikA	f	tuNga-nAsikA	DONE	cpd1
-3	85769	tuNganAsikI	tuNga-nAsi~kI	f		TODO	init:parent=tuNga
+3	85769	tuNganAsikI	tuNga-nAsi~kI	f	tuNga-nAsikI	DONE	cpd_stemderiv:nAsikI<-nAsika(gen)
 3	85770	tuNgaprasTa	tuNga-prasTa	m	tuNga-prasTa	DONE	cpd1
 3	85771	tuNgabala	tuNga-bala	m	tuNga-bala	DONE	cpd1
 3	85772	tuNgabIja	tuNga-bIja	n	tuNga-bIja	DONE	cpd1
@@ -77167,7 +77167,7 @@
 3B	86009	turaMgI	tura—M-gI	NONE		NTD	init
 3B	86010	turaMgI	tura—M-gI	NONE		NTD	init
 4	86011	turaMgaganDA	tura-M-ga-ganDA	f	turaMga-ganDA	DONE	cpd1
-4	86012	turaMgadvezaRI	tura-M-ga-dvezaRI	f		TODO	init:parent=turaMga
+4	86012	turaMgadvezaRI	tura-M-ga-dvezaRI	f	turaMga-dvezaRI	DONE	cpd_stemderiv:dvezaRI<-dvezaRa(gen)
 4	86013	turaMganATa	tura-M-ga-nATa	m	turaMga-nATa	DONE	cpd1
 4	86014	turaMgapriya	tura-M-ga-priya	m	turaMga-priya	DONE	cpd1
 4	86015	turaMgamuKa	tura-M-ga-muKa	m	turaMga-muKa	DONE	cpd1
@@ -77704,7 +77704,7 @@
 3	86579.1	tfRapaYcikA	tfRa-paYcikA	f	tfRa-paYcikA	DONE	cpd1
 3	86580	tfRapattrikA	tfRa-pattrikA	f	tfRa-pattrikA	DONE	cpd1
 3	86581	tfRapattrI	tfRa-pattrI	f	tfRa-pattrI	DONE	cpd1
-3	86582	tfRapadI	tfRa-padI	f		TODO	init:parent=tfRa
+3	86582	tfRapadI	tfRa-padI	f	tfRa-padI	DONE	cpd_stemderiv:padI<-pad(root)
 3	86583	tfRaparRI	tfRa-parRI	f	tfRa-parRI	DONE	cpd1
 3	86584	tfRapARi	tfRa-pARi	m	tfRa-pARi	DONE	cpd1
 3	86585	tfRapIqa	tfRa-pIqa	n	tfRa-pIqa	DONE	cpd1
@@ -77756,7 +77756,7 @@
 3	86638	tfRasomANgiras	tfRa-somA@Ngiras	m	tfRa-soma+aNgiras,tfRa-somA+aNgiras	DONE	cpd1:srs
 3	86639	tfRaskanda	tfRa-skanda	m	tfRa-skanda	DONE	cpd1
 3	86639.1	tfRaskanda	tfRa-skanda	m	tfRa-skanda	DONE	cpd1
-3	86640	tfRastAraka	tfRa-stAraka	m		TODO	init:parent=tfRa
+3	86640	tfRastAraka	tfRa-stAraka	m	tfRa-stAraka	DONE	cpd_stemderiv:stAraka<-stf(root)
 3	86641	tfRaharmya	tfRa-harmya	m	tfRa-harmya	DONE	cpd1
 3	86642	tfRAgni	tfRA@gni	m	tfRa+agni	DONE	srs2
 3	86644	tfRANkura	tfRA@Nkura	m	tfRa+aNkura	DONE	srs2
@@ -78140,7 +78140,7 @@
 3	87080	tElaPala	tEla-Pala	m	tEla-Pala	DONE	cpd1
 3	87083	tElabIja	tEla-bIja	m	tEla-bIja	DONE	cpd1
 3	87084	tElamAlin	tEla-mAlin	m	tEla-mAlin	DONE	cpd1
-3	87085	tElamAlI	tEla-mA~lI	f		TODO	init:parent=tEla
+3	87085	tElamAlI	tEla-mA~lI	f	tEla-mAlI	DONE	cpd_stemderiv:mAlI<-mAla(gen)
 3	87086	tElampAtA	tEla-m-pAtA	f	tElam-pAtA	DONE	cpd1
 3	87087	tElayantra	tEla-yantra	n	tEla-yantra	DONE	cpd1
 4	87087.1	tElayantracakra	tEla-yantra-cakra	n	tElayantra-cakra	DONE	cpd1
@@ -78151,7 +78151,7 @@
 3	87094	tElasPawika	tEla-sPawika	m	tEla-sPawika	DONE	cpd1
 3	87095	tElAKya	tElA@Kya	m	tEla+AKya	DONE	srs2
 3	87096	tElAguru	tElA@guru	n	tEla+aguru	DONE	srs2
-3	87097	tElAwI	tElA@wI	f		TODO	init:parent=tEla
+3	87097	tElAwI	tElA@wI	f	tEla-AwI	DONE	cpd_stemderiv:AwI<-Awa(gen)
 3	87098	tElAByaNga	tElA@ByaNga	m	tEla+aByaNga	DONE	srs2
 3	87099	tElAmbukA	tElA@mbukA	f		TODO	init:parent=tEla
 3	87100	tElotsava	tElo@tsava	m	tEla+utsava	DONE	srs2
@@ -78702,7 +78702,7 @@
 4	87679	triguRIkftya	tri-gu~RI-kftya	ind	triguRI+kftya	DONE	cpd1a:triguRI<-triguRa
 3	87680	trigUQa	tri-gUQa	n	tri-gUQa	DONE	cpd1
 3	87681	trigUQaka	tri-gU~Qaka	n	trigUQa+ka	DONE	+wsfx1:ka
-3	87682	trigrAmI	tri-grAmI	f		TODO	init:parent=tri
+3	87682	trigrAmI	tri-grAmI	f	tri-grAmI	DONE	cpd_stemderiv:grAmI<-grAma(gen)
 3	87683	trigrAhin	tri-grAhin	m:f:n	tri-grAhin	DONE	cpd1
 3	87684	triGana	tri-Gana	m	tri-Gana	DONE	cpd1
 3	87685	tricakra	tri-cakra	m:f:n	tri-cakra	DONE	cpd1
@@ -78896,7 +78896,7 @@
 3	87875	tripawu	tri-pawu	n	tri-pawu	DONE	cpd1
 3	87876	tripatat	tri—patat	NONE		NTD	init
 3	87877	tripatAka	tri-patAka	m:f:n	tri-patAka	DONE	cpd1
-3	87880	tripatI	tri-patI	f		TODO	init:parent=tri
+3	87880	tripatI	tri-patI	f	tri-patI	DONE	cpd_stemderiv:patI<-pA(root)
 3	87881	tripattra	tri-pattra	m	tri-pattra	DONE	cpd1
 3	87883	tripattraka	tri-pattraka	m	tri-pattraka	DONE	cpd1
 3	87884	tripaTa	tri—paTa	NONE		NTD	init
@@ -79003,7 +79003,7 @@
 4	87995	tripuraBErava	tri-pura-BErava	m	tripura-BErava	DONE	cpd1
 4B	87996	tripuraBEravI	tri-pura-BEravI	f	tripuraBEravI	DONE	gender:f of tripuraBErava
 4	87997	tripuramallikA	tri-pura-mallikA	f	tripura-mallikA	DONE	cpd1
-4	87998	tripuramAlI	tri-pura-mAlI	f		TODO	init:parent=tripura
+4	87998	tripuramAlI	tri-pura-mAlI	f	tripura-mAlI	DONE	cpd_stemderiv:mAlI<-mAla(gen)
 4	87999	tripuravaDa	tri-pura-vaDa	m	tripura-vaDa	DONE	cpd1
 4	87999.1	tripuraviGna	tri-pura-viGna	m	tripura-viGna	DONE	cpd1
 4	88000	tripuravijaya	tri-pura-vijaya	m	tripura-vijaya	DONE	cpd1
@@ -79190,7 +79190,7 @@
 4	88183	trilokasAra	tri-loka-sAra	m	triloka-sAra	DONE	cpd1
 4	88184	trilokAtman	tri-lokA@tman	m	triloka+Atman	DONE	srs2
 4	88185	trilokeSa	tri-loke@Sa	m	triloka+ISa	DONE	srs2
-3	88188	trilokI	tri-lokI	f		TODO	init:parent=tri
+3	88188	trilokI	tri-lokI	f	tri-lokI	DONE	cpd_stemderiv:lokI<-loka(gen)
 4	88189	trilokIkfti	tri-lokI-kfti	f	trilokI-kfti	DONE	cpd1
 4	88190	trilokIjit	tri-lokI-jit	m:f:n	trilokI-jit	DONE	cpd1
 4	88191	trilokInATa	tri-lokI-nATa	m	trilokI-nATa	DONE	cpd1
@@ -79214,7 +79214,7 @@
 3	88209	trilOha	tri—lOha	NONE		NTD	init
 3	88210	trivakrA	tri-vakrA	f	tri-vakrA	DONE	cpd1
 3	88211	trivaRasaMjYikA	tri-vaRa-saMjYikA	f	tri-vaRa-saMjYikA	DONE	cpd3
-3	88212	trivaRI	tri-va~RI	f		TODO	init:parent=tri
+3	88212	trivaRI	tri-va~RI	f	tri-vaRI	DONE	cpd_stemderiv:vaRI<-vaRa(gen)
 3	88213	trivat	tri-vat	m:f:n	tri-vat	DONE	wsfx:vat:w1233
 3	88214	trivatsa	tri-vatsa	m:f#A:n	tri-vatsa	DONE	cpd1
 3	88215	trivanDura	tri-vanDura	m:f:n	tri-vanDura	DONE	cpd1
@@ -79266,7 +79266,7 @@
 3	88262	triviDa	tri-viDa	m:f:n	tri-viDa	DONE	cpd1
 4	88262.1	triviDadamaTavastukuSala	tri-viDa-damaTa-vastu-kuSala	m	triviDa-damaTa-vastu-kuSala	DONE	cpd3
 3	88263	trivinata	tri-vinata	m:f:n	tri-vinata	DONE	cpd1
-3	88264	trivibuDI	tri-vibuDI	f		TODO	init:parent=tri
+3	88264	trivibuDI	tri-vibuDI	f	tri-vibuDI	DONE	cpd_stemderiv:vibuDI<-vibuDa(gen)
 3	88264.1	trivizUka	tri-vizUka	m:f:n	tri-vizU+ka	DONE	cpd1:+wsfx:ka
 3	88265	trivizwapa	tri-vizwapa	n	tri-vizwapa	DONE	cpd1
 4	88268	trivizwapasad	tri-vizwapa-sad	m	trivizwapa-sad	DONE	cpd1
@@ -79436,7 +79436,7 @@
 3	88443	trisaMDi	tri-saMDi	m:f:n	tri-saMDi	DONE	cpd1
 3B	88444	trisaMDi	tri-saMDi	f	trisaMDi	DONE	gender:f of trisaMDi
 3	88445	trisaMDika	tri-saMDika	m:f:n	tri-saMDika	DONE	cpd1
-3	88446	trisaMDI	tri-saMDI	f		TODO	init:parent=tri
+3	88446	trisaMDI	tri-saMDI	f	tri-saMDI	DONE	cpd_stemderiv:saMDI<-saM+DA(pfxderiv)
 3	88447	trisaMDya	tri-saMDya	n	tri-saMDya	DONE	cpd1
 3B	88448	trisaMDyI	tri-saMDyI	f	trisaMDyI	DONE	gender:f of trisaMDya
 3B	88449	trisaMDyA	tri-saMDyA	f	trisaMDyA	DONE	gender:f of trisaMDya
@@ -79494,7 +79494,7 @@
 3B	88504	trisTAna	tri-sTAna	n	trisTAna	DONE	gender:n of trisTAna
 3	88505	trisTURa	tri-sTURa	m:f:n	tri-sTURa	DONE	cpd1
 3	88506	trisrotas	tri-srotas	f	tri-srotas	DONE	cpd1
-3	88508	trisrotasI	tri-srotasI	f		TODO	init:parent=tri
+3	88508	trisrotasI	tri-srotasI	f	tri-srotasI	DONE	cpd_stemderiv:srotasI<-srotasa(gen)
 3	88509	trihalikAgrAma	tri-halikA-grAma	m	tri-halikA*-grAma	DONE	cpd3:*
 3	88510	trihalya	tri-halya	m:f:n	tri-halya	DONE	cpd1
 3	88511	trihavizka	tri-haviz-ka	m:f#A:n	tri-haviz-ka	DONE	cpd3
@@ -79937,7 +79937,7 @@
 3	88979	tvAyu	tvAyu	m:f:n	tvAyu	DONE	noparts
 3	88980	tvAvat	tvA-vat	m:f:n	tvA*-vat	DONE	cpd5
 3	88981	tvAvasu	tvA-vasu	m:f:n	tvA*-vasu	DONE	cpd5
-3	88982	tvAvfDa	tvA-vfDa	m:f#A:n		TODO	init:parent=tvAdatta
+3	88982	tvAvfDa	tvA-vfDa	m:f#A:n	tvA-vfDa	DONE	cpd_stemderiv:vfDa<-vfD(root)
 3	88983	tvezita	tve@zita	m:f:n	tva+izita,tva+Izita	DONE	srs3?
 3	88984	tvota	tvo@ta	m:f:n	tva+uta,tva+Uta	DONE	srs3?
 3	88986	tvoti	tvo@ti	m:f:n	tva+Uti	DONE	srs3
@@ -80400,7 +80400,7 @@
 3	89479	dakziRAkAla	dakziRA-kAla	m	dakziRA-kAla	DONE	cpd1
 3	89480	dakziRAgavI	dakziRA-gavI	f	dakziRA-gavI	DONE	cpd1
 3	89481	dakziRAjyotis	dakziRA-jyotis	m:f:n	dakziRA-jyotis	DONE	cpd1
-3	89482	dakziRAtinayana	dakziRA@~tinayana	m		TODO	init:parent=dakziRA
+3	89482	dakziRAtinayana	dakziRA@~tinayana	m	dakziRA-atinayana	DONE	cpd_stemderiv:atinayana<-ati+nI(pfxderiv)
 3	89483	dakziRAtva	dakziRA-tva	n	dakziRA-tva	DONE	wsfx:tva:w1239
 3	89484	dakziRAdeSana	dakziRA@~deSana	n	dakziRA+AdeSana	DONE	srs2
 3B	89484.1	dakziRAdeSanA	dakziRA~deSanA	f	dakziRAdeSanA	DONE	gender:f of dakziRAdeSana
@@ -81008,7 +81008,7 @@
 3	90124	dantavARijya	danta-vARijya	n	danta-vARijya	DONE	cpd1
 3	90125	dantavAsas	danta-vAsas	m	danta-vAsas	DONE	cpd1
 3	90126	dantaviGAta	danta-viGAta	m	danta-viGAta	DONE	cpd1
-3	90127	dantavidraDI	danta-vidraDI	f		TODO	init:parent=danta
+3	90127	dantavidraDI	danta-vidraDI	f	danta-vidraDI	DONE	cpd_stemderiv:vidraDI<-vidraDa(gen)
 3	90128	dantavIRA	danta-vIRA	f	danta-vIRA	DONE	cpd1
 3	90129	dantavezwa	danta-vezwa	n	danta-vezwa	DONE	cpd1
 3	90130	dantavezwaka	danta-vezwaka	m	danta-vezwaka	DONE	cpd1
@@ -81601,7 +81601,7 @@
 3	90822	daSakzIra	daSa-kzIra	m:f:n	daSa-kzIra	DONE	cpd1
 3B	90823	daSakzIra	daSa-kzIra	n	daSakzIra	DONE	gender:n of daSakzIra
 3B	90824	daSakzIra	daSa—kzIra	NONE		NTD	init
-3	90825	daSagaRI	daSa-gaRI	f		TODO	init:parent=daSa
+3	90825	daSagaRI	daSa-gaRI	f	daSa-gaRI	DONE	cpd_stemderiv:gaRI<-gaRa(gen)
 3	90826	daSagArgya	daSa-gArgya	m:f:n	daSa-gArgya	DONE	cpd1
 3	90827	daSagIti	daSa-gIti	f	daSa-gIti	DONE	cpd1
 3	90828	daSagItikA	daSa-gI~tikA	f	daSa-gItikA	DONE	cpd1
@@ -81649,7 +81649,7 @@
 3	90872	daSapadma	daSa-padma	m:f:n	daSa-padma	DONE	cpd1
 3	90873	daSapadmavat	daSa-pad~ma-vat	m:f:n	daSa-padmavat	DONE	cpd1:*
 3	90874	daSapadya	daSa-padya	m:f#A:n	daSa-padya	DONE	cpd1
-3	90875	daSaparvI	daSa-parvI	f		TODO	init:parent=daSa
+3	90875	daSaparvI	daSa-parvI	f	daSa-parvI	DONE	cpd_stemderiv:parvI<-parva(gen)
 3	90876	daSapala	daSa-pala	n	daSa-pala	DONE	cpd1
 3B	90877	daSapala	daSa-pala	m:f#A:n	daSapala	DONE	gender:m of daSapala
 3	90878	daSapaSu	daSa-paSu	m:f:n	daSa-paSu	DONE	cpd1
@@ -81667,7 +81667,7 @@
 3	90888	daSapUruza	daSa-pUruza	m:f:n	daSa-pUruza	DONE	cpd1
 3	90889	daSapUrvaraTa	daSa—pUrva-raTa	NONE		NTD	init
 3	90890	daSapUrvin	daSa-pUrvin	m	daSa-pUrvin	DONE	cpd1
-3	90891	daSapUlI	daSa-pUlI	f		TODO	init:parent=daSa
+3	90891	daSapUlI	daSa-pUlI	f	daSa-pUlI	DONE	cpd_stemderiv:pUlI<-pUla(gen)
 3	90892	daSapeya	daSa-peya	m	daSa-peya	DONE	cpd1
 3	90893	daSapramati	daSa-pramati	m:f:n	daSa-pramati	DONE	cpd1
 3	90894	daSaPalavrata	daSa-Pala-vrata	n	daSa-Pala-vrata	DONE	cpd3
@@ -81775,7 +81775,7 @@
 3	90982	daSaSIrza	daSa-SIrza	m:f:n	daSa-SIrza	DONE	cpd1
 3B	90982.1	daSaSIrza	daSa-SIrza	m	daSaSIrza	DONE	gender:m of daSaSIrza
 3B	90982.2	daSaSIrza	daSa—SIrza	NONE		NTD	init
-3	90983	daSaSlokI	daSa-SlokI	f		TODO	init:parent=daSa
+3	90983	daSaSlokI	daSa-SlokI	f	daSa-SlokI	DONE	cpd_stemderiv:SlokI<-Sloka(gen)
 3	90984	daSasani	daSa-sani	m:f:n	daSa-sani	DONE	cpd1
 3	90985	daSasaptA	daSa-saptA	f	daSa-saptA	DONE	cpd1
 3	90986	daSasahEka	daSa-sahE@ka	m:f:n	daSa-saha+eka,daSa-saha+Eka,daSa-sahA+eka,daSa-sahA+Eka	DONE	cpd1:srs
@@ -82949,7 +82949,7 @@
 3	92236	divISa	div-ISa	m	div-ISa	DONE	cpd1
 2	92237	diva	diva	n	diva	DONE	noparts
 2E	92239.1	diva	diva	NONE		NTD	init
-3	92240	divakzas	diva-kzas	m:f:n		TODO	init:parent=diva
+3	92240	divakzas	diva-kzas	m:f:n	diva-kzas	DONE	cpd_stemderiv:kzas<-kzi(root)
 3	92241	divaMgama	diva-M-gama	m:f:n	divaM-gama	DONE	cpd1
 3	92242	divadarSa	diva-darSa	m	diva-darSa	DONE	cpd1
 3	92243	divaraTa	diva—raTa	NONE		NTD	init
@@ -82970,7 +82970,7 @@
 2	92262	divas	divas	NONE		NTD	init
 3	92263	divaHSyenI	di~vaH-SyenI	f		TODO	init:parent=divas
 3	92264	divaspati	di~vas-pati	m	divas-pati	DONE	cpd1
-3	92266	divaspfTivyO	di~vas-pfTivyO	INFLECTID=f1d,STEM=divaspfTivI		TODO	init:parent=divas
+3	92266	divaspfTivyO	di~vas-pfTivyO	INFLECTID=f1d,STEM=divaspfTivI	divas-pfTivyO	DONE	cpd_stemderiv:pfTivyO<dual of pfTivy
 2	92267	divasa	divasa	m:n	divasa	DONE	noparts
 3	92269	divasakara	divasa-kara	m	divasa-kara	DONE	cpd1
 3	92270	divasakft	divasa-kft	m	divasa-kft	DONE	cpd1
@@ -83916,7 +83916,7 @@
 4	93240	dIrGADvaga	dIrGA@Dva-ga	m:f:n	dIrGADva-ga	DONE	cpd1
 4B	93241	dIrGADvaga	dIrGA@Dva-ga	m	dIrGADvaga	DONE	gender:m of dIrGADvaga
 3	93242	dIrGAnala	dIrGA@nala	n	dIrGa+anala,dIrGa+Anala	DONE	srs2?
-3	93243	dIrGAnuparivartin	dIrGA@nuparivartin	m:f:n		TODO	init:parent=dIrGa
+3	93243	dIrGAnuparivartin	dIrGA@nuparivartin	m:f:n	dIrGa-anuparivartin	DONE	cpd_stemderiv:anuparivartin<-anu-pari+vft(pfxderiv)
 3	93244	dIrGApANga	dIrGA@pA@Nga	m:f:n	dIrGa+apANga	DONE	srs2
 3B	93245	dIrGApANga	dIrGA@pA@Nga	m	dIrGApANga	DONE	gender:m of dIrGApANga
 3	93246	dIrGApekzin	dIrGA@pe@kzin	m:f:n	dIrGa+apekzin	DONE	srs2
@@ -84191,7 +84191,7 @@
 3	93516	dugDatumbI	dugDa-tumbI	f	dugDa-tumbI	DONE	cpd1
 3	93517	dugDada	dugDa-da	m:f:n	dugDa-da	DONE	cpd1
 3	93519	dugDadoha	dugDa-doha	m:f:n	dugDa-doha	DONE	cpd1
-3	93520	dugDapadI	dugDa-padI	f		TODO	init:parent=dugDa
+3	93520	dugDapadI	dugDa-padI	f	dugDa-padI	DONE	cpd_stemderiv:padI<-pad(root)
 3	93521	dugDapAcana	dugDa-pAcana	n	dugDa-pAcana	DONE	cpd1
 3	93523	dugDapAtra	dugDa-pAtra	n	dugDa-pAtra	DONE	cpd1
 3	93524	dugDapAyin	dugDa-pAyin	m:f:n	dugDa-pAyin	DONE	cpd1
@@ -84659,7 +84659,7 @@
 4	94006	durdeSaja	dur-deSa-ja	m:f:n	durdeSa-ja	DONE	cpd1
 3	94007	durdEva	dur-dEva	n	dur-dEva	DONE	cpd1
 4	94008	durdEvavat	dur-dEva-vat	m:f:n	durdEva-vat	DONE	wsfx:vat:w1233
-3	94009	durdolI	dur-dolI	f		TODO	init:parent=dur
+3	94009	durdolI	dur-dolI	f	dur-dolI	DONE	cpd_stemderiv:dolI<-dola(gen)
 3	94010	durdohA	dur-dohA	f	dur-dohA	DONE	cpd1
 3	94011	durdyUta	dur-dyUta	n	dur-dyUta	DONE	cpd1
 4	94012	durdyUtadevin	dur-dyUta-devin	m:f:n	durdyUta-devin	DONE	cpd1
@@ -86160,7 +86160,7 @@
 3	95556	devakAma	deva-kAma	m:f:n	deva-kAma	DONE	cpd1
 3	95557	devakArya	deva-kArya	n	deva-kArya	DONE	cpd1
 3	95559	devakAzWa	deva-kAzWa	n	deva-kAzWa	DONE	cpd1
-3	95560	devakirI	deva-kirI	f		TODO	init:parent=deva
+3	95560	devakirI	deva-kirI	f	deva-kirI	DONE	cpd_stemderiv:kirI<-kF(root)
 3	95561	devakilbiza	deva-kilbiza	n	deva-kilbiza	DONE	cpd1
 3	95562	devakIrti	deva-kIrti	m	deva-kIrti	DONE	cpd1
 3	95563	devakuRqa	deva-kuRqa	n	deva-kuRqa	DONE	cpd1
@@ -86205,11 +86205,11 @@
 3B	95601	devagAnDArI	deva-gAnDArI	f	devagAnDArI	DONE	gender:f of devagAnDAra
 3	95602	devagAyana	deva-gAyana	m	deva-gAyana	DONE	cpd1
 3	95603	devagiri	deva-giri	m	deva-giri	DONE	cpd1
-3	95605	devagirI	deva-girI	f		TODO	init:parent=deva
+3	95605	devagirI	deva-girI	f	deva-girI	DONE	cpd_stemderiv:girI<-gira(gen)
 3	95606	devagupta	deva-gupta	m:f:n	deva-gupta	DONE	cpd1
 3B	95607	devagupta	deva-gupta	m	devagupta	DONE	gender:m of devagupta
 3	95608	devaguru	deva-guru	m	deva-guru	DONE	cpd1
-3	95610	devaguhI	deva-guhI	f		TODO	init:parent=deva
+3	95610	devaguhI	deva-guhI	f	deva-guhI	DONE	cpd_stemderiv:guhI<-guha(gen)
 3	95611	devaguhya	deva-guhya	n	deva-guhya	DONE	cpd1
 3	95612	devagfha	deva-gfha	n	deva-gfha	DONE	cpd1
 3	95615	devagopA	deva-gopA	m:f:n	deva-gopA	DONE	cpd1
@@ -86304,7 +86304,7 @@
 3	95706	devadarSanin	deva—darSanin	NONE		NTD	init
 3	95707	devadarSin	deva-darSin	m:f:n	deva-darSin	DONE	cpd1
 3B	95708	devadarSin	deva-darSin	m	devadarSin	DONE	gender:m of devadarSin
-3	95709	devadAnI	deva-dAnI	f		TODO	init:parent=deva
+3	95709	devadAnI	deva-dAnI	f	deva-dAnI	DONE	cpd_stemderiv:dAnI<-dAna(gen)
 3	95710	devadAru	deva-dAru	m:n	deva-dAru	DONE	cpd1
 4	95711	devadAruvanamAhAtmya	deva-dAru-vana-mAhAtmya	n	devadAru-vana-mAhAtmya	DONE	cpd3
 4	95712	devadArumaya	deva-dAru-maya	m:f#I:n	devadAru-maya	DONE	cpd1
@@ -86785,7 +86785,7 @@
 3	96257	devAvI	devA-vI	NONE		NTD	init
 3	96258	devAvfD	devA-vfD	m:f:n	devA-vfD	DONE	cpd_verb:vfD<-VERB:V
 3B	96258.1	devAvfD	devA-vfD	m	devAvfD	DONE	gender:m of devAvfD
-3	96259	devAvfDa	devA-vfDa	m		TODO	init:parent=deva
+3	96259	devAvfDa	devA-vfDa	m	devA-vfDa	DONE	cpd_stemderiv:vfDa<-vfD(root)
 3	96261	devASva	devA@Sva	m	deva+aSva,deva+ASva	DONE	srs2?
 3	96263	devAsura	devA@sura	m	deva+asura,deva+Asura	DONE	srs2?
 3B	96264	devAsura	devA@sura	m:f:n	devAsura	DONE	gender:m of devAsura
@@ -87508,7 +87508,7 @@
 2C	97014.1	dozAm	dozAm	ind	dozAm	DONE	noparts
 2C	97014.2	dozA	dozA	ind	dozA	DONE	noparts
 3	97015	dozAkara	dozA-kara	m	dozA-kara	DONE	cpd1
-3	97016	dozAkleSI	dozA-kleSI	f		TODO	init:parent=dozA
+3	97016	dozAkleSI	dozA-kleSI	f	dozA-kleSI	DONE	cpd_stemderiv:kleSI<-kleSa(gen)
 3	97017	dozAtana	dozA-tana	m:f#I:n	dozA-tana	DONE	wsfx:tana:w1245
 3	97018	dozAtilaka	dozA-tilaka	m	dozA-tilaka	DONE	cpd1
 3	97019	dozABUta	dozA-BUta	m:f:n	dozA-BUta	DONE	cpd1
@@ -87933,7 +87933,7 @@
 3	97483	dyUtaDarma	dyUta-Darma	m	dyUta-Darma	DONE	cpd1
 3	97484	dyUtapalAyita	dyUta-palAyita	m:f:n	dyUta-palAyita	DONE	cpd1
 3	97485	dyUtapUrRimA	dyUta-pUrRimA	f	dyUta-pUrRimA	DONE	cpd1
-3	97486	dyUtapOrRimI	dyUta-pOrRimI	f		TODO	init:parent=dyUta
+3	97486	dyUtapOrRimI	dyUta-pOrRimI	f	dyUta-pOrRimI	DONE	cpd_stemderiv:pOrRimI<-pOrRima(gen)
 3	97487	dyUtapratipad	dyUta-pratipad	f	dyUta-pratipad	DONE	cpd1
 3	97488	dyUtapriya	dyUta-priya	m:f:n	dyUta-priya	DONE	cpd1
 3	97489	dyUtaPalaka	dyUta-Palaka	n	dyUta-Palaka	DONE	cpd1
@@ -88432,7 +88432,7 @@
 3	98034	droRaciti	droRa-citi	f	droRa-citi	DONE	cpd1
 3	98035	droRadugDA	droRa-dugDA	f	droRa-dugDA	DONE	cpd1
 3	98036	droRaduGA	droRa-duGA	f	droRa-duGA	DONE	cpd1
-3	98037	droRapadI	droRa-padI	f		TODO	init:parent=droRa
+3	98037	droRapadI	droRa-padI	f	droRa-padI	DONE	cpd_stemderiv:padI<-pad(root)
 3	98038	droRaparRI	droRa-parRI	f	droRa-parRI	DONE	cpd1
 3	98039	droRaparvan	droRa-parvan	n	droRa-parvan	DONE	cpd1
 3	98040	droRapuzpa	droRa-puzpa	n	droRa-puzpa	DONE	cpd1
@@ -88460,7 +88460,7 @@
 2	98066	droRI	droRI	f	droRI	DONE	noparts
 3	98067	droRIja	droRI-ja	n	droRI-ja	DONE	cpd1
 3	98068	droRIdala	droRI-dala	m	droRI-dala	DONE	cpd1
-3	98069	droRIpadI	droRI-padI	f		TODO	init:parent=droRI
+3	98069	droRIpadI	droRI-padI	f	droRI-padI	DONE	cpd_stemderiv:padI<-pad(root)
 3	98070	droRImuKa	droRI—muKa	NONE		NTD	init
 3	98071	droRIlavaRa	droRI-lavaRa	n	droRI-lavaRa	DONE	cpd1
 3	98072	droRyaSva	droRy-aSva	m:f:n	droRI-aSva	DONE	cpd3:droRy<-droRI(sandhi)
@@ -88657,7 +88657,7 @@
 3	98251	dvAdaSaliNgastotra	dvA-daSa-liN~ga-stotra	n	dvAdaSa-liNga-stotra	DONE	cpd3
 3	98252	dvAdaSaliNgodBava	dvA-daSa-liN~go@dBava	n	dvAdaSa-liNga+udBava,dvAdaSa-liNgA+udBava	DONE	cpd1:srs
 3	98253	dvAdaSalocana	dvA-daSa-locana	m	dvAdaSa-locana	DONE	cpd1
-3	98254	dvAdaSavatsarI	dvA-daSa-vatsarI	f		TODO	init:parent=dvAdaSa
+3	98254	dvAdaSavatsarI	dvA-daSa-vatsarI	f	dvAdaSa-vatsarI	DONE	cpd_stemderiv:vatsarI<-vatsara(gen)
 3	98255	dvAdaSavarga	dvA-daSa-varga	m	dvAdaSa-varga	DONE	cpd1
 4	98256	dvAdaSavargIyA	dvA-daSa-var~gIyA	f	dvA-daSa-vargIyA	DONE	cpd5
 3	98257	dvAdaSavArzika	dvA-daSa-vArzika	m:f#I:n	dvAdaSa-vArzika	DONE	cpd1
@@ -88692,7 +88692,7 @@
 4	98278.1	dvAdaSAdityatIrTa	dvAdaSA@ditya-tIrTa	n	dvAdaSAditya-tIrTa	DONE	cpd1
 4	98279	dvAdaSAdityastava	dvAdaSA@ditya-stava	m	dvAdaSAditya-stava	DONE	cpd1
 4	98280	dvAdaSAdityASrama	dvAdaSA@di~tyA@Srama	m	dvAdaSAditya+aSrama,dvAdaSAditya+ASrama	DONE	srs2?
-3	98281	dvAdaSADyAyI	dvAdaSA@DyAyI	f		TODO	init:parent=dvAdaSa
+3	98281	dvAdaSADyAyI	dvAdaSA@DyAyI	f	dvAdaSa-aDyAyI	DONE	cpd_stemderiv:aDyAyI<-aDyAya(gen)
 3	98282	dvAdaSAntaprakaraRa	dvAdaSA@nta-prakaraRa	n	dvAdaSa+anta-prakaraRa,dvAdaSa+Anta-prakaraRa	DONE	srs2?
 3	98283	dvAdaSAnyika	dvAdaSA@nyika	m:f:n	dvAdaSa+anya,dvAdaSa+Anya+ika	DONE	srs2?:+wsfx:ika
 3	98284	dvAdaSAbda	dvAdaSA@bda	m:f:n	dvAdaSa+abda	DONE	srs2
@@ -88720,7 +88720,7 @@
 3	98300	dvAdaSodyAma	dvAdaSo@dyAma	m:f:n	dvAdaSa+udyAma	DONE	srs2
 2	98301	dvAdaSika	dvA-daSika	NONE		NTD	init
 3	98302	dvAdaSin	dvA-daSin	m:f:n	dvA-daSin	DONE	cpd5
-2	98303	dvAdaSI	dvA-daSI	f		TODO	init:parent=dvA
+2	98303	dvAdaSI	dvA-daSI	f	dvA-daSI	DONE	cpd_stemderiv:daSI<-daSa(gen)
 3	98304	dvAdaSItIrTa	dvA-daSI-tIrTa	n	dvAdaSI-tIrTa	DONE	cpd1
 3	98305	dvAdaSImAhAtmya	dvA-daSI-mAhAtmya	n	dvAdaSI-mAhAtmya	DONE	cpd1
 3	98306	dvAdaSIvrata	dvA-daSI-vrata	n	dvAdaSI-vrata	DONE	cpd1
@@ -89453,7 +89453,7 @@
 3	99009	dvIpakarpUraka	dvIpa-karpUraka	m	dvIpa-karpUraka	DONE	cpd1
 3	99010	dvIpakarpUraja	dvIpa-karpUra-ja	m	dvIpa-karpUra-ja	DONE	cpd3
 3	99012	dvIpakumAra	dvIpa-kumAra	m	dvIpa-kumAra	DONE	cpd1
-3	99013	dvIpaKarjurI	dvIpa-KarjurI	f		TODO	init:parent=dvIpa
+3	99013	dvIpaKarjurI	dvIpa-KarjurI	f	dvIpa-KarjurI	DONE	cpd_stemderiv:KarjurI<-Karjura(gen)
 3	99014	dvIpacCandira	dvIpa-cCandira	m:n		TODO	init:parent=dvIpa
 3	99015	dvIpaja	dvIpa-ja	n	dvIpa-ja	DONE	cpd1
 3	99016	dvIparAja	dvIpa-rAja	m	dvIpa-rAja	DONE	cpd1
@@ -90760,7 +90760,7 @@
 3	100462	DarmopadeSa	Darmo@padeSa	m	Darma+upadeSa	DONE	srs2
 4	100466	DarmopadeSaka	Darmo@pa~deSaka	m	Darma+upadeSaka	DONE	srs3
 4	100467	DarmopadeSanA	Darmo@pa~deSanA	f	Darma+upadeSanA	DONE	srs3
-3	100468	DarmopaDa	Darmo@paDa	m:f:n		TODO	init:parent=Darma
+3	100468	DarmopaDa	Darmo@paDa	m:f:n	Darma-upaDa	DONE	cpd_stemderiv:upaDa<-upa+DA(pfxderiv)
 3	100469	DarmopamA	Darmo@pamA	f	Darma+upamA	DONE	srs2
 3	100470	Darmopeta	Darmo@pe@ta	m:f:n	Darma+upeta	DONE	srs2
 3	100470.1	DarmolkA	Dar~mo@lkA	f	Darma+ulkA	DONE	srs2
@@ -91336,7 +91336,7 @@
 3B	101127	DArtarAzwra	DArta-rAzwra	m:f#A	DArtarAzwra	DONE	gender:m of DArtarAzwra
 3B	101128	DArtarAzwra	DArta-rAzwra	m	DArtarAzwra	DONE	gender:m of DArtarAzwra
 3B	101129	DArtarAzwra	DArta—rAzwra	NONE		NTD	init
-4	101130	DArtarAzwrapadI	DArta-rAzwra-padI	f		TODO	init:parent=DArtarAzwra
+4	101130	DArtarAzwrapadI	DArta-rAzwra-padI	f	DArtarAzwra-padI	DONE	cpd_stemderiv:padI<-pad(root)
 3	101131	DArtarAzwri	DArta-rAzwri	m	DArta-rAzwri	DONE	cpd1
 2	101132	DArteya	DArteya	m	DArteya	DONE	noparts
 2B	101133.1	DArteyI	DArteyI	f	DArteyI	DONE	noparts
@@ -92201,15 +92201,15 @@
 3	102101	DOtakuzWa	DOta-kuzWa	n	DOta-kuzWa	DONE	cpd1
 3	102102	DOtakoSaja	DOta-koSaja	n	DOta-koSaja	DONE	cpd1
 3	102103	DOtakOSeya	DOta-kOSeya	n	DOta-kOSeya	DONE	cpd1
-3	102104	DOtaKaRqI	DOta-KaRqI	f		TODO	init:parent=DOta
+3	102104	DOtaKaRqI	DOta-KaRqI	f	DOta-KaRqI	DONE	cpd_stemderiv:KaRqI<-KaRqa(gen)
 3	102105	DOtadanta	DOta-danta	m:f:n	DOta-danta	DONE	cpd1
 3	102106	DOtapApman	DOta-pApman	m:f:n	DOta-pApman	DONE	cpd1
-3	102107	DOtabalI	DOta-balI	f		TODO	init:parent=DOta
+3	102107	DOtabalI	DOta-balI	f	DOta-balI	DONE	cpd_stemderiv:balI<-bala(gen)
 3	102108	DOtamUla	DOta-mUla	m:f:n	DOta-mUla	DONE	cpd1
 3	102109	DOtamUlaka	DOta-mUlaka	m	DOta-mUlaka	DONE	cpd1
 3	102110	DOtaSila	DOta-Sila	n	DOta-Sila	DONE	cpd1
 3	102111	DOtAYjanI	DOtA@YjanI	f	DOta+aYjanI,DOta+AYjanI	DONE	srs2?
-3	102112	DOtAYjalI	DOtA@YjalI	f		TODO	init:parent=DOta
+3	102112	DOtAYjalI	DOtA@YjalI	f	DOta-aYjalI	DONE	cpd_stemderiv:aYjalI<-aYjala(gen)
 3	102113	DOtAtman	DOtA@tman	m:f:n	DOta+Atman	DONE	srs2
 3	102114	DOtApANga	DOtA@pA@Nga	m:f:n	DOta+apANga	DONE	srs2
 2	102115	DOtaka	DOtaka	m:f:n	DOtaka	DONE	noparts
@@ -92431,7 +92431,7 @@
 3	102338	Druvatva	Druva-tva	n	Druva-tva	DONE	wsfx:tva:w1239
 3	102339	DruvadevI	Druva-devI	f	Druva-devI	DONE	cpd1
 3	102340	Druvanaqi	Druva-naqi	f		TODO	init:parent=Druva
-3	102341	DruvanaqI	Druva-na~qI	f		TODO	init:parent=Druva
+3	102341	DruvanaqI	Druva-na~qI	f	Druva-naqI	DONE	cpd_stemderiv:naqI<-naqa(gen)
 3	102342	Druvanftya	Druva-nftya	n	Druva-nftya	DONE	cpd1
 3	102343	Druvapawu	Druva-pawu	m	Druva-pawu	DONE	cpd1
 3	102344	Druvapada	Druva-pada	n	Druva-pada	DONE	cpd1
@@ -92638,7 +92638,7 @@
 3	102589	DvANkzapuzwa	DvANkza-puzwa	m	DvANkza-puzwa	DONE	cpd1
 3	102590	DvANkzamAcI	DvANkza-mAcI	f	DvANkza-mAcI	DONE	cpd1
 3	102591	DvANkzavallI	DvANkza-vallI	f	DvANkza-vallI	DONE	cpd1
-3	102594	DvANkzAdanI	DvANkzA@danI	f		TODO	init:parent=DvANkza
+3	102594	DvANkzAdanI	DvANkzA@danI	f	DvANkza-adanI	DONE	cpd_stemderiv:adanI<-adana(gen)
 3	102595	DvANkzArAti	DvANkzA@rAti	m	DvANkza+arAti,DvANkza+ArAti	DONE	srs2?
 2	102596	DvANkzikA	DvANkzikA	f	DvANkzikA	DONE	noparts
 2	102597	DvANkzolikA	DvAN~kzolikA	f		TODO	init:parent=DvANkz:VERB
@@ -93928,7 +93928,7 @@
 3	103877	namovfkti	namo-vfkti	f	namo-vfkti	DONE	cpd1
 4	103877.1	namovfktivat	namo-vfkti-vat	m:f:n	namovfkti-vat	DONE	wsfx:vat:w1233
 3	103878	namovfD	namo-vfD	m:f:n	namo-vfD	DONE	cpd_verb:vfD<-VERB:V
-3	103879	namovfDa	namo-vfDa	m:f:n		TODO	init:parent=namo
+3	103879	namovfDa	namo-vfDa	m:f:n	namo-vfDa	DONE	cpd_stemderiv:vfDa<-vfD(root)
 2	103880	namya	namya	m:f:n	namya	DONE	noparts
 2B	103882	namyA	namyA	f	namyA	DONE	noparts
 2	103883	namra	namra	m:f#A:n	namra	DONE	noparts
@@ -94524,7 +94524,7 @@
 3	104528	navamallI	nava-mallI	f	nava-mallI	DONE	cpd1
 3	104529	navamAlikA	nava-mAlikA	f	nava-mAlikA	DONE	cpd1
 3	104531	navamAlinI	nava-mAlinI	f	nava-mAlinI	DONE	cpd1
-3	104532	navamAlI	nava-mAlI	f		TODO	init:parent=nava
+3	104532	navamAlI	nava-mAlI	f	nava-mAlI	DONE	cpd_stemderiv:mAlI<-mAla(gen)
 3	104533	navameGa	nava-meGa	m	nava-meGa	DONE	cpd1
 3	104534	navayajYa	nava-yajYa	m	nava-yajYa	DONE	cpd1
 3	104535	navayOvaRa	nava-yOvaRa	n		TODO	init:parent=nava
@@ -94997,7 +94997,7 @@
 4	104984	nAgajihvikA	nAga-jih~vikA	f	nAga-jihvikA	DONE	cpd5
 3	104985	nAgajIvana	nAga-jIvana	n	nAga-jIvana	DONE	cpd1
 4	104986	nAgajIvanaSatru	nAga-jIvana-Satru	m	nAgajIvana-Satru	DONE	cpd1
-3	104987	nAgatamanI	nAga-tamanI	f		TODO	init:parent=nAga
+3	104987	nAgatamanI	nAga-tamanI	f	nAga-tamanI	DONE	cpd_stemderiv:tamanI<-tamana(gen)
 3	104987.1	nAgatiTi	nAga—tiTi	NONE		NTD	init
 3	104988	nAgatIrTa	nAga-tIrTa	n	nAga-tIrTa	DONE	cpd1
 4	104989	nAgatIrTamAhAtmya	nAga-tIrTa-mAhAtmya	n	nAgatIrTa-mAhAtmya	DONE	cpd1
@@ -95034,7 +95034,7 @@
 3	105023	nAganAman	nAga-nAman	m	nAga-nAman	DONE	cpd1
 3	105024	nAganAyaka	nAga-nAyaka	m	nAga-nAyaka	DONE	cpd1
 3	105025	nAganAsA	nAga-nAsA	f	nAga-nAsA	DONE	cpd1
-4	105026	nAganAsorU	nAga-nA~so@rU	f		TODO	init:parent=nAganAsA
+4	105026	nAganAsorU	nAga-nA~so@rU	f	nAganAsA-urU	DONE	cpd_stemderiv:urU<-vf(root)
 3	105027	nAganiryUha	nAga-niryUha	m	nAga-niryUha	DONE	cpd1
 3	105028	nAgapaYcamI	nAga-paYcamI	f	nAga-paYcamI	DONE	cpd1
 4	105029	nAgapaYcamIvrata	nAga-paYcamI-vrata	n	nAgapaYcamI-vrata	DONE	cpd1
@@ -95133,7 +95133,7 @@
 3	105134	nAgavfkza	nAga-vfkza	m	nAga-vfkza	DONE	cpd1
 3	105135	nAgavyADinirRaya	nAga-vyADi-nirRaya	m	nAga-vyADi-nirRaya	DONE	cpd3
 3	105136	nAgaSata	nAga-Sata	m	nAga-Sata	DONE	cpd1
-3	105137	nAgaSabdI	nAga-SabdI	f		TODO	init:parent=nAga
+3	105137	nAgaSabdI	nAga-SabdI	f	nAga-SabdI	DONE	cpd_stemderiv:SabdI<-Sabda(gen)
 3	105138	nAgaSarman	nAga-Sarman	m	nAga-Sarman	DONE	cpd1
 3	105139	nAgaSuRqI	nAga-SuRqI	f	nAga-SuRqI	DONE	cpd1
 3	105140	nAgaSUra	nAga-SUra	m	nAga-SUra	DONE	cpd1
@@ -95325,7 +95325,7 @@
 3	105335	nAwyadarpaRa	nAwya-darpaRa	m	nAwya-darpaRa	DONE	cpd1
 3	105336	nAwyaDara	nAwya-Dara	m:f:n	nAwya-Dara	DONE	cpd1
 3	105337	nAwyaDarmikA	nAwya-DarmikA	f	nAwya-DarmikA	DONE	cpd1:DarmikA<-Darmika,Darmaka
-3	105338	nAwyaDarmI	nAwya-DarmI	f		TODO	init:parent=nAwya
+3	105338	nAwyaDarmI	nAwya-DarmI	f	nAwya-DarmI	DONE	cpd_stemderiv:DarmI<-Darma(gen)
 3	105339	nAwyapradIpa	nAwya-pradIpa	m	nAwya-pradIpa	DONE	cpd1
 3	105340	nAwyapriya	nAwya-priya	m:f:n	nAwya-priya	DONE	cpd1
 3	105341	nAwyarAsaka	nAwya-rAsaka	n	nAwya-rAsaka	DONE	cpd1
@@ -96184,7 +96184,7 @@
 2	106225	nAsA	nAsA	f:f#A	nAsA	DONE	noparts
 3	106229	nAsAgra	nAsA@~gra	n	nAsA+agra	DONE	srs2
 3	106230	nAsACidra	nAsA-Cidra	n	nAsA-Cidra	DONE	cpd1
-3	106231	nAsACinnI	nAsA-CinnI	f		TODO	init:parent=nAsA
+3	106231	nAsACinnI	nAsA-CinnI	f	nAsA-CinnI	DONE	cpd_stemderiv:CinnI<-Cinna(gen)
 3	106232	nAsAjvara	nAsA-jvara	m	nAsA-jvara	DONE	cpd1
 3	106233	nAsAdakzRAvarta	nAsA-dakzRA@varta	m		TODO	init:parent=nAsA
 3	106234	nAsAdAru	nAsA-dAru	n	nAsA-dAru	DONE	cpd1
@@ -96228,7 +96228,7 @@
 3	106276	nAsikAgra	nAsikA@~gra	n	nAsikA+agra	DONE	srs2
 4	106276.1	nAsikAgratas	nAsikA~gra-tas	ind	nAsikAgra-tas	DONE	wsfx:tas:w1098
 3	106277	nAsikACidra	nAsikA-Cidra	n	nAsikA-Cidra	DONE	cpd1
-3	106278	nAsikACinnI	nAsikA-CinnI	f		TODO	init:parent=nAsikA
+3	106278	nAsikACinnI	nAsikA-CinnI	f	nAsikA-CinnI	DONE	cpd_stemderiv:CinnI<-Cinna(gen)
 3	106279	nAsikApAka	nAsikA-pAka	m	nAsikA-pAka	DONE	cpd1
 3	106280	nAsikApuwa	nAsikA-puwa	m	nAsikA-puwa	DONE	cpd1
 3	106281	nAsikAmala	nAsikA-mala	n	nAsikA-mala	DONE	cpd1
@@ -97085,7 +97085,7 @@
 3	107195	nirmAya	nir-mAya	m:f:n	nir-mAya	DONE	cpd1
 3	107195.1	nirmAra	nir—mAra	NONE		NTD	init
 3	107196	nirmArga	nir-mArga	m:f:n	nir-mArga	DONE	cpd1
-3	107197	nirmAlI	nir-mAlI	f		TODO	init:parent=nir
+3	107197	nirmAlI	nir-mAlI	f	nir-mAlI	DONE	cpd_stemderiv:mAlI<-mAla(gen)
 3	107198	nirmAlya	nir-mAlya	m:f:n	nir-mAlya	DONE	cpd1
 3B	107201	nirmAlyA	nir-mAlyA	f	nirmAlyA	DONE	gender:f of nirmAlya
 3B	107202	nirmAlya	nir-mAlya	n	nirmAlya	DONE	gender:n of nirmAlya
@@ -97573,7 +97573,7 @@
 2	107695	nI	nI	NONE		NTD	init
 3	107696	nIrakta	nI-rakta	m:f:n	nI-rakta	DONE	cpd1
 3	107697	nIraNgikA	nI-raNgikA	f	nI-raNga+ikA	DONE	cpd1:+wsfx:ikA
-3	107698	nIraNgI	nI-ra~NgI	f		TODO	init:parent=nI
+3	107698	nIraNgI	nI-ra~NgI	f	nI-raNgI	DONE	cpd_stemderiv:raNgI<-raNga(gen)
 3	107699	nIraja	nI-raja	m:f:n	nI-raja	DONE	cpd1
 3B	107702	nIraja	nI-raja	m	nIraja	DONE	gender:m of nIraja
 3	107703	nIrajas	nI-rajas	m:f:n	nI-rajas	DONE	cpd1
@@ -100428,7 +100428,7 @@
 1	110909	nizwarkya	niz-warkya	m:f:n		TODO	init
 1	110910	nizwavESya	nizwa-vESya	m		TODO	init
 1	110911	nizwi	nizwi	f	nizwi	DONE	noparts
-3	110912	nizwigrI	nizwi~grI	f		TODO	init:parent=nizwi
+3	110912	nizwigrI	nizwi~grI	f	nizwi-grI	DONE	cpd_stemderiv:grI<-gF(root)
 1	110913	nizwu	nizwu	VERB:P		NTD	init
 1	110914	nizwur	niz-wur	m:f:n		TODO	init
 1	110915	nizwya	nizwya	m:f:n	nizwya	DONE	noparts
@@ -101628,7 +101628,7 @@
 3	112130	netraBava	netra-Bava	m	netra-Bava	DONE	cpd1
 3	112131	netramala	netra-mala	n	netra-mala	DONE	cpd1
 3	112132	netramanaHsvaBAva	netra-manaH-svaBAva	m	netra-manaH-svaBAva	DONE	cpd3
-3	112133	netramIlA	netra-mIlA	f		TODO	init:parent=netra
+3	112133	netramIlA	netra-mIlA	f	netra-mIlA	DONE	cpd_stemderiv:mIlA<-mIl(root)
 3	112134	netramuz	netra-muz	m:f:n	netra-muz	DONE	cpd1
 3	112135	netrayoni	netra-yoni	m	netra-yoni	DONE	cpd1
 3	112137	netraraYjana	netra-raYjana	n	netra-raYjana	DONE	cpd1
@@ -101796,7 +101796,7 @@
 1	112296	nE	nE	NONE		NTD	init
 3	112297	nEkawika	nE-kawika	m:f:n	nE-kawika	DONE	cpd1
 3	112298	nEkatya	nE-katya	n	nE+katya	DONE	cpd1a:last:katya<-katyA
-3	112299	nEkazI	nE-kazI	f		TODO	init:parent=nE
+3	112299	nEkazI	nE-kazI	f	nE-kazI	DONE	cpd_stemderiv:kazI<-kaza(gen)
 3	112300	nEkazeya	nE-kazeya	m		TODO	init:parent=nE
 3	112301	nEkftika	nE-kftika	m:f:n	nEkfti+ka	DONE	+wsfx1:ka
 3	112302	nEkftin	nE-kftin	m:f:n	nE-kftin	DONE	cpd1
@@ -101825,7 +101825,7 @@
 4	112325	nEtalasadman	nE-tala-sadman	n	nEtala-sadman	DONE	cpd1
 3	112326	nEtuRqi	nE-tuRqi	m	nE-tuRqi	DONE	cpd1
 3	112327	nEtoSa	nE-toSa	m:f:n	nE-toSa	DONE	cpd1
-3	112328	nEdAGa	nE-dAGa	m:f#I:n		TODO	init:parent=nE
+3	112328	nEdAGa	nE-dAGa	m:f#I:n	nE-dAGa	DONE	cpd_stemderiv:dAGa<-dah(root)
 3B	112328.1	nEdAGa	nE-dAGa	m	nEdAGa	DONE	gender:m of nEdAGa
 3	112328.11	nEdAGI	nEdAGI	f	nEdAGI	DONE	noparts
 3	112329	nEdAna	nE-dAna	m	nE-dAna	DONE	cpd1
@@ -101908,7 +101908,7 @@
 1	112407	nEH	nEH	ICF:nis		NTD	init
 3	112408	nEHSreyasa	nEH-Sreyasa	m:f#I:n	nEH-Sreyasa	DONE	cpd1
 3B	112409	nEHSreyasa	nEH-Sreyasa	n	nEHSreyasa	DONE	gender:n of nEHSreyasa
-3	112410	nEHsaNgya	nEH-saNgya	n		TODO	init:parent=nEH
+3	112410	nEHsaNgya	nEH-saNgya	n	nEH-saNgya	DONE	cpd_stemderiv:saNgya<-saYj(root)
 3	112411	nEHsargika	nEH-sargika	m:f:n	nEH-sarga+ika	DONE	cpd1:+wsfx:ika
 3	112413	nEHsnehya	nEH-snehya	n	nEH-snehya	DONE	cpd1
 3	112414	nEHspfhya	nEH-spfhya	n	nEH-spfhya	DONE	cpd1
@@ -102198,7 +102198,7 @@
 3	112700	nyagjAti	nyag-jAti	m:f:n	nyag-jAti	DONE	cpd1
 3	112701	nyagBAva	nyag-BAva	m	nyag-BAva	DONE	cpd1
 3	112704	nyagBAvana	nyag-BAvana	n	nyag-BAvana	DONE	cpd1
-3	112705	nyagBAvayitf	nyag-BAvayitf	m		TODO	init:parent=nyag
+3	112705	nyagBAvayitf	nyag-BAvayitf	m	nyag-BAvayitf	DONE	cpd_stemderiv:BAvayitf<-BU(root)
 3	112706	nyagBUta	nyag-BUta	m:f:n	nyag-BUta	DONE	cpd1
 3	112707	nyagBUtvA	nyag-BUtvA	ind	nyag-BUtvA	DONE	cpd1
 3	112708	nyagroDa	nyag-roDa	m	nyag-roDa	DONE	cpd1
@@ -103006,7 +103006,7 @@
 3	113540	paYcakarpawa	paYca-karpawa	m	paYca-karpawa	DONE	cpd1
 3	113541	paYcakarma	paYca-karma	n	paYca-karma	DONE	cpd1
 3	113542	paYcakarman	paYca-karman	n	paYca-karman	DONE	cpd1
-3	113543	paYcakarmI	paYca-karmI	f		TODO	init:parent=paYca
+3	113543	paYcakarmI	paYca-karmI	f	paYca-karmI	DONE	cpd_stemderiv:karmI<-karma(gen)
 4	113544	paYcakarmaviDi	paYca-karma-viDi	m	paYca-karma-viDi	DONE	cpd5
 4	113544.1	paYcakarmADikAra	paYca-kar~mA@DikAra	m	paYca-karmADikAra	DONE	cpd5
 3	113545	paYcakalpa	paYca-kalpa	m	paYca-kalpa	DONE	cpd1
@@ -103017,7 +103017,7 @@
 4	113549.1	paYcakazAyotTa	paYca-kazA~yo@tTa	m:f:n	paYcakazAya+utTa	DONE	srs2
 3	113550	paYcakAWakaprayogavftti	paYca-kAWaka-prayoga-vftti	f	paYca-kAWaka-prayoga-vftti	DONE	cpd3
 3	113551	paYcakApitTa	paYca-kApitTa	m:f:n	paYca-kApitTa	DONE	cpd1
-3	113552	paYcakArukI	paYca-kArukI	f		TODO	init:parent=paYca
+3	113552	paYcakArukI	paYca-kArukI	f	paYca-kArukI	DONE	cpd_stemderiv:kArukI<-kAruka(gen)
 3	113553	paYcakAlakriyAdIpa	paYca-kAla-kriyA-dIpa	m	paYca-kAla-kriyA-dIpa	DONE	cpd3
 3	113554	paYcakAlapadDati	paYca-kAla-padDati	f	paYca-kAla-padDati	DONE	cpd3
 3	113555	paYcakAlapravartana	paYca-kAla-pravartana	n	paYca-kAla-pravartana	DONE	cpd3
@@ -103071,9 +103071,9 @@
 4	113600	paYcagfhitin	paYca-gfhi~tin	m:f:n		TODO	init:parent=paYcagfhIta
 3	113601	paYcagoRi	paYca-goRi	m:f:n		TODO	init:parent=paYca
 3	113602	paYcagOqabrAhmaRajAti	paYca-gOqa-brAhmaRa-jAti	f	paYca-gOqa-brAhmaRa-jAti	DONE	cpd3
-3	113603	paYcagranTI	paYca-granTI	f		TODO	init:parent=paYca
+3	113603	paYcagranTI	paYca-granTI	f	paYca-granTI	DONE	cpd_stemderiv:granTI<-graT(root)
 3	113604	paYcagrahayogaSAnti	paYca-graha-yoga-SAnti	f	paYca-graha-yoga-SAnti	DONE	cpd3
-3	113605	paYcagrAmI	paYca-grAmI	f		TODO	init:parent=paYca
+3	113605	paYcagrAmI	paYca-grAmI	f	paYca-grAmI	DONE	cpd_stemderiv:grAmI<-grAma(gen)
 3	113606	paYcaGAta	paYca-GAta	m	paYca-GAta	DONE	cpd1
 3	113607	paYcacakzus	paYca-cakzus	m	paYca-cakzus	DONE	cpd1
 3	113608	paYcacatvAriMSa	paYca-catvAriMSa	m:f#I:n	paYca-catvAriMSa	DONE	cpd1
@@ -103101,7 +103101,7 @@
 3	113631	paYcajYAna	paYca-jYAna	m	paYca-jYAna	DONE	cpd1
 3	113632	paYcaqAkinI	paYca-qAkinI	f	paYca-qAkinI	DONE	cpd1
 3	113633	paYcatakza	paYca-takza	n	paYca-takza	DONE	cpd1
-3	113634	paYcatakzI	paYca-ta~kzI	f		TODO	init:parent=paYca
+3	113634	paYcatakzI	paYca-ta~kzI	f	paYca-takzI	DONE	cpd_stemderiv:takzI<-takza(gen)
 3	113635	paYcatattva	paYca-tattva	n	paYca-tattva	DONE	cpd1
 4	113637	paYcatattvaprakASa	paYca-tattva-prakASa	m	paYcatattva-prakASa	DONE	cpd1
 4	113637.1	paYcatattvAtmakastotra	paYca-tat~tvA@tmaka-stotra	n	paYcatattva+Atmaka-stotra	DONE	srs2
@@ -103249,7 +103249,7 @@
 3	113751	paYcapurARIya	paYca-purARIya	m:f:n	paYca-purARIya	DONE	cpd1
 3	113752	paYcapuruzam	paYca-puruzam	ind	paYca-puruza	DONE	cpd1:+m
 3	113753	paYcapuzpamaya	paYca-puzpamaya	m:f#I:n	paYca-puzpamaya	DONE	cpd1
-3	113754	paYcapUlI	paYca-pUlI	f		TODO	init:parent=paYca
+3	113754	paYcapUlI	paYca-pUlI	f	paYca-pUlI	DONE	cpd_stemderiv:pUlI<-pUla(gen)
 3	113755	paYcaprakaraRa	paYca-prakaraRa	n	paYca-prakaraRa	DONE	cpd1
 3	113756	paYcaprakaraRI	paYca-prakara~RI	f	paYca-prakaraRI	DONE	cpd1
 3	113757	paYcaprayAga	paYca-prayAga	m	paYca-prayAga	DONE	cpd1
@@ -103331,7 +103331,7 @@
 3	113831	paYcayAma	paYca-yAma	m:f:n	paYca-yAma	DONE	cpd1
 3	113832	paYcayuga	paYca-yuga	n	paYca-yuga	DONE	cpd1
 3	113833	paYcayojana	paYca-yojana	n	paYca-yojana	DONE	cpd1
-3	113834	paYcayojanI	paYca-yoja~nI	f		TODO	init:parent=paYca
+3	113834	paYcayojanI	paYca-yoja~nI	f	paYca-yojanI	DONE	cpd_stemderiv:yojanI<-yojana(gen)
 3	113835	paYcarakzaka	paYca-rakzaka	m	paYca-rakzaka	DONE	cpd1
 3	113836	paYcarakzA	paYca-rakzA	f	paYca-rakzA	DONE	cpd1
 3	113837	paYcaratna	paYca-ratna	n	paYca-ratna	DONE	cpd1
@@ -103369,7 +103369,7 @@
 3	113862	paYcalakzaRa	paYca-lakzaRa	m:f:n	paYca-lakzaRa	DONE	cpd1
 3B	113863	paYcalakzaRa	paYca-lakzaRa	n	paYcalakzaRa	DONE	gender:n of paYcalakzaRa
 4	113864	paYcalakzaRaviDi	paYca-lakzaRa-viDi	m	paYcalakzaRa-viDi	DONE	cpd1
-3	113865	paYcalakzaRI	paYca-lakzaRI	f		TODO	init:parent=paYca
+3	113865	paYcalakzaRI	paYca-lakzaRI	f	paYca-lakzaRI	DONE	cpd_stemderiv:lakzaRI<-lakzaRa(gen)
 4	113865.1	paYcalakzaRIkroqa	paYca-lakzaRI-kroqa	m	paYcalakzaRI-kroqa	DONE	cpd1
 4	113865.2	paYcalakzaRIwIkA	paYca-lakzaRI-wIkA	f	paYcalakzaRI-wIkA	DONE	cpd1
 4	113865.3	paYcalakzaRIprakASa	paYca-lakzaRI-prakASa	m	paYcalakzaRI-prakASa	DONE	cpd1
@@ -103482,7 +103482,7 @@
 3	113965	paYcaSUraRa	paYca-SUraRa	n	paYca-SUraRa	DONE	cpd1
 3	113966	paYcaSErIzaka	paYca-SErIzaka	n	paYca-SErIzaka	DONE	cpd1
 3	113967	paYcaSEla	paYca-SEla	m	paYca-SEla	DONE	cpd1
-3	113968	paYcaSlokI	paYca-SlokI	f		TODO	init:parent=paYca
+3	113968	paYcaSlokI	paYca-SlokI	f	paYca-SlokI	DONE	cpd_stemderiv:SlokI<-Sloka(gen)
 3	113969	paYcaza	paYca-za	m:f#A:n	paYca-za	DONE	cpd1
 3	113970	paYcazazwa	paYca-zazwa	m:f#I:n	paYca-zazwa	DONE	cpd1
 3	113971	paYcazazwi	paYca-zazwi	LEXID=card,STEM=paYcazazwi	paYca-zazwi	DONE	cpd1
@@ -103517,10 +103517,10 @@
 3	113998	paYcaskanDa	paYca—skanDa	NONE		NTD	init
 4	113998.1	paYcaskanDavimocaka	paYca-skanDa-vimocaka	m	paYcaskanDa-vimocaka	DONE	cpd1
 3	113999	paYcaskanDaka	paYca-skanDaka	n	paYca-skanDaka	DONE	cpd1
-3	114000	paYcaskanDI	paYca-skanDI	f		TODO	init:parent=paYca
+3	114000	paYcaskanDI	paYca-skanDI	f	paYca-skanDI	DONE	cpd_stemderiv:skanDI<-skanDa(gen)
 3	114001	paYcastava	paYca-stava	m	paYca-stava	DONE	cpd1
 4	114001.1	paYcastavavyAKyA	paYca-stava-vyAKyA	f	paYcastava-vyAKyA	DONE	cpd1
-3	114002	paYcastavI	paYca-stavI	f		TODO	init:parent=paYca
+3	114002	paYcastavI	paYca-stavI	f	paYca-stavI	DONE	cpd_stemderiv:stavI<-stava(gen)
 3	114003	paYcasmfti	paYca-smfti	f	paYca-smfti	DONE	cpd1
 3	114004	paYcasrotas	paYca-srotas	n	paYca-srotas	DONE	cpd1
 3	114005	paYcasvarA	paYca-svarA	f	paYca-svarA	DONE	cpd1
@@ -103544,7 +103544,7 @@
 4	114023	paYcAkzaramaya	paYcA@kzara-maya	m:f#I:n	paYcAkzara-maya	DONE	cpd1
 4	114024	paYcAkzaramAhAtmya	paYcA@kzara-mAhAtmya	n	paYcAkzara-mAhAtmya	DONE	cpd1
 4	114025	paYcAkzaraSas	paYcA@kzara-Sas	ind	paYcAkzara-Sas	DONE	wsfx:Sas:w1106
-3	114026	paYcAkzarI	paYcA@kzarI	f		TODO	init:parent=paYca
+3	114026	paYcAkzarI	paYcA@kzarI	f	paYca-akzarI	DONE	cpd_stemderiv:akzarI<-akzara(gen)
 4	114027	paYcAkzarIyantropadeSa	paYcA@kzarI-yantro@padeSa	m	paYcAkzarI-yantra+upadeSa	DONE	cpd1:srs
 4	114027.1	paYcAkzarIviDAna	paYcA@kzarI-viDAna	n	paYcAkzarI-viDAna	DONE	cpd1
 4	114027.2	paYcAkzarIzawprayoga	paYcA@kzarI-zaw-prayoga	m	paYcAkzarI-zaw-prayoga	DONE	cpd3
@@ -103599,7 +103599,7 @@
 3	114056	paYcAtapA	paYcA@tapA	f	paYca+atapA*,paYca+AtapA	DONE	srs2?
 3	114057	paYcAtmaka	paYcA@tmaka	m:f:n	paYca+Atmaka	DONE	srs2
 4	114057.1	paYcAtmakatva	paYcA@tmaka-tva	n	paYcAtmaka-tva	DONE	wsfx:tva:w1239
-3	114058	paYcADyAyI	paYcA@DyAyI	f		TODO	init:parent=paYca
+3	114058	paYcADyAyI	paYcA@DyAyI	f	paYca-aDyAyI	DONE	cpd_stemderiv:aDyAyI<-aDyAya(gen)
 3	114059	paYcAnana	paYcA@nana	m:f:n	paYca+anana,paYca+Anana	DONE	srs2?
 3B	114060	paYcAnana	paYcA@nana	m	paYcAnana	DONE	gender:m of paYcAnana
 3B	114061	paYcAnana	paYcAnana	NONE		NTD	init
@@ -105299,7 +105299,7 @@
 3	115964	payoDara	payo-Dara	m	payo-Dara	DONE	cpd1
 4	115971	payoDarIBU	payoDarIBU	VERB:K		NTD	init
 4	115972	payoDaronnati	payo-Da~ro@nnati	f	payoDara+unnati	DONE	srs2
-3	115973	payoDas	payo-Das	m		TODO	init:parent=payo
+3	115973	payoDas	payo-Das	m	payo-Das	DONE	cpd_stemderiv:Das<-DA(root)
 3	115975	payoDA	payo-DA	m:f:n	payo-DA	DONE	cpd1
 3	115976	payoDArA	payo-DArA	f	payo-DArA	DONE	cpd1
 4	115977.1	payoDArAgfha	payo-DArA-gfha	n	payoDArA-gfha	DONE	cpd1
@@ -108521,7 +108521,7 @@
 3B	119525	parRaSabarI	parRa-SabarI	f	parRaSabarI	DONE	gender:f of parRaSabara
 3	119526	parRaSabda	parRa-Sabda	m	parRa-Sabda	DONE	cpd1
 3	119527	parRaSayyA	parRa-SayyA	f	parRa-SayyA	DONE	cpd1
-3	119528	parRaSar	parRa-Sar	m		TODO	init:parent=parRa
+3	119528	parRaSar	parRa-Sar	m	parRa-Sar	DONE	cpd_stemderiv:Sar<-SF(root)
 3	119529	parRaSAKA	parRa-SAKA	f	parRa-SAKA	DONE	cpd1
 3	119530	parRaSAda	parRa-SAda	m	parRa-SAda	DONE	cpd1
 3	119531	parRaSAlA	parRa-SAlA	f	parRa-SAlA	DONE	cpd1
@@ -109324,7 +109324,7 @@
 3	120473	pavitrarogaparihAraprayoga	pavitra-roga-parihAra-prayoga	m	pavitra-roga-parihAra-prayoga	DONE	cpd3
 3	120474	pavitravat	pavitra-vat	m:f:n	pavitra-vat	DONE	wsfx:vat:w1233
 3B	120474.2	pavitravatI	pavitra-vatI	f	pavitravatI	DONE	gender:f of pavitravat
-3	120474.21	pavitrAtipavitra	pavi~trA@tipavitra	m:f:n		TODO	init:parent=pavitra
+3	120474.21	pavitrAtipavitra	pavi~trA@tipavitra	m:f:n	pavitra-atipavitra	DONE	cpd_stemderiv:atipavitra<-ati+pU(pfxderiv)
 3	120475	pavitrAropaRa	pavitrA@ropaRa	n	pavitra+aropaRa,pavitra+AropaRa	DONE	srs2?
 4	120476	pavitrAropaRaputradEkAdaSI	pavitrA@ropaRa-putra-dE@kAdaSI	f	pavitrAropaRa-putrada+ekAdaSI,pavitrAropaRa-putradA+ekAdaSI	DONE	cpd1:srs
 4	120476.1	pavitrAropaRaviDAna	pavitrA@ropaRa-viDAna	n	pavitrAropaRa-viDAna	DONE	cpd1
@@ -109571,7 +109571,7 @@
 3	120730	paScAdahas	paScAd-ahas	ind	paScAd-ahas	DONE	cpd1
 3	120731	paScAdukti	paScAd-ukti	f	paScAd-ukti	DONE	cpd1
 3	120732	paScAdGAwa	paScAd-GAwa	m	paScAd-GAwa	DONE	cpd1
-3	120733	paScAddaGvan	paScAd-daGvan	m:f:n		TODO	init:parent=paScAd
+3	120733	paScAddaGvan	paScAd-daGvan	m:f:n	paScAd-daGvan	DONE	cpd_stemderiv:daGvan<-daG(root)
 3	120734	paScAddvArika	paScAd-dvArika	m:f:n	paScAd-dvArika	DONE	cpd1
 3	120735	paScAdbadDapuruza	paScAd-badDa-puruza	m	paScAd-badDa-puruza	DONE	cpd3
 3	120736	paScAdbAhubadDa	paScAd—bAhu-badDa	NONE		NTD	init
@@ -109605,7 +109605,7 @@
 4	120764.2	paScimaraNgamAhAtmya	paScima-raNga-mAhAtmya	n	paScimaraNga-mAhAtmya	DONE	cpd1
 4	120764.3	paScimaraNgarAjastava	paScima-raNga-rAja-stava	m	paScimaraNga-rAja-stava	DONE	cpd3
 3	120765	paScimAcala	paScimA@cala	m	paScima+acala	DONE	srs2
-3	120766	paScimAnupAka	paScimA@nupAka	m		TODO	init:parent=paScima
+3	120766	paScimAnupAka	paScimA@nupAka	m	paScima-anupAka	DONE	cpd_stemderiv:anupAka<-anu+pac(pfxderiv)
 3	120767	paScimABimuKa	paScimA@BimuKa	m:f:n	paScima+aBimuKa	DONE	srs2
 3	120768	paScimAmbuDi	paScimA@mbuDi	m	paScima+ambuDi	DONE	srs2
 3	120769	paScimArDa	paScimA@rDa	m:n	paScima+arDa,paScima+ArDa	DONE	srs2?
@@ -110896,7 +110896,7 @@
 3	122190	pApacArin	pApa-cArin	m:f:n	pApa-cArin	DONE	cpd1
 3	122191	pApacetas	pApa-cetas	m:f:n	pApa-cetas	DONE	cpd1
 3	122192	pApacelikA	pApa-celikA	f	pApa-celikA	DONE	cpd1
-3	122193	pApacelI	pApa-ce~lI	f		TODO	init:parent=pApa
+3	122193	pApacelI	pApa-ce~lI	f	pApa-celI	DONE	cpd_stemderiv:celI<-cela(gen)
 3	122194	pApacEla	pApa-cEla	n	pApa-cEla	DONE	cpd1
 3	122195	pApaja	pApa-ja	m:f:n	pApa-ja	DONE	cpd1
 3	122196	pApajIva	pApa-jIva	m:f:n	pApa-jIva	DONE	cpd1
@@ -111323,7 +111323,7 @@
 3	122628	pAraskarasamfti	pAraskara-samfti	f	pAraskara-samfti	DONE	cpd1
 1	122629	pArasvata	pArasvata	m:f#I:n	pArasvata	DONE	noparts
 1	122630	pArApata	pArApata	m	pArApata	DONE	noparts
-3	122631	pArApatapadI	pArApata-padI	f		TODO	init:parent=pArApata
+3	122631	pArApatapadI	pArApata-padI	f	pArApata-padI	DONE	cpd_stemderiv:padI<-pad(root)
 2	122632	pArApataka	pArApataka	m	pArApataka	DONE	noparts
 1	122633	pArApAra	pArApAra	NONE		NTD	init
 1	122634	pArAruka	pArAruka	m	pArAruka	DONE	noparts
@@ -111343,7 +111343,7 @@
 1B	122647	pArAvata	pArAvata	n	pArAvata	DONE	noparts
 3	122648	pArAvataGnI	pArAvata-GnI	f	pArAvata-GnI	DONE	cpd1
 3	122649	pArAvatadeSa	pArAvata-deSa	m	pArAvata-deSa	DONE	cpd1
-3	122650	pArAvatapadI	pArAvata-padI	f		TODO	init:parent=pArAvata
+3	122650	pArAvatapadI	pArAvata-padI	f	pArAvata-padI	DONE	cpd_stemderiv:padI<-pad(root)
 3	122651	pArAvatamAlAya	pArAvatamAlAya	VERB:N		NTD	init
 3	122652	pArAvatasavarRa	pArAvata-savarRa	m	pArAvata-savarRa	DONE	cpd1
 4	122653	pArAvatasavarRASva	pArAvata-savar~RA@Sva	m	pArAvatasavarRa+aSva,pArAvatasavarRa+ASva	DONE	srs2?
@@ -111388,7 +111388,7 @@
 3	122682	pArikzi	pAri-kzi	m	pAri-kzi	DONE	cpd1
 3	122683	pArikzit	pAri-kzit	m	pAri-kzit	DONE	cpd1
 3	122683.1	pArikzita	pAri—kzita	NONE		NTD	init
-3	122684	pArikzitI	pAri-kzitI	f		TODO	init:parent=pAri
+3	122684	pArikzitI	pAri-kzitI	f	pAri-kzitI	DONE	cpd_stemderiv:kzitI<-kzi(root)
 3	122685	pArikzitIya	pAri-kzi~tIya	m	pArikzit+Iya	DONE	+wsfx1:Iya
 3	122689	pArikzepaka	pAri-kzepaka	m:n	pAri-kzepaka	DONE	cpd1
 3	122689.1	pArikzepika	pAri-kzepika	m:n	pAri-kzepa+ika	DONE	cpd1:+wsfx:ika
@@ -112891,7 +112891,7 @@
 3	124335	pipIlikAparisarpaRa	pipIlikA-parisarpaRa	n	pipIlikA-parisarpaRa	DONE	cpd1
 3	124336	pipIlikAmaDya	pipIlikA-maDya	m:f:n	pipIlikA-maDya	DONE	cpd1
 3	124337	pipIlikAvat	pipIlikA-vat	ind	pipIlikA-vat	DONE	wsfx:vat:w1233
-3	124338	pipIlikotkiraRa	pipIliko@tkiraRa	n		TODO	init:parent=pipIlikA
+3	124338	pipIlikotkiraRa	pipIliko@tkiraRa	n	pipIlikA-utkiraRa	DONE	cpd_stemderiv:utkiraRa<-ut+kF(pfxderiv)
 3	124339	pipIlikodvApa	pipIliko@~dvApa	m	pipIlikA+udvApa	DONE	srs2
 3	124340	pipIlikotsaraRa	pipIliko@tsaraRa	n	pipIlikA+utsaraRa	DONE	srs2
 1	124341	pipIzat	pipIzat	m:f:n	pipIzat	DONE	noparts
@@ -113593,11 +113593,11 @@
 3	125094	puMnAman	puM-nAman	m:f:n	puM-nAman	DONE	cpd1
 3B	125094.1	puMnAman	puM-nAman	m	puMnAman	DONE	gender:m of puMnAman
 2	125095	puMS	puMS	ICF:puMs		NTD	init
-3	125096	puMScalI	puMS-calI	f		TODO	init:parent=puMS
+3	125096	puMScalI	puMS-calI	f	puMS-calI	DONE	cpd_stemderiv:calI<-cal(root)
 4	125096.1	puMScalIcala	puMS-calI-cala	m	puMScalI-cala	DONE	cpd1
 4	125097	puMScalIputra	puMS-ca~lI-putra	m	puMScalI-putra	DONE	cpd1
 4	125098	puMScalIya	puMS-ca~lIya	m	puMS-cal+Iya	DONE	cpd5:+wsfx:Iya
-3	125099	puMScalU	puMS-calU	f		TODO	init:parent=puMS
+3	125099	puMScalU	puMS-calU	f	puMS-calU	DONE	cpd_stemderiv:calU<-cal(root)
 3B	125100	puMScalU	puMS-calU	m	puMScalU	DONE	gender:m of puMScalU
 3	125101	puMScihna	puMS-cihna	n	puMS-cihna	DONE	cpd1
 3	125102	puMScora	puMS-cora	m	puMS-cora	DONE	cpd1
@@ -113988,7 +113988,7 @@
 3	125515	putrakfTa	putra-kfTa	m:n	putra-kfTa	DONE	cpd1
 3	125516	putrakramadIpikA	putra-krama-dIpikA	f	putra-kramadIpikA	DONE	cpd1:*
 3	125517	putraGnI	putra—GnI	NONE		NTD	init
-3	125518	putrajagDI	putra-jagDI	f		TODO	init:parent=putra
+3	125518	putrajagDI	putra-jagDI	f	putra-jagDI	DONE	cpd_stemderiv:jagDI<-jakz(root)
 3	125519	putrajananI	putra-jananI	f	putra-jananI	DONE	cpd1
 3	125520	putrajAta	putra-jAta	m:f:n	putra-jAta	DONE	cpd1
 3	125521	putrajIva	putra—jIva	NONE		NTD	init
@@ -114795,7 +114795,7 @@
 3	126351	purunizWA	puru-nizWA	m:f:n	puru-nizWA	DONE	cpd1
 3	126351.1	purunizWa	puru-nizWa	m:f:n	puru-nizWa	DONE	cpd1
 3	126352	purunfmRa	puru-nfmRa	m:f:n	puru-nfmRa	DONE	cpd1
-3	126353	purupanTA	puru-panTA	m		TODO	init:parent=puru
+3	126353	purupanTA	puru-panTA	m	puru-panTA	DONE	cpd_stemderiv:panTA<-paT(root)
 3	126354	purupaSu	puru-paSu	m:f:n	puru-paSu	DONE	cpd1
 3	126355	puruputra	puru-putra	m:f#A:n	puru-putra	DONE	cpd1
 3	126356	purupeSa	puru-peSa	m:f:n	puru-peSa	DONE	cpd1
@@ -117376,7 +117376,7 @@
 3	129178	pEppalAdopanizad	pEppalA~do@panizad	f	pEppalAda+upanizad	DONE	srs2
 3	129179	pEppalAdaka	pEppalA~daka	m:f#I:n	pEppalA*-daka	DONE	cpd5:+fauxcpd
 3B	129180	pEppalAdaka	pEppalA~daka	n	pEppalAdaka	DONE	gender:n of pEppalAdaka
-3	129181	pEppalAdi	pEppalA~di	m		TODO	init:parent=pEppalAda
+3	129181	pEppalAdi	pEppalA~di	m	pEppalA-di	DONE	cpd_stemderiv:di<-dA,dad(root)
 2	129183	pEppalAyani	pEppalAyani	m	pEppalAyani	DONE	noparts
 2	129184	pEppalIkacCapa	pEppalI-kacCapa	m:f:n	pEppalI+kacCapa	DONE	cpd1a:pEppalI<-pEppala
 1	129185	pEyavana	pEyavana	NONE		NTD	init
@@ -124498,7 +124498,7 @@
 3	137605	praSnakaTA	praSna-kaTA	f	praSna-kaTA	DONE	cpd1
 3	137606	praSnakalpalatA	praSna-kalpalatA	f	praSna-kalpalatA	DONE	cpd1
 3	137607	praSnakfzRIya	praSna-kfzRIya	n	praSna-kfzRa+Iya	DONE	cpd1:+wsfx:Iya
-3	137608	praSnakozWI	praSna-kozWI	f		TODO	init:parent=praSna
+3	137608	praSnakozWI	praSna-kozWI	f	praSna-kozWI	DONE	cpd_stemderiv:kozWI<-kozWa(gen)
 3	137609	praSnakOmudI	praSna-kOmudI	f	praSna-kOmudI	DONE	cpd1
 3	137610	praSnagranTa	praSna-granTa	m	praSna-granTa	DONE	cpd1
 3	137611	praSnacaRqeSvara	praSna-caRqe@Svara	m	praSna-caRqeSvara	DONE	cpd1
@@ -125286,7 +125286,7 @@
 3	138627	prahozin	pra~hozin	m:f:n	pra+hozin	DONE	pfx2:pra
 1	138628	prahf	prahf	VERB:K		NTD	init
 2	138629	prahara	pra-hara	m:f#A	pra-hara	DONE	pfx1:pra
-3	138632	praharakuwumbI	pra-hara-kuwumbI	f		TODO	init:parent=prahara
+3	138632	praharakuwumbI	pra-hara-kuwumbI	f	prahara-kuwumbI	DONE	cpd_stemderiv:kuwumbI<-kuwumba(gen)
 3	138633	praharavirati	pra-hara-virati	f	prahara-virati	DONE	cpd1
 3	138634	praharaka	pra~haraka	m	pra+haraka	DONE	pfx2:pra
 3	138636	praharaRa	pra~haraRa	n	pra+haraRa	DONE	pfx2:pra
@@ -125417,7 +125417,7 @@
 3	138781	prAkzAlana	prA—kzAlana	NONE		NTD	init
 3	138782	prAKarya	prA-Karya	n	prA-Karya	DONE	cpd1
 3	138784	prAgadya	prA-gadya	m:f:n	prA-gadya	DONE	cpd1
-3	138785	prAgalBI	prA-galBI	f		TODO	init:parent=prA
+3	138785	prAgalBI	prA-galBI	f	prA-galBI	DONE	cpd_stemderiv:galBI<-galBa(gen)
 3	138786	prAgalBya	prA-galBya	n	prA-galBya	DONE	cpd1
 4	138790	prAgalByabudDi	prA-galBya-budDi	f	prAgalBya-budDi	DONE	cpd1
 4	138791	prAgalByavat	prA-galBya-vat	m:f:n	prAgalBya-vat	DONE	wsfx:vat:w1233
@@ -125584,7 +125584,7 @@
 3	138950	prAvartaka	prA—vartaka	NONE		NTD	init
 3	138951	prAvarzin	prA-varzin	m:f:n	prA-varzin	DONE	cpd1
 3	138952	prAvahaRi	prA-vahaRi	m		TODO	init:parent=prA
-3	138952.1	prAvAduka	prA-vAduka	m		TODO	init:parent=prA
+3	138952.1	prAvAduka	prA-vAduka	m	prA-vAduka	DONE	cpd_stemderiv:vAduka<-vad(root)
 3	138953	prAvAlika	prA-vAlika	m	prA-vAlika	DONE	cpd1
 3	138954	prAvAsa	prA-vAsa	m:f#I:n	prA-vAsa	DONE	cpd1
 4	138955	prAvAsika	prA-vA~sika	m:f#I:n	prA-vAsika	DONE	cpd5
@@ -125612,7 +125612,7 @@
 4	138976	prAsaNgavAhIvAh	prA-saNga-vAhIvAh	m:f:n		TODO	init:parent=prAsaNga
 4	138976.1	prAsaNgavAhIvah	prA—saNga—vAhIvah	NONE		NTD	init
 3	138977	prAsaNgika	prA-saNgika	m:f#I:n	prA-saNgika	DONE	cpd1
-3	138982	prAsaNgya	prA-saNgya	m:f:n		TODO	init:parent=prA
+3	138982	prAsaNgya	prA-saNgya	m:f:n	prA-saNgya	DONE	cpd_stemderiv:saNgya<-saYj(root)
 3B	138983	prAsaNgya	prA-saNgya	m	prAsaNgya	DONE	gender:m of prAsaNgya
 3	138984	prAsaca	prA-saca	m:f#I:n	prA-saca	DONE	cpd1
 3B	138985	prAsaca	prA-saca	m	prAsaca	DONE	gender:m of prAsaca
@@ -126001,7 +126001,7 @@
 3	139382	prANIza	prAN-Iza	m:f:n	prAN-Iza	DONE	cpd1
 3	139383	prANnayana	prAN-nayana	n	prAN-nayana	DONE	cpd1
 3	139384	prANnAsikA	prAN-nAsikA	f	prAN-nAsikA	DONE	cpd1
-3	139385	prANnAsikI	prAN-nAsi~kI	f		TODO	init:parent=prAN
+3	139385	prANnAsikI	prAN-nAsi~kI	f	prAN-nAsikI	DONE	cpd_stemderiv:nAsikI<-nAsika(gen)
 3	139386	prANnyAya	prAN-nyAya	m	prAN-nyAya	DONE	cpd1
 4	139387	prANnyAyottara	prAN-nyA~yo@ttara	n	prANnyAya+uttara	DONE	srs2
 3	139388	prANnyAya	prAN-nyAya	m:f:n	prAN-nyAya	DONE	cpd1
@@ -126622,7 +126622,7 @@
 3	140074	prAptavyavahAra	prA@pta-vyavahAra	m	prApta-vyavahAra	DONE	cpd1
 3	140075	prAptaSrI	prA@pta-SrI	m:f:n	prApta-SrI	DONE	cpd1
 3	140076	prAptasUrya	prA@pta-sUrya	m:f#A:n	prApta-sUrya	DONE	cpd1
-3	140077	prAptAnujYa	prA@ptA@nujYa	m:f:n		TODO	init:parent=prApta
+3	140077	prAptAnujYa	prA@ptA@nujYa	m:f:n	prApta-anujYa	DONE	cpd_stemderiv:anujYa<-anu+jYA(pfxderiv)
 3	140078	prAptAparADa	prA@ptA@parADa	m:f:n	prApta+aparADa	DONE	srs2
 3	140079	prAptArTa	prA@ptA@rTa	m:f:n	prApta+arTa,prApta+ArTa	DONE	srs2?
 3B	140080	prAptArTa	prA@ptA@rTa	m	prAptArTa	DONE	gender:m of prAptArTa
@@ -127156,7 +127156,7 @@
 3	140586	priyavat	priya-vat	m:f:n	priya-vat	DONE	wsfx:vat:w1233
 3	140587	priyavadya	priya-vadya	n	priya-vadya	DONE	cpd1
 3	140588	priyavayasya	priya-vayasya	m	priya-vayasya	DONE	cpd1
-3	140589	priyavarRI	priya-varRI	f		TODO	init:parent=priya
+3	140589	priyavarRI	priya-varRI	f	priya-varRI	DONE	cpd_stemderiv:varRI<-varRa(gen)
 3	140591	priyavallI	priya-vallI	f	priya-vallI	DONE	cpd1
 3	140592	priyavasantaka	priya-vasantaka	m	priya-vasantaka	DONE	cpd1
 3	140593	priyavastu	priya-vastu	n	priya-vastu	DONE	cpd1
@@ -129085,7 +129085,7 @@
 3	142764	banDupAla	banDu-pAla	m	banDu-pAla	DONE	cpd1
 3	142765	banDupAlita	banDu-pAlita	m	banDu-pAlita	DONE	cpd1
 3	142766	banDupuzpamAla	banDu-puzpa-mAla	m:f:n	banDu-puzpa-mAla	DONE	cpd3
-3	142767	banDupfC	banDu-pfC	m:f:n		TODO	init:parent=banDu
+3	142767	banDupfC	banDu-pfC	m:f:n	banDu-pfC	DONE	cpd_stemderiv:pfC<-praC(root)
 3	142768	banDupraBa	banDu-praBa	m	banDu-praBa	DONE	cpd1
 3	142769	banDupriya	banDu-priya	m:f:n	banDu-priya	DONE	cpd1
 3	142770	banDuprIti	banDu-prIti	f	banDu-prIti	DONE	cpd1
@@ -129124,7 +129124,7 @@
 2B	142802	banDurA	banDurA	NONE		NTD	init
 2B	142803	banDura	banDura	n	banDura	DONE	noparts
 3	142804	banDurakomalANguli	banDura-komalA@Nguli	m:f:n	banDura-komala+aNguli,banDura-komalA+aNguli	DONE	cpd1:srs
-3	142805	banDuragAtrI	banDura-gAtrI	f		TODO	init:parent=banDura
+3	142805	banDuragAtrI	banDura-gAtrI	f	banDura-gAtrI	DONE	cpd_stemderiv:gAtrI<-gAtra(gen)
 2	142806	banDurita	banDurita	m:f:n	banDurita	DONE	noparts
 2	142808	banDurIya	banDurIya	NONE		NTD	init
 2	142809	banDula	banDula	m:f:n	banDula	DONE	noparts
@@ -129455,7 +129455,7 @@
 3	143154	balaprasU	bala-prasU	f	bala-prasU	DONE	cpd1
 3	143155	balaprARa	bala-prA@Ra	n	bala-prARa	DONE	cpd1
 3	143156	balabanDu	bala-banDu	m	bala-banDu	DONE	cpd1
-3	143158	balabalI	bala-balI	f		TODO	init:parent=bala
+3	143158	balabalI	bala-balI	f	bala-balI	DONE	cpd_stemderiv:balI<-bala(gen)
 3	143159	balaBadra	bala-Badra	m:f:n	bala-Badra	DONE	cpd1
 3B	143166	balaBadrA	bala-BadrA	f	balaBadrA	DONE	gender:f of balaBadra
 3B	143167	balaBadrA	bala—BadrA	NONE		NTD	init
@@ -132145,7 +132145,7 @@
 1	146004	bus	bus	VERB:V		NTD	init
 2	146005	busa	busa	n	busa	DONE	noparts
 2B	146011	busA	busA	f	busA	DONE	noparts
-3	146012	busaplAvI	busa-plAvI	f		TODO	init:parent=busa
+3	146012	busaplAvI	busa-plAvI	f	busa-plAvI	DONE	cpd_stemderiv:plAvI<-plAva(gen)
 2	146013	busasa	busasa	m:f:n	busasa	DONE	noparts
 1	146014	bust	bust	VERB:V		NTD	init
 1	146015	busta	busta	m:n	busta	DONE	noparts
@@ -132427,7 +132427,7 @@
 3	146292	bfhadDemAdri	bfhad-DemA@dri	m		TODO	init:parent=bfhad
 3	146293	bfhadDomapadDati	bfhad-Doma-padDati	f		TODO	init:parent=bfhad
 3	146294	bfhadDvaja	bfhad-Dvaja	m	bfhad-Dvaja	DONE	cpd1
-3	146295	bfhadDvanI	bfhad-DvanI	f		TODO	init:parent=bfhad
+3	146295	bfhadDvanI	bfhad-DvanI	f	bfhad-DvanI	DONE	cpd_stemderiv:DvanI<-Dvan(root)
 3	146295.1	bfhadbala	bfhad-bala	m	bfhad-bala	DONE	cpd1
 3	146295.2	bfhadbIja	bfhad-bIja	m	bfhad-bIja	DONE	cpd1
 3	146296	bfhadbfhaspati	bfhad-bfhaspati	m	bfhad-bfhaspati	DONE	cpd1
@@ -133219,7 +133219,7 @@
 4	147118.35	brahmasUtravfttivArttika	brahma-sUtra-vftti-vArttika	n	brahmasUtra-vfttivArttika	DONE	cpd1
 4	147118.4	brahmasUtrasaMgati	brahma-sUtra-saMgati	f	brahmasUtra-saMgati	DONE	cpd1
 4	147118.45	brahmasUtrAdvEtavftti	brahma-sU~trA@dvEta-vftti	f	brahmasUtra+advEta-vftti	DONE	srs2
-4	147118.5	brahmasUtrAnuBAzya	brahma-sU~trA@nuBAzya	n		TODO	init:parent=brahmasUtra
+4	147118.5	brahmasUtrAnuBAzya	brahma-sU~trA@nuBAzya	n	brahmasUtra-anuBAzya	DONE	cpd_stemderiv:anuBAzya<-anu+BAz(pfxderiv)
 4	147118.55	brahmasUtrAnuBAzyapradIpa	brahma-sU~trA@nuBAzya-pradIpa	m	brahmasUtrAnuBAzya-pradIpa	DONE	cpd5
 4	147118.6	brahmasUtrAnuBAzyavivaraRa	brahma-sU~trA@nuBAzya-vivaraRa	n	brahmasUtrAnuBAzya-vivaraRa	DONE	cpd5
 4	147118.65	brahmasUtrAnuvyAKyAna	brahma-sU~trA@nuvyA@KyAna	n	brahmasUtra+anuvyAKyAna	DONE	srs2
@@ -133269,7 +133269,7 @@
 4	147157	brahmARqayAmalepaYcamIsADana	brahmA@Rqa-yAmale paYcamI-sADana	n		TODO	init:parent=brahmARqa
 3	147158	brahmAtiTi	brahmA@tiTi	m	brahma+atiTi	DONE	srs2
 3	147159	brahmAtmaBU	brahmA@tma-BU	m	brahma+Atma-BU	DONE	srs2
-3	147160	brahmAdanI	brahmA@danI	f		TODO	init:parent=brahma
+3	147160	brahmAdanI	brahmA@danI	f	brahma-adanI	DONE	cpd_stemderiv:adanI<-adana(gen)
 3	147161	brahmAdarSa	brahmA@darSa	m	brahma+adarSa,brahma+AdarSa	DONE	srs2?
 3	147162	brahmAdijAtA	brahmA@di-jAtA	f	brahma+Adi-jAtA	DONE	srs2
 3	147163	brahmAditya	brahmA@ditya	m	brahma+Aditya	DONE	srs2
@@ -133551,7 +133551,7 @@
 2	147429	brAhmaRi	brAhmaRi	ICF:brAhmaRI		NTD	init
 3	147430	brAhmaRikalpA	brAhmaRi-kalpA	f	brAhmaRi-kalpA	DONE	cpd1
 3	147431	brAhmaRigotrA	brAhmaRi-gotrA	f	brAhmaRi-gotrA	DONE	cpd1
-3	147432	brAhmaRicelI	brAhmaRi-celI	f		TODO	init:parent=brAhmaRi
+3	147432	brAhmaRicelI	brAhmaRi-celI	f	brAhmaRi-celI	DONE	cpd_stemderiv:celI<-cela(gen)
 3	147433	brAhmaRitamA	brAhmaRi-tamA	f	brAhmaRi-tamA	DONE	cpd1
 3	147434	brAhmaRitarA	brAhmaRi-tarA	f	brAhmaRi-tarA	DONE	cpd1
 3	147435	brAhmaRibruvA	brAhmaRi-bruvA	f	brAhmaRi-bruvA	DONE	cpd1
@@ -133912,7 +133912,7 @@
 3	147816	Bagavattama	Bagavat-tama	m:f:n	Bagavat-tama	DONE	wsfx:tama:w1242
 3	147817	Bagavattara	Bagavat-tara	m:f:n	Bagavat-tara	DONE	wsfx:tara:w1242
 3	147818	Bagavattva	Bagavat-tva	n	Bagavat-tva	DONE	wsfx:tva:w1239
-3	147819	BagavatpadI	Bagavat-padI	f		TODO	init:parent=Bagavat
+3	147819	BagavatpadI	Bagavat-padI	f	Bagavat-padI	DONE	cpd_stemderiv:padI<-pad(root)
 3	147820	BagavatpAdAcArya	Bagavat-pAdA@cArya	m	Bagavat-pAda+AcArya,Bagavat-pAdA+AcArya	DONE	cpd1:srs
 3	147821	BagavatpAdABAzaRa	Bagavat-pAdA@BAzaRa	n	Bagavat-pAda+aBAzaRa,Bagavat-pAda+ABAzaRa,Bagavat-pAdA+aBAzaRa,Bagavat-pAdA+ABAzaRa	DONE	cpd1:srs
 3	147822	BagavatpUjAviDi	Bagavat-pUjA-viDi	m	Bagavat-pUjAviDi	DONE	cpd1:*
@@ -135160,7 +135160,7 @@
 3	149178	BavAnISaMkara	BavAnI-SaMkara	m	BavAnI-SaMkara	DONE	cpd1
 3	149179	BavAnIsaKa	BavAnI-saKa	m	BavAnI-saKa	DONE	cpd1
 3	149180	BavAnIsahasranAman	BavAnI-sahasra-nAman	n	BavAnI-sahasranAman	DONE	cpd1
-4	149181	BavAnIsahasranAmabIjAkzarI	BavAnI-sahasra-nA~ma-bIjA@kzarI	f		TODO	init:parent=BavAnIsahasranAman
+4	149181	BavAnIsahasranAmabIjAkzarI	BavAnI-sahasra-nA~ma-bIjA@kzarI	f	BavAnIsahasranAma-bIjAkzarI	DONE	cpd_stemderiv:bIjAkzarI<-bIjAkzara(gen)
 4	149181.1	BavAnIsahasranAmayantra	BavAnI-sahasra-nA~ma-yantra	n	BavAnIsahasranAma-yantra	DONE	cpd1
 4	149181.2	BavAnIsahasranAmastotra	BavAnI-sahasra-nA~ma-stotra	n	BavAnIsahasranAma-stotra	DONE	cpd1
 3	149182	BavAnIsahAya	BavAnI-sahAya	m	BavAnI-sahAya	DONE	cpd1
@@ -135783,7 +135783,7 @@
 3	149856	BAdrapada	BAdra-pada	m	BAdra-pada	DONE	cpd1
 3B	149857	BAdrapadA	BAdra-padA	f	BAdrapadA	DONE	gender:f of BAdrapada
 3B	149858	BAdrapadI	BAdra-padI	f	BAdrapadI	DONE	gender:f of BAdrapada
-3	149859	BAdrabAhavI	BAdra-bAhavI	f		TODO	init:parent=BAdra
+3	149859	BAdrabAhavI	BAdra-bAhavI	f	BAdra-bAhavI	DONE	cpd_stemderiv:bAhavI<-bAhava(gen)
 3	149860	BAdrabAheya	BAdra-bAheya	m		TODO	init:parent=BAdra
 3	149861	BAdramAtura	BAdra-mAtura	m	BAdra-mAtura	DONE	cpd1
 3	149862	BAdramOYja	BAdra-mOYja	m:f#I:n	BAdra-mOYja	DONE	cpd1
@@ -136602,7 +136602,7 @@
 3	150843	BinnamaryAdin	Binna-maryAdin	m:f:n	Binna-maryAdin	DONE	cpd1
 3	150844	BinnamastakapiRqaka	Binna-mastaka-piRqaka	m:f:n	Binna-mastakapiRqaka	DONE	cpd1
 3	150845	BinnamastakapiRqika	Binna-mastaka-piR~qika	m:f:n	Binna-mastaka-piRqika	DONE	cpd3
-3	150846	BinnayojanI	Binna-yojanI	f		TODO	init:parent=Binna
+3	150846	BinnayojanI	Binna-yojanI	f	Binna-yojanI	DONE	cpd_stemderiv:yojanI<-yojana(gen)
 3	150847	Binnaruci	Binna-ruci	m:f:n	Binna-ruci	DONE	cpd1
 3	150848	BinnaliNga	Binna-liNga	n	Binna-liNga	DONE	cpd1
 3	150849	BinnaliNgaka	Binna-liNgaka	m:f#ikA:n	Binna-liNgaka	DONE	cpd1
@@ -136845,7 +136845,7 @@
 4	151098	BImeSvaramAhAtmya	BIme@Svara-mAhAtmya	n	BImeSvara-mAhAtmya	DONE	cpd1
 3	151099	BImEkAdaSI	BImE@kAdaSI	f	BIma+ekAdaSI	DONE	srs2
 3	151100	BImottara	BImo@ttara	m	BIma+uttara	DONE	srs2
-3	151101	BImodarI	BImo@darI	f		TODO	init:parent=BIma
+3	151101	BImodarI	BImo@darI	f	BIma-udarI	DONE	cpd_stemderiv:udarI<-ud+f(pfxderiv)
 3	151102	BImOjas	BImO@jas	m:f:n	BIma+ojas	DONE	srs2
 2	151103	BImaka	BImaka	m	BImaka	DONE	noparts
 3	151104	BImakalambaka	BImaka-lambaka	m	BImaka-lambaka	DONE	cpd1
@@ -137426,7 +137426,7 @@
 3	151725	BUrati	BU-rati	m	BU-rati	DONE	cpd1
 3	151726	BUratna	BU-ratna	n	BU-ratna	DONE	cpd1
 3	151727	BUramaRa	BU-ramaRa	m	BU-ramaRa	DONE	cpd1
-3	151728	BUruRqI	BU-ruRqI	f		TODO	init:parent=BU
+3	151728	BUruRqI	BU-ruRqI	f	BU-ruRqI	DONE	cpd_stemderiv:ruRqI<-ruRqa(gen)
 3	151729	BUruh	BU-ruh	m	BU-ruh	DONE	cpd1
 3	151730	BUruha	BU-ruha	m	BU-ruha	DONE	cpd1
 3	151731	BUruha	BU-ruha	m	BU-ruha	DONE	cpd1
@@ -138731,7 +138731,7 @@
 4	153251.2	BojarAjavijaya	Boja-rAja-vijaya	m	BojarAja-vijaya	DONE	cpd1
 4	153251.3	BojarAjavftti	Boja-rAja-vftti	f	BojarAja-vftti	DONE	cpd1
 4	153251.4	BojarAjasaccarita	Boja-rAja-sac-carita	n	BojarAja-saccarita	DONE	cpd1
-3	153252	BojarAjakavivarga	Boja-rAjaka-vivarga	m		TODO	init:parent=Boja
+3	153252	BojarAjakavivarga	Boja-rAjaka-vivarga	m	BojarAjaka-vivarga	DONE	cpd_stemderiv:vivarga<-vi+vfj(pfxderiv)
 3	153253	BojarAjIya	Boja-rAjIya	m:f:n	BojarAja+Iya	DONE	+wsfx1:Iya
 3	153254	BojavyAkaraRa	Boja-vyAkaraRa	n	Boja-vyAkaraRa	DONE	cpd1
 3	153255	Bojasmfti	Boja-smfti	f	Boja-smfti	DONE	cpd1
@@ -140415,7 +140415,7 @@
 3	155162	matsyARqa	matsyA@Rqa	n	matsya+aRqa,matsya+ARqa	DONE	srs2?
 3	155163	matsyAd	matsyA@d	m:f:n	matsya+ad	DONE	srs2
 3	155164	matsyAda	matsyA@da	m:f:n	matsya+ada,matsya+Ada	DONE	srs2?
-3	155165	matsyAdanI	matsyA@danI	f		TODO	init:parent=matsya
+3	155165	matsyAdanI	matsyA@danI	f	matsya-adanI	DONE	cpd_stemderiv:adanI<-adana(gen)
 3	155166	matsyAvatAra	matsyA@vatAra	m	matsya+avatAra	DONE	srs2
 4	155167	matsyAvatArakaTana	matsyA@vatAra-kaTana	n	matsyAvatAra-kaTana	DONE	cpd1
 4	155167.1	matsyAvatAraprabanDa	matsyA@vatAra-prabanDa	m	matsyAvatAra-prabanDa	DONE	cpd1
@@ -140428,7 +140428,7 @@
 3	155174	matsyeSvaratIrTa	matsye@Svara-tIrTa	n	matsya+ISvara-tIrTa	DONE	srs2
 3	155175	matsyotTA	matsyo@tTA	f	matsya+utTA	DONE	srs2
 3	155176	matsyodarin	matsyo@darin	m	matsya+udarin	DONE	srs2
-3	155177	matsyodarI	matsyo@darI	f		TODO	init:parent=matsya
+3	155177	matsyodarI	matsyo@darI	f	matsya-udarI	DONE	cpd_stemderiv:udarI<-ud+f(pfxderiv)
 3	155179	matsyodarIya	matsyo@darIya	m:f:n	matsya+udara+Iya	DONE	srs2:+wsfx:Iya
 3B	155180	matsyodarIya	matsyo@darIya	m	matsyodarIya	DONE	gender:m of matsyodarIya
 3	155181	matsyopajIvin	matsyo@pajIvin	m	matsya+upajIvin	DONE	srs2
@@ -140993,7 +140993,7 @@
 3B	155819	maDukArI	maDu-kArI	f	maDukArI	DONE	gender:f of maDukAra
 3B	155820	maDukArI	maDu—kArI	NONE		NTD	init
 3	155821	maDukArin	maDu-kArin	m	maDu-kArin	DONE	cpd1
-3	155822	maDukirI	maDu-kirI	f		TODO	init:parent=maDu
+3	155822	maDukirI	maDu-kirI	f	maDu-kirI	DONE	cpd_stemderiv:kirI<-kF(root)
 3	155823	maDukukkuwikA	maDu-kukkuwikA	f	maDu-kukkuwikA	DONE	cpd1
 3	155825	maDukukkuwI	maDu-kukkuwI	f	maDu-kukkuwI	DONE	cpd1
 3	155826	maDukumBA	maDu-kumBA	f	maDu-kumBA	DONE	cpd1
@@ -142798,7 +142798,7 @@
 3	157678	mandrasnigDa	mandra-snigDa	m:f:n	mandra-snigDa	DONE	cpd1
 3	157679	mandrasvana	mandra-svana	m	mandra-svana	DONE	cpd1
 3	157680	mandrasvara	mandra-svara	m	mandra-svara	DONE	cpd1
-3	157681	mandrAjanI	mandrA@janI	f		TODO	init:parent=mandra
+3	157681	mandrAjanI	mandrA@janI	f	mandra-ajanI	DONE	cpd_stemderiv:ajanI<-ajana(gen)
 2	157682	mandraya	mandraya	VERB:N		NTD	init
 2	157683	mandrayu	mandrayu	m:f:n	mandrayu	DONE	noparts
 1	157684	mand	mand	VERB:V		NTD	init
@@ -142920,7 +142920,7 @@
 3	157803	mandocca	mando@cca	m	manda+ucca	DONE	srs2
 3	157804	mandotsAha	mando@tsAha	m:f:n	manda+utsAha	DONE	srs2
 3	157805	mandodaka	mando@daka	m:f:n	manda+udaka,manda+Udaka	DONE	srs2?
-3	157806	mandodarI	mando@darI@	f		TODO	init:parent=manda
+3	157806	mandodarI	mando@darI@	f	manda-udarI	DONE	cpd_stemderiv:udarI<-ud+f(pfxderiv)
 4	157809	mandodarISa	mando@da~rI@Sa	m	mandodarI+ISa	DONE	srs2
 4	157810	mandodarIsuta	mando@da~rI-suta	m	mandodarI-suta	DONE	cpd1
 3	157811	mandopakAriRI	mando@pakAriRI	f	manda+upakAriRI*	DONE	srs2
@@ -143401,7 +143401,7 @@
 3	158369	marudviDA	marud-viDA	f	marud-viDA	DONE	cpd1
 3	158370	marudvftA	marud-vftA	f	marud-vftA	DONE	cpd1
 3	158371	marudvfdDA	marud-vfdDA	f	marud-vfdDA	DONE	cpd1
-3	158372	marudvfDa	marud-vfDa	m:f:n		TODO	init:parent=marud
+3	158372	marudvfDa	marud-vfDa	m:f:n	marud-vfDa	DONE	cpd_stemderiv:vfDa<-vfD(root)
 3B	158372.1	marudvfDA	marud-vfDA	f	marudvfDA	DONE	gender:f of marudvfDa
 3	158373	marudvega	marud-vega	m	marud-vega	DONE	cpd1
 2	158374	marun	marun	ICF:marut		NTD	init
@@ -143666,7 +143666,7 @@
 4	158681.7	malamAsavicAra	mala-mAsa-vicAra	m	malamAsa-vicAra	DONE	cpd1
 4	158682	malamAsavrata	mala-mAsa-vrata	n	malamAsa-vrata	DONE	cpd1
 4	158684	malamAsasAriRI	mala-mAsa-sAriRI	f	malamAsa-sAriRI	DONE	cpd1
-4	158685	malamAsAGamarzaRI	mala-mA~sA@Ga-marzaRI	f		TODO	init:parent=malamAsa
+4	158685	malamAsAGamarzaRI	mala-mA~sA@Ga-marzaRI	f	malamAsa-aGamarzaRI	DONE	cpd_stemderiv:aGamarzaRI<-aGamarzaRa(gen)
 3	158686	malamUtraparityAga	mala-mUtra-parityAga	m	mala-mUtra-parityAga	DONE	cpd3
 3	158687	malaroDa	mala-roDa	m	mala-roDa	DONE	cpd1
 3	158688	malaroDana	mala-roDana	n	mala-roDana	DONE	cpd1
@@ -143964,7 +143964,7 @@
 3	159044	mazIkUrcaka	mazI-kUrcaka	m	mazI-kUrcaka	DONE	cpd1
 3	159045	mazIguqikA	mazI-guqikA	f	mazI-guqikA	DONE	cpd1
 3	159046	mazIjala	mazI-jala	n	mazI-jala	DONE	cpd1
-3	159047	mazIDanI	mazI-DanI	f		TODO	init:parent=mazI
+3	159047	mazIDanI	mazI-DanI	f	mazI-DanI	DONE	cpd_stemderiv:DanI<-Dana(gen)
 3	159048	mazIpAtra	mazI-pAtra	n	mazI-pAtra	DONE	cpd1
 3	159049	mazIBARqa	mazI-BARqa	n	mazI-BARqa	DONE	cpd1
 3	159050	mazIBAvuka	mazI-BAvuka	m:f:n	mazI-BAvuka	DONE	cpd1
@@ -145083,7 +145083,7 @@
 3	160223	mahABaya	mahA-Baya	n	mahA-Baya	DONE	cpd1
 3B	160224	mahABaya	mahA-Baya	m	mahABaya	DONE	gender:m of mahABaya
 3B	160225	mahABaya	mahA-Baya	m:f#A:n	mahABaya	DONE	gender:m of mahABaya
-3	160226	mahABarI	mahA-BarI	f		TODO	init:parent=mahA
+3	160226	mahABarI	mahA-BarI	f	mahA-BarI	DONE	cpd_stemderiv:BarI<-Bf(root)
 3	160227	mahABAga	mahA-BAga	m:f#A:n	mahA-BAga	DONE	cpd1
 3B	160229	mahABAga	mahA-BAga	m	mahABAga	DONE	gender:m of mahABAga
 3B	160230	mahABAga	mahA—BAga	NONE		NTD	init
@@ -147567,7 +147567,7 @@
 3	162854	mAnampaca	mAna-m-paca	m:f:n	mAnam-paca	DONE	cpd1
 3	162855	mAnayoga	mAna-yoga	m	mAna-yoga	DONE	cpd1
 3	162856	mAnaranDrA	mAna-ranDrA	f	mAna-ranDrA	DONE	cpd1:ranDrA<-ranDra
-3	162857	mAnaranDrI	mAna-ranDrI	f		TODO	init:parent=mAna
+3	162857	mAnaranDrI	mAna-ranDrI	f	mAna-ranDrI	DONE	cpd_stemderiv:ranDrI<-ranDra(gen)
 3	162858	mAnavedacampU	mAna-veda-campU	f	mAna-veda-campU	DONE	cpd3
 3	162859	mAnasamuccayawIkA	mAna-samuccaya-wIkA	f	mAna-samuccaya-wIkA	DONE	cpd3
 3	162860	mAnasAra	mAna-sAra	m	mAna-sAra	DONE	cpd1
@@ -147851,7 +147851,7 @@
 4	163147.1	mAyAvAdaKaRqanawippaRI	mAyA-vAda-KaRqana-wippaRI	f	mAyAvAda-KaRqana-wippaRI	DONE	cpd3
 4	163147.2	mAyAvAdaKaRqanawIkA	mAyA-vAda-KaRqana-wIkA	f	mAyAvAda-KaRqana-wIkA	DONE	cpd3
 4	163147.3	mAyAvAdaKaRqavivaraRa	mAyA-vAda-KaRqa-vivaraRa	n	mAyAvAda-KaRqa-vivaraRa	DONE	cpd3
-4	163147.4	mAyAvAdasaMdUzaRI	mAyA-vAda-saMdUzaRI	f		TODO	init:parent=mAyAvAda
+4	163147.4	mAyAvAdasaMdUzaRI	mAyA-vAda-saMdUzaRI	f	mAyAvAda-saMdUzaRI	DONE	cpd_stemderiv:saMdUzaRI<-saMdUzaRa(gen)
 3	163148	mAyAvid	mAyA-vid	m:f:n	mAyA-vid	DONE	cpd1
 3	163149	mAyAviDijYa	mAyA-viDi-jYa	m:f:n	mAyA-viDijYa	DONE	cpd1
 3	163150	mAyAvin	mAyA-vin	m:f:n	mAyA-vin	DONE	wsfx:vin:w1232
@@ -147936,7 +147936,7 @@
 3	163236	mAravat	mAra-vat	m:f:n	mAra-vat	DONE	wsfx:vat:w1233
 3	163236.1	mAravarman	mAra-varman	m	mAra-varman	DONE	cpd1
 3	163237	mArasiMha	mAra-siMha	m	mAra-siMha	DONE	cpd1
-3	163238	mArahAwI	mAra-hAwI	f		TODO	init:parent=mAra
+3	163238	mArahAwI	mAra-hAwI	f	mAra-hAwI	DONE	cpd_stemderiv:hAwI<-hAwa(gen)
 3	163239	mArahAwwA	mAra-hAwwA	f		TODO	init:parent=mAra
 3	163240	mArahAWI	mAra-hAWI	f		TODO	init:parent=mAra
 3	163241	mArANka	mArA@Nka	m:f:n	mAra+aNka	DONE	srs2
@@ -148616,7 +148616,7 @@
 3	164007	mAhArAzwra	mAhA-rAzwra	m:f#I:n	mAhA-rAzwra	DONE	cpd1
 3B	164008	mAhArAzwrI	mAhA-rAzwrI	f	mAhArAzwrI	DONE	gender:f of mAhArAzwra
 3	164009	mAhAvArttika	mAhA-vArttika	m:f#I:n	mAhA-vArttika	DONE	cpd1
-3	164010	mAhAvratI	mAhA-vratI	f		TODO	init:parent=mAhA
+3	164010	mAhAvratI	mAhA-vratI	f	mAhA-vratI	DONE	cpd_stemderiv:vratI<-vrata(gen)
 4	164011	mAhAvratika	mAhA-vra~tika	m:f:n	mAhA-vratika	DONE	cpd5
 4B	164012	mAhAvratika	mAhA-vra~tika	m	mAhAvratika	DONE	gender:m of mAhAvratika
 4	164013	mAhAvratIya	mAhA-vra~tIya	m:f:n	mAhA-vrata+Iya	DONE	cpd5:+wsfx:Iya
@@ -149470,7 +149470,7 @@
 3	164922	muKamaRqala	muKa-maRqala	n	muKa-maRqala	DONE	cpd1
 3	164923	muKamaRqikA	muKa-maRqikA	f	muKa-maRqikA	DONE	cpd1
 3	164924	muKamaRqinikA	muKa-maR~qinikA	f		TODO	init:parent=muKa
-3	164925	muKamaRqI	muKa-maRqI	f		TODO	init:parent=muKa
+3	164925	muKamaRqI	muKa-maRqI	f	muKa-maRqI	DONE	cpd_stemderiv:maRqI<-maRqa(gen)
 3	164926	muKamaDu	muKa-maDu	m:f:n	muKa-maDu	DONE	cpd1
 3	164927	muKamAtra	muKa-mAtra	m:f#I:n	muKa-mAtra	DONE	cpd1
 3C	164927.1	muKamAtre	muKa-mA~tre	ind	muKamAtre	DONE	inflected:case 7 of muKamAtra
@@ -149549,7 +149549,7 @@
 3	165011	muKArcis	muKA@rcis	n	muKa+arcis	DONE	srs2
 3	165012	muKArjaka	muKA@rjaka	m	muKa+arjaka	DONE	srs2
 3	165013	muKAlu	muKA@lu	n	muKa+alu,muKa+Alu	DONE	srs2?
-3	165014	muKAvarI	muKA@varI	f		TODO	init:parent=muKa
+3	165014	muKAvarI	muKA@varI	f	muKa-avarI	DONE	cpd_stemderiv:avarI<-avara(gen)
 3	165015	muKAvalepa	muKA@valepa	m	muKa+avalepa	DONE	srs2
 3	165016	muKAsava	muKA@sava	m	muKa+Asava	DONE	srs2
 3	165017	muKAstra	muKA@stra	m	muKa+astra	DONE	srs2
@@ -150077,7 +150077,7 @@
 3	165626	muninirmita	muni-nirmita	m	muni-nirmita	DONE	cpd1
 3	165627	munipaticaritra	muni-pati-caritra	n	muni-pati-caritra	DONE	cpd3
 3	165628	munipatnI	muni-patnI	f	muni-patnI	DONE	cpd1
-3	165629	munipadI	muni-padI	f		TODO	init:parent=muni
+3	165629	munipadI	muni-padI	f	muni-padI	DONE	cpd_stemderiv:padI<-pad(root)
 3	165630	muniparamparA	muni-paramparA	f	muni-paramparA	DONE	cpd1
 3	165631	munipittala	muni-pittala	n	muni-pittala	DONE	cpd1
 3	165632	munipizwakin	muni-pizwakin	m:f#I:n	muni-pizwaka+in	DONE	cpd1:+wsfx:in
@@ -150742,7 +150742,7 @@
 3	166390	mUlapuliSasidDAnta	mUla-puliSa-sidDA@nta	m	mUla-puliSa-sidDAnta	DONE	cpd3
 3	166391	mUlapuzkara	mUla-puzkara	n	mUla-puzkara	DONE	cpd1
 3	166392	mUlapuzpikA	mUla-puzpikA	f	mUla-puzpikA	DONE	cpd1
-3	166393	mUlapotI	mUla-potI	f		TODO	init:parent=mUla
+3	166393	mUlapotI	mUla-potI	f	mUla-potI	DONE	cpd_stemderiv:potI<-pota(gen)
 3	166394	mUlaprakASa	mUla-prakASa	m	mUla-prakASa	DONE	cpd1
 3	166395	mUlaprakfti	mUla-prakfti	f	mUla-prakfti	DONE	cpd1
 3	166397	mUlapraRihita	mUla-praRihita	m:f:n	mUla-praRihita	DONE	cpd1
@@ -150846,7 +150846,7 @@
 3	166505	mUlakapaRa	mUlaka-paRa	m	mUlaka-paRa	DONE	cpd1
 3	166506	mUlakaparRI	mUlaka-parRI	f	mUlaka-parRI	DONE	cpd1
 3	166507	mUlakapotikA	mUlaka-potikA	f	mUlaka-potikA	DONE	cpd1
-3	166508	mUlakapotI	mUlaka-potI	f		TODO	init:parent=mUlaka
+3	166508	mUlakapotI	mUlaka-potI	f	mUlaka-potI	DONE	cpd_stemderiv:potI<-pota(gen)
 3	166509	mUlakamUlA	mUlaka-mUlA	f	mUlaka-mUlA	DONE	cpd1
 3	166510	mUlakaSAkawa	mUlaka-SAkawa	m:f:n	mUlaka-SAkawa	DONE	cpd1
 3	166511	mUlakaSAkina	mUlaka-SAkina	m:f:n	mUlaka-SAkina	DONE	cpd1
@@ -151316,7 +151316,7 @@
 3	167021	mfgAri	mfgA@ri	m	mfga+ari	DONE	srs2
 3	167024	mfgAvatI	mfgA-vatI	f	mfgA-vatI	DONE	cpd1:vatI<-vat
 4	167025	mfgAvatIcaritra	mfgA-vatI-caritra	n	mfgAvatI-caritra	DONE	cpd1
-3	167026	mfgAviD	mfgA@viD	m		TODO	init:parent=mfga
+3	167026	mfgAviD	mfgA@viD	m	mfga-AviD	DONE	cpd_stemderiv:AviD<-A+vyaD(pfxderiv)
 3	167027	mfgASana	mfgA@Sana	m	mfga+aSana,mfga+ASana	DONE	srs2?
 3	167028	mfgAzwaka	mfgA@zwaka	n	mfga+azwaka,mfga+Azwaka	DONE	srs2?
 3	167029	mfgAsya	mfgA@sya	m:f:n	mfga+asya,mfga+Asya	DONE	srs2?
@@ -151780,7 +151780,7 @@
 4	167559	meGadunduBisvararAja	meGa-dunduBi-svara-rAja	m	meGadunduBi-svara-rAja	DONE	cpd3
 3	167560	meGadUta	meGa-dUta	m	meGa-dUta	DONE	cpd1
 4	167561	meGadUtapAdasamasyA	meGa-dUta-pAda-samasyA	f	meGadUta-pAda-samasyA	DONE	cpd3
-4	167562	meGadUtABiDa	meGa-dU~tA@BiDa	m:f:n		TODO	init:parent=meGadUta
+4	167562	meGadUtABiDa	meGa-dU~tA@BiDa	m:f:n	meGadUta-aBiDa	DONE	cpd_stemderiv:aBiDa<-aBi+DA(pfxderiv)
 4	167563	meGadUtArTamuktAvalI	meGa-dU~tA@rTa-muktA@valI	f	meGadUta+arTa-muktAvalI,meGadUta+ArTa-muktAvalI	DONE	srs2?
 4	167563.1	meGadUtAvacUri	meGa-dU~tA@vacUri	f	meGadUta+avacUri	DONE	srs2
 3	167564	meGadvAra	meGa-dvAra	n	meGa-dvAra	DONE	cpd1
@@ -151841,7 +151841,7 @@
 3	167625	meGayAti	meGa-yAti	m	meGa-yAti	DONE	cpd1
 3	167626	meGayoni	meGa-yoni	m	meGa-yoni	DONE	cpd1
 3	167627	meGaraNgikA	meGa-raNgikA	f	meGa-raNga+ikA	DONE	cpd1:+wsfx:ikA
-3	167628	meGaraNgI	meGa-raN~gI	f		TODO	init:parent=meGa
+3	167628	meGaraNgI	meGa-raN~gI	f	meGa-raNgI	DONE	cpd_stemderiv:raNgI<-raNga(gen)
 3	167629	meGaraTa	meGa-raTa	m	meGa-raTa	DONE	cpd1
 3	167630	meGarava	meGa-rava	m	meGa-rava	DONE	cpd1
 3B	167631	meGaravA	meGa-ravA	f	meGaravA	DONE	gender:f of meGarava
@@ -153331,7 +153331,7 @@
 3	169294	yajYapatnI	yajYa-patnI	f	yajYa-patnI	DONE	cpd1
 4	169294.1	yajYapatnItva	yajYa-patnI-tva	n	yajYapatnI-tva	DONE	wsfx:tva:w1239
 3	169295	yajYapaTa	yajYa-paTa	m	yajYa-paTa	DONE	cpd1
-3	169296	yajYapadI	yajYa-padI	f		TODO	init:parent=yajYa
+3	169296	yajYapadI	yajYa-padI	f	yajYa-padI	DONE	cpd_stemderiv:padI<-pad(root)
 3	169297	yajYapariBAzA	yajYa-pariBAzA	f	yajYa-pariBAzA	DONE	cpd1
 4	169297.1	yajYapariBAzAsUtra	yajYa-pariBAzA-sUtra	n	yajYapariBAzA-sUtra	DONE	cpd1
 3	169298	yajYaparus	yajYa-parus	n	yajYa-parus	DONE	cpd1
@@ -154699,7 +154699,7 @@
 3	170600	yamunAvarRana	yamunA-varRana	n	yamunA-varRana	DONE	cpd1
 3	170601	yamunAzwaka	yamunA@~zwaka	n	yamunA+azwaka,yamunA+Azwaka	DONE	srs2?
 4	170601.1	yamunAzwakawIkA	yamunA@~zwaka-wIkA	f	yamunAzwaka-wIkA	DONE	cpd1
-3	170602	yamunAzwapadI	yamunA@~zwapadI	f		TODO	init:parent=yamunA
+3	170602	yamunAzwapadI	yamunA@~zwapadI	f	yamunA-azwapadI	DONE	cpd_stemderiv:azwapadI<-azwapada(gen)
 3	170603	yamunAstotra	yamunA-stotra	n	yamunA-stotra	DONE	cpd1
 2	170604	yamya	yamya	m:f:n	yamya	DONE	noparts
 2	170605	yamya	yamya	m:f:n	yamya	DONE	noparts
@@ -155404,7 +155404,7 @@
 1	171371	yATa	yATa	NONE		NTD	init
 1	171372	yATA	yATA	NONE		NTD	init
 3	171373	yATAkaTAca	yATA-kaTAca	n		TODO	init:parent=yATA
-3	171374	yATAkAmI	yATA-kAmI	f		TODO	init:parent=yATA
+3	171374	yATAkAmI	yATA-kAmI	f	yATA-kAmI	DONE	cpd_stemderiv:kAmI<-kAma(gen)
 3	171375	yATAkAmya	yATA-kAmya	n	yATA-kAmya	DONE	cpd1
 3	171376	yATAtaTya	yATA-taTya	n	yATA-taTya	DONE	cpd1
 3C	171376.1	yATAtaTyam	yATA-taTyam	ind	yATAtaTyam	DONE	inflected:case 2 of yATAtaTya
@@ -157227,7 +157227,7 @@
 3B	173472	raktapattrA	rakta-pattrA	f	raktapattrA	DONE	gender:f of raktapattra
 4	173473	raktapattrANga	rakta-pat~trA@Nga	n	raktapattra+aNga,raktapattra+ANga	DONE	srs2?
 4	173474	raktapattrikA	rakta-pat~trikA	f	rakta-pattrikA	DONE	cpd5
-3	173476	raktapadI	rakta-padI	f		TODO	init:parent=rakta
+3	173476	raktapadI	rakta-padI	f	rakta-padI	DONE	cpd_stemderiv:padI<-pad(root)
 3	173477	raktapadma	rakta-padma	n	rakta-padma	DONE	cpd1
 3	173478	raktaparRa	rakta-parRa	m:n	rakta-parRa	DONE	cpd1
 3	173479	raktapallava	rakta-pallava	m	rakta-pallava	DONE	cpd1
@@ -158564,7 +158564,7 @@
 3	174963	ratAnDrI	ratA@nDrI	f	rata+AnDrI	DONE	srs2
 3	174964	ratAmarda	ratA@marda	m	rata+Amarda	DONE	srs2
 3	174965	ratAmbuka	ratA@mbuka	n	rata+ambu+ka	DONE	srs2:+wsfx:ka
-3	174966	ratAyanI	ratA@yanI	f		TODO	init:parent=rata
+3	174966	ratAyanI	ratA@yanI	f	rata-ayanI	DONE	cpd_stemderiv:ayanI<-ayana(gen)
 3	174967	ratAramBAvasAnika	ratA@ramBA@vasAnika	m:f:n		TODO	init:parent=rata
 3	174968	ratArTin	ratA@rTin	m:f:n	rata+arTin	DONE	srs2
 3B	174969	ratArTinI	ratA@rTinI	f	ratArTinI	DONE	gender:f of ratArTin
@@ -159180,7 +159180,7 @@
 4	175698.1	rasasaMketakalikA	rasa-saMketa-kalikA	f	rasasaMketa-kalikA	DONE	cpd1
 3	175699	rasasaMgraha	rasa-saMgraha	m	rasa-saMgraha	DONE	cpd1
 4	175699.1	rasasaMgrahasidDAnta	rasa-saMgraha-sidDA@nta	m	rasasaMgraha-sidDAnta	DONE	cpd1
-3	175700	rasasaMgrAhI	rasa-saMgrAhI	f		TODO	init:parent=rasa
+3	175700	rasasaMgrAhI	rasa-saMgrAhI	f	rasa-saMgrAhI	DONE	cpd_stemderiv:saMgrAhI<-saM+grah(pfxderiv)
 3	175701	rasasadana	rasa-sadana	n	rasa-sadana	DONE	cpd1
 3	175702	rasasamuccaya	rasa-samuccaya	m	rasa-samuccaya	DONE	cpd1
 3	175703	rasasarvasva	rasa-sarvasva	n	rasa-sarvasva	DONE	cpd1
@@ -159553,7 +159553,7 @@
 3	176117	rAgada	rAga-da	m:f:n	rAga-da	DONE	cpd1
 3B	176118	rAgada	rAga-da	m	rAgada	DONE	gender:m of rAgada
 3B	176119	rAgadA	rAga-dA	f	rAgadA	DONE	gender:f of rAgada
-3	176120	rAgadAli	rAga-dAli	m		TODO	init:parent=rAga
+3	176120	rAgadAli	rAga-dAli	m	rAga-dAli	DONE	cpd_stemderiv:dAli<-dal(root)
 3	176121	rAgadfS	rAga-dfS	m	rAga-dfS	DONE	cpd1
 3	176121.1	rAgadoza	rAga-doza	NONE		NTD	init
 3	176122	rAgadravya	rAga-dravya	n	rAga-dravya	DONE	cpd1
@@ -159716,7 +159716,7 @@
 3B	176299	rAjakoSAtakI	rAja-koSAtakI	f	rAja-koSAtakI	DONE	cpd5
 3	176300	rAjakOstuBa	rAja-kOstuBa	n	rAja-kOstuBa	DONE	cpd1
 3	176301	rAjakraya	rAja-kraya	m	rAja-kraya	DONE	cpd1
-3	176302	rAjakrayaRI	rAja-krayaRI	f		TODO	init:parent=rAja
+3	176302	rAjakrayaRI	rAja-krayaRI	f	rAja-krayaRI	DONE	cpd_stemderiv:krayaRI<-krayaRa(gen)
 3	176303	rAjakriyA	rAja-kriyA	f	rAja-kriyA	DONE	cpd1
 3	176304	rAjakzavaka	rAja-kzavaka	m	rAja-kzavaka	DONE	cpd1
 3	176305	rAjaKarjUrI	rAja-KarjUrI	f	rAja-KarjUrI	DONE	cpd1
@@ -160654,7 +160654,7 @@
 4	177306	rAmakAntatanaya	rAma-kAnta-tanaya	m	rAmakAnta-tanaya	DONE	cpd1
 3	177307	rAmakAvya	rAma-kAvya	n	rAma-kAvya	DONE	cpd1
 3	177308	rAmakiMkara	rAma-kiMkara	m	rAma-kiMkara	DONE	cpd1
-3	177309	rAmakirI	rAma-kirI	f		TODO	init:parent=rAma
+3	177309	rAmakirI	rAma-kirI	f	rAma-kirI	DONE	cpd_stemderiv:kirI<-kF(root)
 3	177310	rAmakilbiza	rAma-kilbiza	n	rAma-kilbiza	DONE	cpd1
 3	177311	rAmakiSora	rAma-kiSora	m	rAma-kiSora	DONE	cpd1
 3	177312	rAmakIrI	rAma—kIrI	NONE		NTD	init
@@ -160749,7 +160749,7 @@
 3B	177388	rAmatIrTa	rAma-tIrTa	m	rAmatIrTa	DONE	gender:m of rAmatIrTa
 4	177389	rAmatIrTamAhAtmya	rAma-tIrTa-mAhAtmya	n	rAmatIrTa-mAhAtmya	DONE	cpd1
 3	177390	rAmatozaRa	rAma-tozaRa	m	rAma-tozaRa	DONE	cpd1
-3	177391	rAmatrayodaSAkzarI	rAma-trayodaSA@kzarI	f		TODO	init:parent=rAma
+3	177391	rAmatrayodaSAkzarI	rAma-trayodaSA@kzarI	f	rAma-trayodaSAkzarI	DONE	cpd_stemderiv:trayodaSAkzarI<-trayodaSAkzara(gen)
 3	177392	rAmatriMSannAmastotra	rAma-triMSan-nAma-stotra	n		TODO	init:parent=rAma
 3	177393	rAmatrElokyamohanakavaca	rAma-trElokya-mohana-kavaca	n	rAma-trElokya-mohana-kavaca	DONE	cpd3
 3	177394	rAmatva	rAma-tva	n	rAma-tva	DONE	wsfx:tva:w1239
@@ -162610,7 +162610,7 @@
 2B	179448	retasyA	retasyA	f	retasyA	DONE	noparts
 2	179449	retin	retin	m:f:n	retin	DONE	noparts
 2	179450	reto	reto	ICF:retas		NTD	init
-3	179451	retoDas	reto-Das	m:f:n		TODO	init:parent=reto
+3	179451	retoDas	reto-Das	m:f:n	reto-Das	DONE	cpd_stemderiv:Das<-DA(root)
 3B	179452	retoDas	reto-Das	m	retoDas	DONE	gender:m of retoDas
 3	179453	retoDA	reto-DA	m:f:n	reto-DA	DONE	cpd1
 3B	179455	retoDA	reto-DA	f	retoDA	DONE	gender:f of retoDA
@@ -162648,7 +162648,7 @@
 2	179494	revA	revA	f	revA	DONE	noparts
 3	179498	revAKaRqa	revA-KaRqa	m:n	revA-KaRqa	DONE	cpd1
 3	179499	revAmAhAtmya	revA-mAhAtmya	n	revA-mAhAtmya	DONE	cpd1
-3	179500	revottaras	revo@ttaras	m		TODO	init:parent=revA
+3	179500	revottaras	revo@ttaras	m	revA-uttaras	DONE	cpd_stemderiv:uttaras<-ut+tF(pfxderiv)
 1	179501	revata	revata	m	revata	DONE	noparts
 1B	179507	revata	revata	f#i:f#I	revata	DONE	noparts
 3	179508	revatottara	revato@ttara	n	revata+uttara	DONE	srs2
@@ -164279,7 +164279,7 @@
 3	181401	labDasamBAra	labDa-samBAra	m:f:n	labDa-samBAra	DONE	cpd1
 3	181402	labDasidDi	labDa-sidDi	m:f:n	labDa-sidDi	DONE	cpd1
 3	181403	labDAtiSaya	labDA@tiSaya	m:f:n	labDa+atiSaya	DONE	srs2
-3	181404	labDAnujYa	labDA@nujYa	m:f:n		TODO	init:parent=labDa
+3	181404	labDAnujYa	labDA@nujYa	m:f:n	labDa-anujYa	DONE	cpd_stemderiv:anujYa<-anu+jYA(pfxderiv)
 3	181405	labDAntara	labDA@ntara	m:f:n	labDa+antara,labDa+Antara	DONE	srs2?
 4	181406.1	labDAntaratva	labDA@ntara-tva	n	labDAntara-tva	DONE	wsfx:tva:w1239
 3	181407	labDAvakASa	labDAvakASa	NONE		NTD	init
@@ -164409,7 +164409,7 @@
 2	181557	lambara	lambara	m	lambara	DONE	noparts
 2	181558	lambA	lambA	f	lambA	DONE	noparts
 3	181566	lambApawaha	lambA-pawaha	m	lambA-pawaha	DONE	cpd1
-3	181567	lambAviSvavayasO	lambA-viSvavayasO	INFLECTID=m1d,STEM=lambAviSvavayas		TODO	init:parent=lambA
+3	181567	lambAviSvavayasO	lambA-viSvavayasO	INFLECTID=m1d,STEM=lambAviSvavayas	lambA-viSvavayasO	DONE	cpd_stemderiv:viSvavayasO<dual of viSvavayas
 2	181568	lambika	lambika	m	lambika	DONE	noparts
 2	181569	lambikAkokilA	lambikA-kokilA	f	lambikA-kokilA	DONE	cpd4
 2	181570	lambita	lambita	m:f:n	lambita	DONE	noparts
@@ -164695,7 +164695,7 @@
 1B	181899	lavaRa	lavaRa	NONE		NTD	init
 1B	181900	lavaRa	lavaRa	NONE		NTD	init
 3	181901	lavaRakawuka	lavaRa-kawuka	m:f:n	lavaRa-kawuka	DONE	cpd1
-3	181902	lavaRakalAyI	lavaRa-kalAyI	f		TODO	init:parent=lavaRa
+3	181902	lavaRakalAyI	lavaRa-kalAyI	f	lavaRa-kalAyI	DONE	cpd_stemderiv:kalAyI<-kalAya(gen)
 3	181903	lavaRakazAya	lavaRa-kazAya	m:f:n	lavaRa-kazAya	DONE	cpd1
 3	181904	lavaRakiMSukA	lavaRa-kiMSukA	f	lavaRa-kiMSukA	DONE	cpd1:kiMSukA<-kiMSuka
 3	181905	lavaRakrItaka	lavaRa-krItaka	m	lavaRa-krItaka	DONE	cpd1
@@ -165951,8 +165951,8 @@
 3	183369	lokamAtf	loka-mAtf	f	loka-mAtf	DONE	cpd1
 3	183372	lokamAtfkA	loka-mAtfkA	f	loka-mAtfkA	DONE	cpd1
 3	183373	lokamArga	loka-mArga	m	loka-mArga	DONE	cpd1
-3	183374	lokampfRa	loka-m-pfRa	m:f:n		TODO	init:parent=loka
-3	183375	lokampfRA	loka-m-pfRA	f		TODO	init:parent=loka
+3	183374	lokampfRa	loka-m-pfRa	m:f:n	lokam-pfRa	DONE	cpd_stemderiv:pfRa<-pF(root)
+3	183375	lokampfRA	loka-m-pfRA	f	lokam-pfRA	DONE	cpd_stemderiv:pfRA<-pF(root)
 3B	183376	lokampfRA	loka-m-pfRA	f	lokampfRA	DONE	gender:f of lokampfRA
 3	183377	lokayAtrA	loka-yAtrA	f	loka-yAtrA	DONE	cpd1
 3	183380	lokayAtrika	loka-yAtrika	m:f:n	loka-yAtrika	DONE	cpd1
@@ -166025,7 +166025,7 @@
 3	183458	lokasTala	loka-sTala	n	loka-sTala	DONE	cpd1
 3	183459	lokasTiti	loka-sTiti	f	loka-sTiti	DONE	cpd1
 3	183461	lokaspft	loka-spft	m:f:n	loka-spft	DONE	cpd1
-3	183462	lokasmft	loka-smft	m:f:n		TODO	init:parent=loka
+3	183462	lokasmft	loka-smft	m:f:n	loka-smft	DONE	cpd_stemderiv:smft<-smf(root)
 3	183463	lokahAsya	loka-hAsya	m:f:n	loka-hAsya	DONE	cpd1
 4	183464	lokahAsyatA	loka-hAsya-tA	f	lokahAsya-tA	DONE	wsfx:tA:w1237
 3	183465	lokahita	loka-hita	m:f:n	loka-hita	DONE	cpd1
@@ -167512,7 +167512,7 @@
 3	185082	vajrABra	vajrA@Bra	n	vajra+aBra,vajra+ABra	DONE	srs2?
 3	185083	vajrAmbujA	vajrA@mbujA	f	vajra+ambujA	DONE	srs2
 3	185084	vajrAyuDa	vajrA@yuDa	m	vajra+ayuDa,vajra+AyuDa	DONE	srs2?
-3	185087	vajrAvAlI	vajrA@vA@lI	f		TODO	init:parent=vajra
+3	185087	vajrAvAlI	vajrA@vA@lI	f	vajra-AvAlI	DONE	cpd_stemderiv:AvAlI<-AvAla(gen)
 3	185088	vajrASani	vajrA@Sani	m:f:n	vajra+aSani	DONE	srs2
 4	185089	vajrASaninipAta	vajrA@Sani-nipAta	m	vajrASani-nipAta	DONE	cpd1
 4	185090	vajrASaniviBUzita	vajrA@Sani-viBUzita	m:f:n	vajrASani-viBUzita	DONE	cpd1
@@ -167527,7 +167527,7 @@
 3	185100	vajrendra	vajre@ndra	m	vajra+indra	DONE	srs2
 3	185101	vajreSvarI	vajre@SvarI	f	vajra+ISvarI	DONE	srs2
 4	185102	vajreSvarIkAvya	vajre@SvarI-kAvya	n	vajreSvarI-kAvya	DONE	cpd1
-3	185103	vajrodarI	vajro@darI	f		TODO	init:parent=vajra
+3	185103	vajrodarI	vajro@darI	f	vajra-udarI	DONE	cpd_stemderiv:udarI<-ud+f(pfxderiv)
 3	185104	vajrodgata	vajro@dgata	m	vajra+udgata	DONE	srs2
 2	185105	vajraka	vajraka	m:f:n	vajraka	DONE	noparts
 2B	185106	vajraka	vajraka	m	vajraka	DONE	noparts
@@ -168059,7 +168059,7 @@
 3	185750	vanakodrava	vana-kodrava	m	vana-kodrava	DONE	cpd1
 3	185751	vanakoli	vana-koli	f	vana-koli	DONE	cpd1
 3	185752	vanakOSAmbI	vana-kOSAmbI	f	vana-kOSAmbI	DONE	cpd1
-3	185753	vanakrakza	vana-krakza	m:f:n		TODO	init:parent=vana
+3	185753	vanakrakza	vana-krakza	m:f:n	vana-krakza	DONE	cpd_stemderiv:krakza<-krakz(root)
 3	185754	vanaKaRqa	vana-KaRqa	n	vana-KaRqa	DONE	cpd1
 3	185755	vanaga	vana-ga	m	vana-ga	DONE	cpd1
 3	185756	vanagaja	vana-gaja	m	vana-gaja	DONE	cpd1
@@ -168263,7 +168263,7 @@
 3	185955	vanavrIhi	vana-vrIhi	m	vana-vrIhi	DONE	cpd1
 3	185955.1	vanaSakuni	vana-Sakuni	m	vana-Sakuni	DONE	cpd1
 3	185956	vanaSiKaRqin	vana-SiKaRqin	m	vana-SiKaRqin	DONE	cpd1
-3	185957	vanaSUkarI	vana-SUkarI	f		TODO	init:parent=vana
+3	185957	vanaSUkarI	vana-SUkarI	f	vana-SUkarI	DONE	cpd_stemderiv:SUkarI<-SUkara(gen)
 3	185958	vanaSUraRa	vana-SUraRa	n	vana-SUraRa	DONE	cpd1
 3	185959	vanaSfNgAwa	vana-SfNgA@wa	m	vana-SfNgAwa	DONE	cpd1
 3	185960	vanaSfNgAwaka	vana-SfNgA@~waka	m	vana-SfNgAwaka	DONE	cpd1
@@ -168791,14 +168791,14 @@
 3	186535	vayojU	vayo-jU	m:f:n	vayo-jU	DONE	cpd1
 3	186536	vayotiga	vayo-'tiga	m:f#A:n		TODO	init:parent=vayo
 3	186536.1	vayotIta	vayo—'tIta	NONE		NTD	init
-3	186540	vayoDas	vayo-Das	m:f:n		TODO	init:parent=vayo
+3	186540	vayoDas	vayo-Das	m:f:n	vayo-Das	DONE	cpd_stemderiv:Das<-DA(root)
 3	186542	vayoDA	vayo-DA	m:f:n	vayo-DA	DONE	cpd1
 3B	186543	vayoDA	vayo-DA	m	vayoDA	DONE	gender:m of vayoDA
 3B	186544	vayoDA	vayo-DA	f	vayoDA	DONE	gender:f of vayoDA
 3	186545	vayoDika	vayo-'Dika	m:f:n		TODO	init:parent=vayo
 3B	186547	vayoDika	vayo-'Dika	m	vayoDika	DONE	gender:m of vayoDika
 3	186548	vayoDeya	vayo-Deya	n	vayo-Deya	DONE	cpd1
-3	186549	vayonADa	vayo-nADa	m:f:n		TODO	init:parent=vayo
+3	186549	vayonADa	vayo-nADa	m:f:n	vayo-nADa	DONE	cpd_stemderiv:nADa<-nAT(root)
 3	186549.1	vayonurUpa	vayo-'nurUpa	m:f:n		TODO	init:parent=vayo
 3	186550	vayobAla	vayo-bAla	m:f:n	vayo-bAla	DONE	cpd1
 3	186551	vayorUpasamanvita	vayo-rUpa-samanvita	m:f:n	vayo-rUpa-samanvita	DONE	cpd3
@@ -169201,7 +169201,7 @@
 3	186969	varAdana	varA@dana	n	vara+adana	DONE	srs2
 3	186970	varAnanA	varA@nanA	f	vara+ananA*,vara+AnanA*	DONE	srs2?
 3	186972	varAnandaBEravatantra	varA@nanda-BErava-tantra	n	vara+ananda-BErava-tantra,vara+Ananda-BErava-tantra	DONE	srs2?
-3	186973	varABiDa	varA@BiDa	m		TODO	init:parent=vara
+3	186973	varABiDa	varA@BiDa	m	vara-aBiDa	DONE	cpd_stemderiv:aBiDa<-aBi+DA(pfxderiv)
 3B	186974	varaBiDA	varaBiDA	f	varaBiDA	DONE	noparts
 3	186975	varAmra	varA@mra	m	vara+amra,vara+Amra	DONE	srs2?
 3	186976	varAraRi	varA@raRi	m	vara+araRi,vara+AraRi	DONE	srs2?
@@ -169446,7 +169446,7 @@
 2	187278	varco	varco	ICF:varcas		NTD	init
 3	187279	varcograha	varco-graha	m	varco-graha	DONE	cpd1
 3	187280	varcodA	varco-dA	m:f:n	varco-dA	DONE	cpd1
-3	187281	varcoDas	varco-Das	m:f:n		TODO	init:parent=varco
+3	187281	varcoDas	varco-Das	m:f:n	varco-Das	DONE	cpd_stemderiv:Das<-DA(root)
 3	187282	varcoDA	varco-DA	m:f:n	varco-DA	DONE	cpd1
 3	187283	varcoBeda	varco-Beda	m	varco-Beda	DONE	cpd1
 4	187284	varcoBedin	varco-Be~din	m:f:n	varco-Bedin	DONE	cpd5
@@ -170607,7 +170607,7 @@
 3	188654	vasACawA	vasA-CawA	f	vasA-CawA	DONE	cpd1
 3	188655	vasAQya	vasA@~Qya	m	vasA+AQya	DONE	srs2
 3	188656	vasAQyaka	vasA@~Qyaka	m	vasA+AQyaka	DONE	srs2
-3	188657	vasAdanI	vasA@~danI	f		TODO	init:parent=vasA
+3	188657	vasAdanI	vasA@~danI	f	vasA-adanI	DONE	cpd_stemderiv:adanI<-adana(gen)
 3	188658	vasApAyin	vasA-pAyin	m	vasA-pAyin	DONE	cpd1
 3	188659	vasApAvan	vasA-pAvan	m:f:n	vasA-pAvan	DONE	cpd1
 3	188660	vasAmaya	vasA-maya	m:f#I:n	vasA-maya	DONE	cpd1
@@ -170883,7 +170883,7 @@
 3	188957	vasUttama	vasU@ttama	m	vasu+uttama	DONE	srs2
 3	188958	vasUdreka	vasU@dreka	m	vasu+udreka	DONE	srs2
 3	188959	vasUpamAna	vasU@pamAna	m:f:n	vasu+upamAna	DONE	srs2
-3	188960	vasUmatI	vasU-matI	f		TODO	init:parent=vasu
+3	188960	vasUmatI	vasU-matI	f	vasU-matI	DONE	cpd_stemderiv:matI<-man(root)
 3	188960.1	vasorDArA	vasor-DArA	f		TODO	init:parent=vasu
 3	188960.2	vasorDArAprayoga	vasor-DArA-prayoga	m	vasorDArA-prayoga	DONE	cpd5
 3	188960.3	vasozpati	vasoz-pati	m		TODO	init:parent=vasu
@@ -171519,7 +171519,7 @@
 3	189659	vAtopajUta	vAto@pajUta	m:f:n		TODO	init:parent=vAta
 3	189660	vAtopaDUta	vAto@paDUta	m:f:n		TODO	init:parent=vAta
 3	189661	vAtopasfzwa	vAto@pasfzwa	m:f:n	vAta+upasfzwa	DONE	srs2
-3	189662	vAtormI	vAto@rmI	f		TODO	init:parent=vAta
+3	189662	vAtormI	vAto@rmI	f	vAta-UrmI	DONE	cpd_stemderiv:UrmI<-vf(root)
 2	189664	vAtaka	vAtaka	m	vAtaka	DONE	noparts
 3	189665	vAtakapiRqaka	vAtaka-piRqaka	m	vAtaka-piRqaka	DONE	cpd1
 2	189666	vAtaki	vAtaki	m	vAtaki	DONE	noparts
@@ -172123,7 +172123,7 @@
 3	190357	vAjasrava	vAja-srava	m	vAja-srava	DONE	cpd1
 3	190358	vAjasravas	vAja-sravas	m	vAja-sravas	DONE	cpd1
 3	190359	vAjApya	vAjA@pya	n	vAja+apya,vAja+Apya	DONE	srs2?
-3	190360	vAjeDyA	vAje@DyA	f		TODO	init:parent=vAja
+3	190360	vAjeDyA	vAje@DyA	f	vAja-iDyA	DONE	cpd_stemderiv:iDyA<-inD(root)
 2	190361	vAjapya	vAjapya	m	vAjapya	DONE	noparts
 2	190362	vAjapyAyana	vAjapyAyana	m	vAjapyAyana	DONE	noparts
 2	190363	vAjaya	vAjaya	VERB:N		NTD	init
@@ -172748,7 +172748,7 @@
 3	191027	vAmApIqana	vAmA@pIqana	m	vAma+apIqana,vAma+ApIqana	DONE	srs2?
 3	191028	vAmekzaRA	vAme@kzaRA	f	vAma+IkzaRA*	DONE	srs2
 3	191029	vAmoru	vAmo@ru	f	vAma+uru,vAma+Uru	DONE	srs2?
-3	191030	vAmorU	vAmo@rU	f		TODO	init:parent=vAma
+3	191030	vAmorU	vAmo@rU	f	vAma-urU	DONE	cpd_stemderiv:urU<-vf(root)
 2	191031	vAmila	vAmila	NONE		NTD	init
 2	191032	vAmIyaBAzya	vAmIya-BAzya	NONE		NTD	init
 2	191033	vAmya	vAmya	m:f:n	vAmya	DONE	noparts
@@ -172917,7 +172917,7 @@
 3	191211	vAyasavidyA	vAyasa-vidyA	f	vAyasa-vidyA	DONE	cpd1
 4	191212	vAyasavidyika	vAyasa-vi~dyika	m:f:n	vAyasa-vidyika	DONE	cpd5
 3	191213	vAyasaSAnti	vAyasa-SAnti	f	vAyasa-SAnti	DONE	cpd1
-3	191214	vAyasAdanI	vAyasA@danI	f		TODO	init:parent=vAyasa
+3	191214	vAyasAdanI	vAyasA@danI	f	vAyasa-adanI	DONE	cpd_stemderiv:adanI<-adana(gen)
 3	191215	vAyasAntaka	vAyasA@ntaka	m	vAyasa+antaka	DONE	srs2
 3	191216	vAyasAri	vAyasA@ri	m	vAyasa+ari	DONE	srs2
 3	191217	vAyasArAti	vAya~sA@rAti	m	vAyasa+arAti,vAyasa+ArAti	DONE	srs2?
@@ -173089,7 +173089,7 @@
 3	191413	vArda	vAr-da	m	vAr-da	DONE	cpd1
 3	191414	vArdara	vAr—dara	NONE		NTD	init
 3	191415	vArdala	vAr—dala	NONE		NTD	init
-3	191416	vArDanI	vAr-DanI	f		TODO	init:parent=vAr
+3	191416	vArDanI	vAr-DanI	f	vAr-DanI	DONE	cpd_stemderiv:DanI<-Dana(gen)
 3	191417	vArDArA	vAr-DArA	f	vAr-DArA	DONE	cpd1
 3	191418	vArDi	vAr-Di	m	vAr-Di	DONE	cpd1
 4	191419	vArDiPena	vAr-Di-Pena	n	vArDi-Pena	DONE	cpd1
@@ -174048,7 +174048,7 @@
 3	192543	vAsudevajYAna	vAsudeva-jYAna	n	vAsudeva-jYAna	DONE	cpd1
 3	192544	vAsudevajyotis	vAsudeva-jyotis	m	vAsudeva-jyotis	DONE	cpd1
 3	192545	vAsudevatIrTa	vAsudeva-tIrTa	m	vAsudeva-tIrTa	DONE	cpd1
-3	192546	vAsudevadvAdaSAkzarI	vAsudeva-dvAdaSA@kzarI	f		TODO	init:parent=vAsudeva
+3	192546	vAsudevadvAdaSAkzarI	vAsudeva-dvAdaSA@kzarI	f	vAsudeva-dvAdaSAkzarI	DONE	cpd_stemderiv:dvAdaSAkzarI<-dvAdaSAkzara(gen)
 3	192546.1	vAsudevapuRyAha	vAsudeva-puRyA@ha	n	vAsudeva-puRyAha	DONE	cpd1
 3	192546.2	vAsudevapUjA	vAsudeva-pUjA	f	vAsudeva-pUjA	DONE	cpd1
 3	192547	vAsudevapriya	vAsudeva-priya	m	vAsudeva-priya	DONE	cpd1
@@ -174495,7 +174495,7 @@
 4	193036	vijAtIya	vi-jA~tIya	m:f:n	vi-jAtIya	DONE	cpd5
 3	193037	vijAni	vi-jAni	m:f:n	vi-jAni	DONE	cpd1
 3	193038	vijAnu	vi-jAnu	n	vi-jAnu	DONE	cpd1
-3	193039	vijAman	vi-jAman	m:f:n		TODO	init:parent=vi
+3	193039	vijAman	vi-jAman	m:f:n	vi-jAman	DONE	cpd_stemderiv:jAman<-jan(root)
 3	193040	vijAmAtf	vi-jAmAtf	m	vi-jAmAtf	DONE	cpd1
 3	193041	vijAmi	vi-jAmi	m:f:n	vi-jAmi	DONE	cpd1
 3	193042	vijiGatsa	vi-jiGatsa	m:f:n	vi+jiGatsa	DONE	cpd1a:last:jiGatsa<-jiGatsA
@@ -174572,7 +174572,7 @@
 3	193124	viduzkfta	vi-duzkfta	m:f:n	vi-duzkfta	DONE	cpd1
 3	193125	vidUra	vi—dUra	NONE		NTD	init
 3	193126	vidfS	vi-dfS	m:f:n	vi-dfS	DONE	cpd1
-3	193127	videGa	vi-deGa	m		TODO	init:parent=vi
+3	193127	videGa	vi-deGa	m	vi-deGa	DONE	cpd_stemderiv:deGa<-dih(root)
 3	193128	videva	vi-deva	m:f:n	vi-deva	DONE	cpd1
 3	193129	videSa	vi—deSa	NONE		NTD	init
 3	193130	videha	vi—deha	NONE		NTD	init
@@ -176839,7 +176839,7 @@
 3	195775	vidyAnupAlana	vidyA@~nupAlana	n	vidyA+anupAlana	DONE	srs2
 3	195776	vidyAnupAlin	vidyA@~nupAlin	m:f:n	vidyA+anupAlin	DONE	srs2
 3	195777	vidyAnulomAlipi	vidyA@~nulomA-lipi	f	vidyA+anulomA-lipi	DONE	srs2
-3	195778	vidyAnusevana	vidyA@~nusevana	n		TODO	init:parent=vidyA
+3	195778	vidyAnusevana	vidyA@~nusevana	n	vidyA-anusevana	DONE	cpd_stemderiv:anusevana<-anu+sev(pfxderiv)
 3	195779	vidyAnusevin	vidyA@~nusevin	m:f:n	vidyA+anusevin	DONE	srs2
 3	195780	vidyAnta	vidyA@~nta	m	vidyA+anta,vidyA+Anta	DONE	srs2?
 4	195780.2	vidyAntaga	vidyA@~nta-ga	m:f:n	vidyAnta-ga	DONE	cpd1
@@ -178186,7 +178186,7 @@
 3	197313	vinodavat	vi-noda-vat	m:f:n	vinoda-vat	DONE	wsfx:vat:w1233
 3	197314	vinodasTARa	vi-noda-sTARa	n		TODO	init:parent=vinoda
 3	197315	vinodArTam	vi-no~dA@rTam	ind	vinoda+arTam	DONE	srs2
-3	197316	vinodApapAdin	vi-no~dA@papAdin	m:f:n		TODO	init:parent=vinoda
+3	197316	vinodApapAdin	vi-no~dA@papAdin	m:f:n	vinoda-apapAdin	DONE	cpd_stemderiv:apapAdin<-apa+pad(pfxderiv)
 3	197317	vinodana	vi~nodana	n	vinodana	DONE	pfxderiv:vi+nud
 4	197317.1	vinodanatA	vi~nodana-tA	f	vinodana-tA	DONE	wsfx:tA:w1237
 4	197318	vinodanaSata	vi~nodana-Sata	n	vinodana-Sata	DONE	cpd1
@@ -179970,7 +179970,7 @@
 3	199417	viroDakriyA	vi-roDa-kriyA	f	viroDa-kriyA	DONE	cpd1
 3	199418	viroDaparihAra	vi-roDa-parihAra	m	viroDa-parihAra	DONE	cpd1
 3	199421	viroDaPala	vi-roDa-Pala	n	viroDa-Pala	DONE	cpd1
-3	199422	viroDaBaYjanI	vi-roDa-BaYjanI	f		TODO	init:parent=viroDa
+3	199422	viroDaBaYjanI	vi-roDa-BaYjanI	f	viroDa-BaYjanI	DONE	cpd_stemderiv:BaYjanI<-BaYjana(gen)
 3	199423	viroDaBAj	vi-roDa-BAj	m:f:n	viroDa-BAj	DONE	cpd1
 3	199424	viroDavat	vi-roDa-vat	m:f:n	viroDa-vat	DONE	wsfx:vat:w1233
 3	199425	viroDavarUTinI	vi-roDa-varUTinI	f	viroDa-varUTinI	DONE	cpd1
@@ -182193,7 +182193,7 @@
 3	201821	vizANkura	vizA@Nkura	m	viza+aNkura	DONE	srs2
 3	201823	vizANganA	vizA@NganA	f	viza+aNganA	DONE	srs2
 3	201824	vizAd	vizA@d	m:f:n	viza+ad	DONE	srs2
-3	201825	vizAdanI	vizA@danI	f		TODO	init:parent=viza
+3	201825	vizAdanI	vizA@danI	f	viza-adanI	DONE	cpd_stemderiv:adanI<-adana(gen)
 3	201826	vizAdin	vizA@din	m:f:n	viza+Adin	DONE	srs2
 3	201827	vizAnana	vizA@nana	m	viza+anana,viza+Anana	DONE	srs2?
 3	201828	vizAnala	vizA@nala	m	viza+anala,viza+Anala	DONE	srs2?
@@ -183675,7 +183675,7 @@
 3	203602	vIrakarA	vIra-karA	f	vIra-karA	DONE	cpd1
 3	203603	vIrakarma	vIra-karma	n	vIra-karma	DONE	cpd1
 3	203604	vIrakarman	vIra-karman	n	vIra-karman	DONE	cpd1
-3	203605	vIrakAwI	vIra-kAwI	f		TODO	init:parent=vIra
+3	203605	vIrakAwI	vIra-kAwI	f	vIra-kAwI	DONE	cpd_stemderiv:kAwI<-kAwa(gen)
 3	203606	vIrakAma	vIra-kAma	m:f:n	vIra-kAma	DONE	cpd1
 3	203607	vIrakIwa	vIra-kIwa	m	vIra-kIwa	DONE	cpd1
 3	203608	vIrakukzi	vIra-kukzi	f	vIra-kukzi	DONE	cpd1
@@ -188068,7 +188068,7 @@
 3	208474	vyaYjanasTAne	vy-aYjana-sTAne	ind	vyaYjana-sTAne	DONE	cpd1
 3	208475	vyaYjanahArikA	vy-aYjana-hArikA	f	vyaYjana-hArikA	DONE	cpd1
 3	208476	vyaYjanodaya	vy-aYja~no@daya	m:f:n	vyaYjana+udaya	DONE	srs2
-3	208477	vyaYjanopaDa	vy-aYja~no@paDa	m:f:n		TODO	init:parent=vyaYjana
+3	208477	vyaYjanopaDa	vy-aYja~no@paDa	m:f:n	vyaYjana-upaDa	DONE	cpd_stemderiv:upaDa<-upa+DA(pfxderiv)
 3	208478	vyaYjanika	vy-aYjan~ika	n	vyaYjana+ika	DONE	+wsfx1:ika
 2	208479	vyaYjijizu	vy-aYjijizu	m:f:n		TODO	init:parent=vyaYj:VERB
 2	208480	vyaYjita	vy-aYjita	m:f:n		TODO	init:parent=vyaYj:VERB
@@ -188997,7 +188997,7 @@
 3B	209620	vyAGrAkza	vyAGrAkza	NONE		NTD	init
 3	209621	vyAGrAjina	vyAGrA@jina	m	vyAGra+ajina	DONE	srs2
 3	209622	vyAGrAwa	vyAGrA@wa	m	vyAGra+Awa	DONE	srs2
-3	209623	vyAGrAdanI	vyAGrA@danI	f		TODO	init:parent=vyAGra
+3	209623	vyAGrAdanI	vyAGrA@danI	f	vyAGra-adanI	DONE	cpd_stemderiv:adanI<-adana(gen)
 3	209624	vyAGrAdinI	vyAGrA@~dinI	f	vyAGra+AdinI	DONE	srs2
 3	209625	vyAGrAsya	vyAGrA@sya	n	vyAGra+asya,vyAGra+Asya	DONE	srs2?
 3B	209626	vyAGrAsya	vyAGrA@sya	m:f:n	vyAGrAsya	DONE	gender:m of vyAGrAsya
@@ -189624,7 +189624,7 @@
 3	210367	vyomaga	vyoma-ga	m:f:n	vyoma-ga	DONE	cpd1
 3B	210368	vyomaga	vyoma-ga	m	vyomaga	DONE	gender:m of vyomaga
 3	210369	vyomagaNgA	vyoma-gaNgA	f	vyoma-gaNgA	DONE	cpd1
-3	210370	vyomagamanI	vyoma-gamanI	f		TODO	init:parent=vyoma
+3	210370	vyomagamanI	vyoma-gamanI	f	vyoma-gamanI	DONE	cpd_stemderiv:gamanI<-gamana(gen)
 3	210371	vyomagAmin	vyoma-gAmin	m:f:n	vyoma-gAmin	DONE	cpd1
 3	210372	vyomaguRa	vyoma-guRa	m	vyoma-guRa	DONE	cpd1
 3	210373	vyomacara	vyoma-cara	m:f:n	vyoma-cara	DONE	cpd1
@@ -190473,7 +190473,7 @@
 3	211342	SakunArRava	SakunA@rRava	m	Sakuna+arRava,Sakuna+ArRava	DONE	srs2?
 3	211343	SakunAvalI	Saku~nA@valI	f	Sakuna+AvalI	DONE	srs2
 3	211344	SakunASA	SakunA@SA	f	Sakuna+aSA*,Sakuna+ASA	DONE	srs2?
-3	211345	SakunAhft	SakunA@hft	m		TODO	init:parent=Sakuna
+3	211345	SakunAhft	SakunA@hft	m	Sakuna-Ahft	DONE	cpd_stemderiv:Ahft<-A+hf(pfxderiv)
 3	211347	SakunAhfta	SakunA@hfta	m:f:n	Sakuna+ahfta,Sakuna+Ahfta	DONE	srs2?
 3	211349	SakunopadeSa	Sakuno@padeSa	m	Sakuna+upadeSa	DONE	srs2
 2	211350	Sakunaka	Sakunaka	m	Sakunaka	DONE	noparts
@@ -190507,7 +190507,7 @@
 3	211395	SakulAkzaka	SakulA@kzaka	m	Sakula+akzaka	DONE	srs2
 3	211396	SakulAkzI	SakulA@kzI	f	Sakula+akzI	DONE	srs2
 3	211397	SakulAda	SakulA@da	m	Sakula+ada,Sakula+Ada	DONE	srs2?
-3	211398	SakulAdanI	SakulA@danI	f		TODO	init:parent=Sakula
+3	211398	SakulAdanI	SakulA@danI	f	Sakula-adanI	DONE	cpd_stemderiv:adanI<-adana(gen)
 3	211400	SakulArBaka	SakulA@rBaka	m	Sakula+arBaka	DONE	srs2
 2	211401	Sakulin	Sakulin	m	Sakulin	DONE	noparts
 1	211402	Sakft	Sakft	n	Sakft	DONE	noparts
@@ -190515,7 +190515,7 @@
 3	211403	Sakftkari	Sakft-kari	m	Sakft-kari	DONE	cpd1
 3	211404	SakftkAra	Sakft-kAra	m:f:n	Sakft-kAra	DONE	cpd1
 3	211405	SakftkIwa	Sakft-kIwa	m	Sakft-kIwa	DONE	cpd1
-3	211406	SakftpadI	Sakft-padI	f		TODO	init:parent=Sakft
+3	211406	SakftpadI	Sakft-padI	f	Sakft-padI	DONE	cpd_stemderiv:padI<-pad(root)
 3	211407	SakftpiRqa	Sakft-piRqa	m	Sakft-piRqa	DONE	cpd1
 2	211408	Sakfd	Sakfd	ICF:Sakft		NTD	init
 3	211409	Sakfdgraha	Sakfd—graha	NONE		NTD	init
@@ -190652,7 +190652,7 @@
 4	211566.4	SaNKacakraviDi	SaNKa-cakra-viDi	m	SaNKacakra-viDi	DONE	cpd1
 4	211566.5	SaNKacakravivaraRa	SaNKa-cakra-vivaraRa	n	SaNKacakra-vivaraRa	DONE	cpd1
 3	211567	SaNKacarI	SaNKa-carI	f	SaNKa-carI	DONE	cpd1
-3	211568	SaNKacarcI	SaNKa-carcI	f		TODO	init:parent=SaNKa
+3	211568	SaNKacarcI	SaNKa-carcI	f	SaNKa-carcI	DONE	cpd_stemderiv:carcI<-carc(root)
 3	211569	SaNKacilla	SaNKa-cilla	m	SaNKa-cilla	DONE	cpd1
 3	211570	SaNKacUqa	SaNKa-cUqa	m	SaNKa-cUqa	DONE	cpd1
 4	211574	SaNKacUqeSvaratIrTa	SaNKa-cU~qe@Svara-tIrTa	n	SaNKacUqa+ISvara-tIrTa	DONE	srs2
@@ -190921,7 +190921,7 @@
 3	211864	SataGaRwA	Sata-GaRwA	f	Sata-GaRwA	DONE	cpd1
 3	211866	SataGAta	Sata—GAta	NONE		NTD	init
 3	211867	SataGora	Sata-Gora	m	Sata-Gora	DONE	cpd1
-3	211868	SataGni	Sata-Gni	f		TODO	init:parent=Sata
+3	211868	SataGni	Sata-Gni	f	Sata-Gni	DONE	cpd_stemderiv:Gni<-han(root)
 3	211869	SataGnin	Sata-Gnin	m:f:n	Sata-Gna+in	DONE	cpd1:+wsfx:in
 3	211870	SataGnI	Sata-GnI	f	Sata-GnI	DONE	cpd1
 4	211876	SataGnIpASaSaktimat	Sata-GnI-pASa-Sakti-mat	m:f:n	SataGnI-pASa-Sakti-mat	DONE	cpd3
@@ -191238,7 +191238,7 @@
 3	212168	SatavArakam	Sata-vArakam	ind	Sata-vAraka	DONE	cpd1:+m
 3	212169	SatavAram	Sata-vAram	ind	Sata-vAra	DONE	cpd1:+m
 3	212170	SatavArzika	Sata-vArzika	m:f#I:n	Sata-vArzika	DONE	cpd1
-3	212171	SatavAhI	Sata-vAhI	f		TODO	init:parent=Sata
+3	212171	SatavAhI	Sata-vAhI	f	Sata-vAhI	DONE	cpd_stemderiv:vAhI<-vAha(gen)
 3	212172	SatavicakzaRa	Sata-vicakzaRa	m:f:n	Sata-vicakzaRa	DONE	cpd1
 3	212173	SatavitfRRa	Sata-vitfRRa	m:f:n	Sata-vitfRRa	DONE	cpd1
 3	212174	SatavIra	Sata-vIra	m	Sata-vIra	DONE	cpd1
@@ -191277,7 +191277,7 @@
 4	212198	SataSfNgamAhAtmya	Sata-SfNga-mAhAtmya	n	SataSfNga-mAhAtmya	DONE	cpd1
 3	212199	SataSlokavyavahAraka	Sata-Sloka-vyavahAraka	m	Sata-Sloka-vyavahAraka	DONE	cpd3
 3	212200	SataSlokirAmAyaRa	Sata-Sloki rAmA@yaRa	n		TODO	init:parent=Sata
-3	212201	SataSlokI	Sata-SlokI	f		TODO	init:parent=Sata
+3	212201	SataSlokI	Sata-SlokI	f	Sata-SlokI	DONE	cpd_stemderiv:SlokI<-Sloka(gen)
 3	212202	SataSlokIcandrakalA	Sata-SlokI-candra-kalA	f	SataSlokI-candra-kalA,SataSlokI-candrakalA	DONE	cpd5?
 3	212203	SataSlokIvyAKyA	Sata-SlokI-vyAKyA	f	SataSlokI-vyAKyA	DONE	cpd5
 3	212204	SatasaMvatsara	Sata-saMvatsara	m:f:n	Sata-saMvatsara	DONE	cpd1
@@ -191435,7 +191435,7 @@
 3	212364	SatakavyAKyA	Sataka-vyAKyA	f	Sataka-vyAKyA	DONE	cpd1
 2	212365	SatA	SatA	ICF:Sata		NTD	init
 3	212366	SatAjit	SatA-jit	m	SatA-jit	DONE	cpd1
-3	212367	SatApadI	SatA-padI	f		TODO	init:parent=SatA
+3	212367	SatApadI	SatA-padI	f	SatA-padI	DONE	cpd_stemderiv:padI<-pad(root)
 3	212368	SatAmaGa	SatA-maGa	m:f:n	SatA-maGa	DONE	cpd1
 3	212369	SatAvat	SatA-vat	m:f:n	SatA-vat	DONE	wsfx:vat:w1233
 3	212370	SatAvaruRa	SatA—varuRa	NONE		NTD	init
@@ -191893,7 +191893,7 @@
 3	212864	SabdAprAmARyarahasya	SabdA@prAmARya-rahasya	n	Sabda+aprAmARya-rahasya	DONE	srs2
 3	212865	SabdAbDi	SabdA@bDi	m	Sabda+abDi	DONE	srs2
 4	212866	SabdAbDitari	SabdA@bDi-tari	f	SabdAbDi-tari	DONE	cpd1
-3	212867	SabdABivaha	SabdA@Bivaha	m:f#A:n		TODO	init:parent=Sabda
+3	212867	SabdABivaha	SabdA@Bivaha	m:f#A:n	Sabda-aBivaha	DONE	cpd_stemderiv:aBivaha<-aBi+vah(pfxderiv)
 3	212868	SabdAmBoDi	SabdA@mBoDi	m	Sabda+amBoDi	DONE	srs2
 3	212869	SabdArRava	SabdA@rRava	m	Sabda+arRava,Sabda+ArRava	DONE	srs2?
 4	212870	SabdArRavacandrikA	SabdA@rRava-candrikA	f	SabdArRava-candrikA	DONE	cpd1
@@ -193013,7 +193013,7 @@
 3	214142	Salyakarttf	Salya-karttf	m	Salya-karttf	DONE	cpd1
 3	214143	SalyakarzaRa	Salya—karzaRa	NONE		NTD	init
 3	214144	SalyakIrtana	Salya—kIrtana	NONE		NTD	init
-3	214145	Salyakfnta	Salya-kfnta	m		TODO	init:parent=Salya
+3	214145	Salyakfnta	Salya-kfnta	m	Salya-kfnta	DONE	cpd_stemderiv:kfnta<-kft(root)
 3	214146	SalyakriyA	Salya-kriyA	f	Salya-kriyA	DONE	cpd1
 3	214147	SalyajYAna	Salya-jYAna	n	Salya-jYAna	DONE	cpd1
 3	214148	Salyatantra	Salya-tantra	n	Salya-tantra	DONE	cpd1
@@ -193512,7 +193512,7 @@
 4	214698	SAkaBakzatA	SAka-Bakza-tA	f	SAkaBakza-tA	DONE	wsfx:tA:w1237
 3	214699	SAkaBava	SAka-Bava	m	SAka-Bava	DONE	cpd1
 3	214700	SAkamfza	SAka-mfza	m:n	SAka+mfza	DONE	cpd1a:last:mfza<-mfzA
-3	214701	SAkamBarI	SAka-m-BarI	f		TODO	init:parent=SAka
+3	214701	SAkamBarI	SAka-m-BarI	f	SAkam-BarI	DONE	cpd_stemderiv:BarI<-Bf(root)
 3	214705	SAkamBarIya	SAka-m-BarIya	m:f:n	SAkam-Bara+Iya	DONE	cpd1:+wsfx:Iya
 3B	214706	SAkamBarIya	SAka-m-BarIya	n	SAkamBarIya	DONE	gender:n of SAkamBarIya
 3	214707	SAkayogya	SAka-yogya	m	SAka-yogya	DONE	cpd1
@@ -194435,7 +194435,7 @@
 3	215708	SAradaRqAyani	SAra-daRqAyani	m		TODO	init:parent=SAra
 3	215709	SAradaRqAyanI	SAra-daRqAyanI	f		TODO	init:parent=SAra
 3	215710	SAradaRqAyinI	SAra-daRqA~yinI	f		TODO	init:parent=SAra
-3	215711	SAralomI	SAra-lomI	m		TODO	init:parent=SAra
+3	215711	SAralomI	SAra-lomI	m	SAra-lomI	DONE	cpd_stemderiv:lomI<-loma(gen)
 3	215712	SAralomyA	SAra-lomyA	f		TODO	init:parent=SAra
 1	215713	SAraRika	SAraRika	m:f:n	SAraRika	DONE	noparts
 1	215714	SArada	SArada	m:f#I:f#SAradI:n	SArada	DONE	noparts
@@ -194818,7 +194818,7 @@
 3	216137	SAlivAhana	SAli-vAhana	m	SAli-vAhana	DONE	cpd1
 4	216138	SAlivAhanacaritra	SAli-vAhana-caritra	n	SAlivAhana-caritra	DONE	cpd1
 4	216138.1	SAlivAhanaSataka	SAli-vAhana-Sataka	n	SAlivAhana-Sataka	DONE	cpd1
-4	216138.2	SAlivAhanasaptatI	SAli-vAhana-saptatI	f		TODO	init:parent=SAlivAhana
+4	216138.2	SAlivAhanasaptatI	SAli-vAhana-saptatI	f	SAlivAhana-saptatI	DONE	cpd_stemderiv:saptatI<-saptata(gen)
 3	216139	SAliSiras	SAli-Siras	m	SAli-Siras	DONE	cpd1
 3	216140	SAliSUka	SAli-SUka	m:n	SAli-SUka	DONE	cpd1
 3B	216141	SAliSUka	SAli-SUka	m	SAliSUka	DONE	gender:m of SAliSUka
@@ -196367,7 +196367,7 @@
 3	217871	SivAcalamAhAtmya	SivA@cala-mAhAtmya	n	Siva+acala-mAhAtmya	DONE	srs2
 3	217872	SivAcArasaMgraha	SivA@cAra-saMgraha	m	Siva+AcAra-saMgraha	DONE	srs2
 3	217873	SivAwikA	SivA@wikA	f	Siva+awikA*,Siva+AwikA	DONE	srs2?
-3	217874	SivAwI	SivA@wI	f		TODO	init:parent=Siva
+3	217874	SivAwI	SivA@wI	f	Siva-AwI	DONE	cpd_stemderiv:AwI<-Awa(gen)
 3	217875	SivARqakalpa	SivA@Rqa-kalpa	m	Siva+aRqa-kalpa,Siva+ARqa-kalpa	DONE	srs2?
 3	217876	SivAtmaka	SivA@tmaka	m:f#ikA:n	Siva+Atmaka	DONE	srs2
 3B	217877	SivAtmaka	SivA@tmaka	n	SivAtmaka	DONE	gender:n of SivAtmaka
@@ -196412,7 +196412,7 @@
 3	217907	SivAlaya	SivA@laya	m	Siva+alaya,Siva+Alaya	DONE	srs2?
 4	217912	SivAlayapratizWA	SivA@laya-pratizWA	f	SivAlaya-pratizWA	DONE	cpd1
 3	217913	SivAzwaka	SivA@zwaka	n	Siva+azwaka,Siva+Azwaka	DONE	srs2?
-3	217914	SivAzwapadI	SivA@zwapadI	f		TODO	init:parent=Siva
+3	217914	SivAzwapadI	SivA@zwapadI	f	Siva-azwapadI	DONE	cpd_stemderiv:azwapadI<-azwapada(gen)
 3	217915	SivAzwamUrtitattvaprakASa	SivA@zwa-mUrti-tattva-prakASa	m	Siva+azwa-mUrti-tattva-prakASa	DONE	srs2
 3	217916	SivAzwottaraBAzya	SivA@zwo@ttara-BAzya	n	Siva+azwottara-BAzya	DONE	srs2
 3	217917	SivAzwottaraSatanAman	SivA@zwo@ttara-Sata-nAman	n	Siva+azwottara-Sata-nAman	DONE	srs2
@@ -197398,7 +197398,7 @@
 3	219005	SukraharaRa	Sukra-haraRa	m:f#I:n	Sukra-haraRa	DONE	cpd1
 3	219006	SukrANga	SukrA@Nga	m	Sukra+aNga,Sukra+ANga	DONE	srs2?
 3	219007	SukrAcArya	SukrA@cArya	m	Sukra+AcArya	DONE	srs2
-3	219008	SukrAmanTinO	SukrA-manTinO	INFLECTID=m1d,STEM=SukrAmanTin		TODO	init:parent=Sukra
+3	219008	SukrAmanTinO	SukrA-manTinO	INFLECTID=m1d,STEM=SukrAmanTin	SukrA-manTinO	DONE	cpd_stemderiv:manTinO<dual of manTin
 3	219009	SukreSvara	Sukre@Svara	m	Sukra+ISvara	DONE	srs2
 4	219009.2	SukreSvarastuti	Sukre@Svara-stuti	f	SukreSvara-stuti	DONE	cpd1
 3	219010	Sukrottara	Sukro@ttara	m	Sukra+uttara	DONE	srs2
@@ -197614,7 +197614,7 @@
 3	219245	SucinAsatA	Suci-nAsa-tA	f	Suci+nAsa+tA	DONE	cpd1a:last:nAsa<-nAsA:+wsfx:tA
 3	219246	SucinetraratisamBava	Suci-netra-rati-samBava	m	Suci-netra-rati-samBava	DONE	cpd3
 3	219247	Sucipati	Suci-pati	m	Suci-pati	DONE	cpd1
-3	219248	SucipadI	Suci-padI	f		TODO	init:parent=Suci
+3	219248	SucipadI	Suci-padI	f	Suci-padI	DONE	cpd_stemderiv:padI<-pad(root)
 3	219249	SucipA	Suci-pA	m:f:n	Suci-pA	DONE	cpd1
 3	219250	SucipeSas	Suci-peSas	m:f:n	Suci-peSas	DONE	cpd1
 3	219251	SucipraRI	Suci-praRI	f	Suci-praRI	DONE	cpd1
@@ -198646,7 +198646,7 @@
 3	220409	SUlanASana	SUla-nASana	n	SUla-nASana	DONE	cpd1
 3	220410	SUlanASinI	SUla-nASinI	f	SUla-nASinI	DONE	cpd1
 3	220411	SUlapattrI	SUla-pattrI	f	SUla-pattrI	DONE	cpd1
-3	220412	SUlapadI	SUla-padI	f		TODO	init:parent=SUla
+3	220412	SUlapadI	SUla-padI	f	SUla-padI	DONE	cpd_stemderiv:padI<-pad(root)
 3	220413	SUlaparRI	SUla-parRI	f	SUla-parRI	DONE	cpd1
 3	220414	SUlapARi	SUla-pARi	m:f:n	SUla-pARi	DONE	cpd1
 3B	220415	SUlapARi	SUla-pARi	m	SUlapARi	DONE	gender:m of SUlapARi
@@ -198681,7 +198681,7 @@
 3	220444	SUlAvataMsita	SUlA@vataMsita	m:f:n	SUla+avataMsita	DONE	srs2
 3	220445	SUleSvarI	SUle@SvarI	f	SUla+ISvarI	DONE	srs2
 4	220446	SUleSvarItIrTa	SUle@SvarI-tIrTa	n	SUleSvarI-tIrTa	DONE	cpd1
-3	220447	SUlotKA	SUlo@tKA	f		TODO	init:parent=SUla
+3	220447	SUlotKA	SUlo@tKA	f	SUla-utKA	DONE	cpd_stemderiv:utKA<-ut+Kan(pfxderiv)
 3	220448	SUlotTA	SUlo@tTA	f	SUla+utTA	DONE	srs2
 3	220449	SUlodyatakara	SUlo@dyata-kara	m:f:n	SUla+udyata-kara	DONE	srs2
 2	220450	SUlaka	SUlaka	m	SUlaka	DONE	noparts
@@ -201064,7 +201064,7 @@
 4	223081	SrIpatIya	SrI-pa~tIya	n	SrI-patIya	DONE	cpd5
 3	223082	SrIpattana	SrI-pattana	n	SrI-pattana	DONE	cpd1
 3	223083	SrIpaTa	SrI-paTa	m	SrI-paTa	DONE	cpd1
-3	223084	SrIpadI	SrI-padI	f		TODO	init:parent=SrI
+3	223084	SrIpadI	SrI-padI	f	SrI-padI	DONE	cpd_stemderiv:padI<-pad(root)
 3	223085	SrIpadDati	SrI-padDati	f	SrI-padDati	DONE	cpd1
 4	223086	SrIpadDatipradIpa	SrI-padDati-pradIpa	m	SrIpadDati-pradIpa	DONE	cpd1
 3	223087	SrIpadma	SrI-padma	m	SrI-padma	DONE	cpd1
@@ -203226,7 +203226,7 @@
 4	225296	zaRmuKalakzaRa	zaR-muKa-lakzaRa	n	zaRmuKa-lakzaRa	DONE	cpd1
 4	225296.1	zaRmuKavfttiniGaRwu	zaR-muKa-vftti-niGaRwu	m	zaRmuKa-vftti-niGaRwu	DONE	cpd3
 4	225297	zaRmuKAgraja	zaR-mu~KA@gra-ja	m	zaRmuKa+agra-ja	DONE	srs2
-3	225298	zaRmuhUrtI	zaR-muhUrtI	f		TODO	init:parent=zaR
+3	225298	zaRmuhUrtI	zaR-muhUrtI	f	zaR-muhUrtI	DONE	cpd_stemderiv:muhUrtI<-muhUrta(gen)
 2	225299	zaL	zaL	ICF:zaz		NTD	init
 2	225300	zazwa	zazwa	m:f:n	zazwa	DONE	noparts
 2	225301	zazwi	zazwi	LEXID=card,STEM=zazwi	zazwi	DONE	noparts
@@ -205105,7 +205105,7 @@
 3	227691	sakuSa	sa-kuSa	m:f:n	sa-kuSa	DONE	cpd1
 3	227692	sakuzWika	sa-kuzWika	m:f:n	sa+kuzWika	DONE	cpd1a:last:kuzWika<-kuzWikA
 3	227693	sakusumAstaraRa	sa-kusumA@staraRa	m:f:n	sa-kusuma+AstaraRa,sa-kusumA+AstaraRa	DONE	cpd1:srs
-3	227694	sakUti	sa-kUti	m:f:n		TODO	init:parent=sa
+3	227694	sakUti	sa-kUti	m:f:n	sa-kUti	DONE	cpd_stemderiv:kUti<-kU(root)
 3	227695	sakfcCra	sa-kfcCra	m:f:n	sa-kfcCra	DONE	cpd1
 3	227696	sakft	sa—kft	NONE		NTD	init
 3	227697	sakfpa	sa-kfpa	m:f:n	sa-kfpa	DONE	cpd1
@@ -205275,7 +205275,7 @@
 3	227867	saganDarva	sa-ganDarva	m:f:n	sa-ganDarva	DONE	cpd1
 4	227868	saganDarvApsaraska	sa-ganDar~vA@psaraska	m:f:n	sa-ganDarvApsaras+ka	DONE	pfx1:sa:+wsfx:ka
 3	227869	sagara	sa-gara	m:f:n	sa-gara	DONE	cpd1
-3	227870	sagaras	sa-garas	m:f:n		TODO	init:parent=sa
+3	227870	sagaras	sa-garas	m:f:n	sa-garas	DONE	cpd_stemderiv:garas<-gF(root)
 3	227871	sagarBa	sa-garBa	m:f#A:n	sa-garBa	DONE	cpd1
 3B	227873	sagarBa	sa-garBa	m	sagarBa	DONE	gender:m of sagarBa
 3B	227874	sagarBA	sa-garBA	f	sagarBA	DONE	gender:f of sagarBa
@@ -206581,7 +206581,7 @@
 3	229430	saMjYita	saM~jYita	m:f:n		TODO	init:parent=saMjYikA
 3	229433	saMjYin	saM~jYin	m:f:n	saMjYa+in	DONE	+wsfx1:in
 4	229434.1	saMjYitva	saM~jYi-tva	n	saMjYi-tva	DONE	cpd1
-2	229435	saMjYIBUtaka	saMjYI-BUtaka	m:f:n		TODO	init:parent=saMjYA:VERB
+2	229435	saMjYIBUtaka	saMjYI-BUtaka	m:f:n	saMjYI-BUtaka	DONE	cpd_stemderiv:BUtaka<-BUta(gen)
 2	229436	saMjYeya	saM-jYeya	m	saM-jYeya	DONE	pfx1:saM
 1	229437	saMjYu	saM-jYu	NONE		NTD	init
 1	229438	saMjvar	saMjvar	VERB:K		NTD	init
@@ -207290,7 +207290,7 @@
 3	230140	satyABinavodaya	satyA@Bina-vo@daya	m		TODO	init:parent=satya
 3	230141	satyABiyAcana	satyA@BiyAcana	m:f:n	satya+aBiyAcana	DONE	srs2
 3B	230142	satyABiyAcanA	satyA@BiyAcanA	f	satyABiyAcanA	DONE	gender:f of satyABiyAcana
-3	230143	satyABisaMDa	satyA@BisaMDa	m:f:n		TODO	init:parent=satya
+3	230143	satyABisaMDa	satyA@BisaMDa	m:f:n	satya-aBisaMDa	DONE	cpd_stemderiv:aBisaMDa<-aBi-saM+DA(pfxderiv)
 3	230144	satyABisaMDAna	satyA@BisaMDAna	m:f#A:n	satya+aBisaMDAna	DONE	srs2
 3	230145	satyABisaMDin	satyA@BisaMDin	m:f:n	satyABisaMDa+in	DONE	+wsfx1:in
 3	230146	satyAyana	satyAyana	NONE		NTD	init
@@ -207931,14 +207931,14 @@
 3B	230777	sadApuzpI	sadA-puzpI	f	sadApuzpI	DONE	gender:f of sadApuzpa
 3B	230778	sadApuzpa	sadA-puzpa	m	sadApuzpa	DONE	gender:m of sadApuzpa
 4	230779	sadApuzpaPaladruma	sadA-puzpa-Pala-druma	m:f:n	sadApuzpa-Pala-druma	DONE	cpd3
-3	230780	sadApfRa	sadA-pfRa	m:f:n		TODO	init:parent=sadA
+3	230780	sadApfRa	sadA-pfRa	m:f:n	sadA-pfRa	DONE	cpd_stemderiv:pfRa<-pF(root)
 3B	230781	sadApfRa	sadA-pfRa	m	sadApfRa	DONE	gender:m of sadApfRa
 3	230782	sadApramudita	sadA-pramudita	n	sadA-pramudita	DONE	cpd1
 3	230783	sadAprasUna	sadA-prasUna	m:f:n	sadA-prasUna	DONE	cpd1
 3B	230783.1	sadAprasUna	sadA-prasUna	m	sadAprasUna	DONE	gender:m of sadAprasUna
 3B	230783.2	sadAprasUna	sadA—prasUna	NONE		NTD	init
 3B	230783.3	sadAprasUna	sadA—prasUna	NONE		NTD	init
-3	230784	sadAprasravaRI	sadA-prasravaRI	f		TODO	init:parent=sadA
+3	230784	sadAprasravaRI	sadA-prasravaRI	f	sadA-prasravaRI	DONE	cpd_stemderiv:prasravaRI<-prasravaRa(gen)
 3	230785	sadAPala	sadA-Pala	m:f#A:n	sadA-Pala	DONE	cpd1
 3B	230786	sadAPala	sadA-Pala	m	sadAPala	DONE	gender:m of sadAPala
 3B	230787	sadAPala	sadA-Pala	f#A:f#I	sadAPala	DONE	gender:f of sadAPala
@@ -207961,7 +207961,7 @@
 3	230810	sadArjava	sadA@rjava	m:f:n	sadA+Arjava	DONE	srs2
 3	230811	sadAvaradAyaka	sadA-vara-dAyaka	m	sadA-varadAyaka	DONE	cpd1
 3	230812	sadAvftti	sadA-vftti	f	sadA-vftti	DONE	cpd1
-3	230813	sadAvfDa	sadA-vfDa	m:f#A:n		TODO	init:parent=sadA
+3	230813	sadAvfDa	sadA-vfDa	m:f#A:n	sadA-vfDa	DONE	cpd_stemderiv:vfDa<-vfD(root)
 3	230814	sadASaMkara	sadA-SaMkara	m	sadA-SaMkara	DONE	cpd1
 3	230815	sadASiva	sadA-Siva	m:f:n	sadA-Siva	DONE	cpd1
 3B	230817	sadASiva	sadA-Siva	m	sadASiva	DONE	gender:m of sadASiva
@@ -208115,7 +208115,7 @@
 3	230957	saDanI	saDa-nI	m	saDa-nI	DONE	cpd1
 4	230958	saDanitva	saDa~ni-tva	n		TODO	init:parent=saDanI
 3	230959	saDamad	saDa-mad	m:n	saDa-mad	DONE	cpd1
-3	230960	saDamAd	saDa-mAd	m:n		TODO	init:parent=saDa
+3	230960	saDamAd	saDa-mAd	m:n	saDa-mAd	DONE	cpd_stemderiv:mAd<-mad(root)
 3	230961	saDamAda	saDa-mAda	m	saDa-mAda	DONE	cpd1
 3	230963	saDamAdin	saDa-mAdin	m:f:n	saDa-mAdin	DONE	cpd1
 3	230964	saDamAdya	saDa-mAdya	m:f:n	saDa-mAdya	DONE	cpd1
@@ -209446,8 +209446,8 @@
 3B	232452	saptagodAvarI	sapta-go-dAvarI	f	saptagodAvarI	DONE	gender:f of saptagodAvara
 3C	232452.1	saptagodAvaram	sapta-go-dAvaram	ind	saptagodAvaram	DONE	inflected:case 2 of saptagodAvara
 3	232453	saptagranTanibarhaRaSEvavEzRavavicAra	sapta-granTa-nibarhaRa SEva-vEzRava-vicAra	m		TODO	init:parent=sapta
-3	232454	saptagranTI	sapta-granTI	f		TODO	init:parent=sapta
-3	232455	saptagrahI	sapta-grahI	f		TODO	init:parent=sapta
+3	232454	saptagranTI	sapta-granTI	f	sapta-granTI	DONE	cpd_stemderiv:granTI<-graT(root)
+3	232455	saptagrahI	sapta-grahI	f	sapta-grahI	DONE	cpd_stemderiv:grahI<-grah(root)
 3	232456	saptacakra	sapta-cakra	m:f:n	sapta-cakra	DONE	cpd1
 3	232457	saptacatvAriMSa	sapta-catvAriMSa	m:f:n	sapta-catvAriMSa	DONE	cpd1
 3	232458	saptacatvAriMSat	sapta-catvAriMSat	LEXID=card,STEM=saptacatvAriMSat	sapta-catvAriMSat	DONE	cpd1
@@ -209596,7 +209596,7 @@
 3	232574	saptamUrtimaya	sapta-mUrti-maya	m:f#I:n	sapta-mUrtimaya	DONE	cpd1
 3	232575	saptamfttikA	sapta-mfttikA	f	sapta-mfttikA	DONE	cpd1
 3	232576	saptayama	sapta-yama	m:f:n	sapta-yama	DONE	cpd1
-3	232577	saptayojanI	sapta-yojanI	f		TODO	init:parent=sapta
+3	232577	saptayojanI	sapta-yojanI	f	sapta-yojanI	DONE	cpd_stemderiv:yojanI<-yojana(gen)
 3	232578	saptarakta	sapta-rakta	n	sapta-rakta	DONE	cpd1
 3	232579	saptaratna	sapta-ratna	n	sapta-ratna	DONE	cpd1
 4	232580	saptaratnapadmavikArin	sapta-ratna-padma-vikArin	m	saptaratna-padma-vikArin	DONE	cpd3
@@ -209634,7 +209634,7 @@
 4	232597	saptalakzaRamaya	sapta-lakzaRa-maya	m:f#I:n	saptalakzaRa-maya	DONE	cpd1
 3	232598	saptaloka	sapta-loka	m	sapta-loka	DONE	cpd1
 4	232599	saptalokamaya	sapta-loka-maya	m:f#I:n	saptaloka-maya	DONE	cpd1
-3	232600	saptalokI	sapta-lokI	f		TODO	init:parent=sapta
+3	232600	saptalokI	sapta-lokI	f	sapta-lokI	DONE	cpd_stemderiv:lokI<-loka(gen)
 3	232601	saptavat	sapta-vat	m:f:n	sapta-vat	DONE	wsfx:vat:w1233
 3B	232602	saptavatI	sapta-vatI	f	saptavatI	DONE	gender:f of saptavat
 3B	232603	saptavatI	sapta—vatI	NONE		NTD	init
@@ -209709,7 +209709,7 @@
 3	232647	saptaSIrza	sapta-SIrza	m:f:n	sapta-SIrza	DONE	cpd1
 3	232649	saptaSIrzan	sapta-SIrzan	m:f#zRI:n	sapta-SIrzan	DONE	cpd1
 3	232650	saptaSrotas	sapta—Srotas	NONE		NTD	init
-3	232651	saptaSlokI	sapta-SlokI	f		TODO	init:parent=sapta
+3	232651	saptaSlokI	sapta-SlokI	f	sapta-SlokI	DONE	cpd_stemderiv:SlokI<-Sloka(gen)
 4	232652	saptaSlokIBAgavata	sapta-SlokI-BAgavata	n	saptaSlokI-BAgavata	DONE	cpd1
 4	232652.1	saptaSlokIrAmAyaRa	sapta-SlokI-rAmA@yaRa	n	saptaSlokI-rAmAyaRa	DONE	cpd1
 4	232652.2	saptaSlokIvivaraRa	sapta-SlokI-vivaraRa	n	saptaSlokI-vivaraRa	DONE	cpd1
@@ -209895,7 +209895,7 @@
 3	232830	sabahumAnam	sa-bahumAnam	ind	sa-bahumAna	DONE	cpd1:+m
 3	232831	sabAD	sa-bAD	m:f:n	sa-bAD	DONE	cpd_verb:bAD<-VERB:V
 3	232832	sabADa	sa-bADa	m:f:n	sa-bADa	DONE	cpd1
-3	232833	sabADas	sa-bADas	m:f:n		TODO	init:parent=sa
+3	232833	sabADas	sa-bADas	m:f:n	sa-bADas	DONE	cpd_stemderiv:bADas<-bAD(root)
 3B	232834	sabADas	sa-bADas	ind	sabADas	DONE	gender:same of sabADas
 3B	232835	sabADas	sa-bADas	m	sabADas	DONE	gender:m of sabADas
 3	232836	sabAnDava	sa-bAnDava	m:f:n	sa-bAnDava	DONE	cpd1
@@ -210197,7 +210197,7 @@
 3	233152	samarca	sama~rca	m:f:n		TODO	init:parent=sama
 3	233153	samalamba	sama-lamba	m:f:n	sama-lamba	DONE	cpd1
 3B	233154	samalamba	sama-lamba	m:n	samalamba	DONE	gender:m of samalamba
-3	233155	samalepanI	sama-lepanI	f		TODO	init:parent=sama
+3	233155	samalepanI	sama-lepanI	f	sama-lepanI	DONE	cpd_stemderiv:lepanI<-lepana(gen)
 3	233156	samalozwakAYcana	sama-lozwa-kAYcana	m:f:n	sama-lozwa-kAYcana	DONE	cpd3
 3	233157	samalozwASmakAYcana	sama-lozwA@Sma-kAYcana	m:f:n	sama-(lozwa+aSma,lozwa+ASma)-kAYcana	DONE	cpd5
 3	233158	samalozwrakAYcana	sama-lozwra-kAYcana	m:f:n	sama-lozwra-kAYcana	DONE	cpd3
@@ -214069,7 +214069,7 @@
 1E	237925.1	sarpa	sarpa	NONE		NTD	init
 3	237926	sarpafzi	sarpa-fzi	m	sarpa-fzi	DONE	cpd1
 3	237927	sarpakaNkAlikA	sarpa-kaNkAlikA	f	sarpa-kaNkAla+ikA	DONE	cpd1:+wsfx:ikA
-3	237928	sarpakaNkAlI	sarpa-kaNkA~lI	f		TODO	init:parent=sarpa
+3	237928	sarpakaNkAlI	sarpa-kaNkA~lI	f	sarpa-kaNkAlI	DONE	cpd_stemderiv:kaNkAlI<-kaNkAla(gen)
 3	237929	sarpakowara	sarpa-kowara	n	sarpa-kowara	DONE	cpd1
 3	237930	sarpagati	sarpa-gati	f	sarpa-gati	DONE	cpd1
 3	237931	sarpaganDA	sarpa-ganDA	f	sarpa-ganDA	DONE	cpd1
@@ -214086,7 +214086,7 @@
 3	237942	sarpadaMzwra	sarpa-daMzwra	m	sarpa-daMzwra	DONE	cpd1
 3B	237944	sarpadaMzwrA	sarpa-daMzwrA	f	sarpadaMzwrA	DONE	gender:f of sarpadaMzwra
 3	237945	sarpadaMzwrikA	sarpa-daMzwrikA	f	sarpa-daMzwrikA	DONE	cpd1
-3	237946	sarpadaMzwrI	sarpa-daMz~wrI	f		TODO	init:parent=sarpa
+3	237946	sarpadaMzwrI	sarpa-daMz~wrI	f	sarpa-daMzwrI	DONE	cpd_stemderiv:daMzwrI<-daMzwra(gen)
 3	237947	sarpadaRqA	sarpa-daRqA	f	sarpa-daRqA	DONE	cpd1
 3B	237948	sarpadaRqI	sarpa-daRqI	f		TODO	init
 3	237949	sarpadantI	sarpa-dantI	f	sarpa-dantI	DONE	cpd1
@@ -214160,7 +214160,7 @@
 3	238027	sarpAKya	sarpA@Kya	m	sarpa+AKya	DONE	srs2
 3	238029	sarpANgABihata	sarpA@NgA@Bihata	n		TODO	init:parent=sarpa
 3	238030	sarpANgI	sarpA@NgI	f	sarpa+aNgI,sarpa+ANgI	DONE	srs2?
-3	238034	sarpAdanI	sarpA@danI	f		TODO	init:parent=sarpa
+3	238034	sarpAdanI	sarpA@danI	f	sarpa-adanI	DONE	cpd_stemderiv:adanI<-adana(gen)
 3	238035	sarpAnta	sarpA@nta	m	sarpa+anta,sarpa+Anta	DONE	srs2?
 3	238036	sarpApahArin	sarpA@pahArin	m	sarpa+apahArin	DONE	srs2
 3	238037	sarpABa	sarpA@Ba	m:f:n	sarpa+ABa	DONE	srs2
@@ -214437,7 +214437,7 @@
 4	238311.2	sarvataTAgatavajrABizekajYAnamudrA	sarva-taTAgata-vajrA@Bizeka-jYAna-mudrA	f	sarva-taTAgata-(vajra+aBizeka,vajra+ABizeka,vajrA+aBizeka,vajrA+ABizeka)-jYAna-mudrA	DONE	cpd5
 4	238311.25	sarvataTAgataviSvakarmajYAnamudrA	sarva-taTAgata-viSvakarma-jYAna-mudrA	f	sarvataTAgata-viSvakarma-jYAna-mudrA	DONE	cpd3
 4	238311.3	sarvataTAgatavyavalokana	sarva-taTAgata-vyavalokana	m	sarvataTAgata-vyavalokana	DONE	cpd1
-4	238311.35	sarvataTAgatasaMtozaRI	sarva-taTAgata-saMtozaRI	f		TODO	init:parent=sarvataTAgata
+4	238311.35	sarvataTAgatasaMtozaRI	sarva-taTAgata-saMtozaRI	f	sarvataTAgata-saMtozaRI	DONE	cpd_stemderiv:saMtozaRI<-saMtozaRa(gen)
 4	238311.4	sarvataTAgatasamAjADizWAnajYAnamudrA	sarva-taTAgata-samAjA@DizWAna-jYAna-mudrA	f	sarva-taTAgata-(samAja+aDizWAna)-jYAna-mudrA	DONE	cpd5
 4	238311.45	sarvataTAgatasuratasuKA	sarva-taTAgata-su-rata-suKA	f	sarvataTAgata-su-rata-suKA	DONE	cpd3
 4	238311.5	sarvataTAgatAkarzaRI	sarva-taTAga~tA@karzaRI	f	sarvataTAgata+AkarzaRI	DONE	srs2
@@ -215075,7 +215075,7 @@
 3	238893	sarvastoma	sarva-stoma	m:f#A:n	sarva-stoma	DONE	cpd1
 3B	238893.1	sarvastoma	sarva-stoma	m	sarvastoma	DONE	gender:m of sarvastoma
 3	238894	sarvasTAnagavAwa	sarva-sTAna-gavAwa	m		TODO	init:parent=sarva
-3	238895	sarvasmft	sarva-smft	m:f:n		TODO	init:parent=sarva
+3	238895	sarvasmft	sarva-smft	m:f:n	sarva-smft	DONE	cpd_stemderiv:smft<-smf(root)
 3	238896	sarvasmfti	sarva-smfti	f	sarva-smfti	DONE	cpd1
 3	238897	sarvasmftisaMgraha	sarva-smfti-saMgraha	m	sarva-smftisaMgraha	DONE	cpd1
 3	238898	sarvasva	sarva-sva	f#A:n	sarva-sva	DONE	cpd1
@@ -215328,7 +215328,7 @@
 3	239157	sarvodyukta	sarvo@dyukta	m:f:n	sarva+udyukta	DONE	srs2
 3	239158	sarvopakArin	sarvo@pakArin	m:f:n	sarva+upakArin	DONE	srs2
 3B	239159	sarvopakAriRI	sarvo@pakAriRI	f	sarvopakAriRI	DONE	gender:f of sarvopakArin
-3	239160	sarvopaDa	sarvo@paDa	m:f:n		TODO	init:parent=sarva
+3	239160	sarvopaDa	sarvo@paDa	m:f:n	sarva-upaDa	DONE	cpd_stemderiv:upaDa<-upa+DA(pfxderiv)
 3	239161	sarvopanizatsAra	sarvo@panizat-sAra	n		TODO	init:parent=sarva
 3	239162	sarvopanizatsArapraSnottara	sarvo@panizat~sAra-praSno@ttara	n	sarvopanizatsAra-praSnottara	DONE	cpd5
 3	239163	sarvopanizad	sarvo@panizad	f	sarva+upanizad	DONE	srs2
@@ -215902,7 +215902,7 @@
 3B	239693.3	savyasAcin	savya—sAcin	NONE		NTD	init
 3	239694	savyADara	savyA@Dara	m:f:n	savya+aDara,savya+ADara	DONE	srs2?
 3	239695	savyAnata	savyA@nata	n	savya+anata,savya+Anata	DONE	srs2?
-3	239696	savyApagrahaRa	savyA@pagrahaRa	m:f:n		TODO	init:parent=savya
+3	239696	savyApagrahaRa	savyA@pagrahaRa	m:f:n	savya-apagrahaRa	DONE	cpd_stemderiv:apagrahaRa<-apa+grah(pfxderiv)
 3	239697	savyApasavya	savyA@pasavya	m:f:n	savya+apasavya	DONE	srs2
 3	239698	savyAprazwi	savyA-prazwi	m	savyA+prazwi	DONE	cpd1a:savyA<-savya
 3	239699	savyAyugya	savyA-yugya	m	savyA+yugya	DONE	cpd1a:savyA<-savya
@@ -216614,7 +216614,7 @@
 3B	240398	sahodara	saho@dara	m	sahodara	DONE	gender:m of sahodara
 3B	240399	sahodara	saho@dara	f#A:f#I	sahodara	DONE	gender:f of sahodara
 3	240400	sahodita	saho@dita	m:f:n	saha+udita	DONE	srs2
-3	240401	sahopaDa	saho@paDa	m:f:n		TODO	init:parent=saha
+3	240401	sahopaDa	saho@paDa	m:f:n	saha-upaDa	DONE	cpd_stemderiv:upaDa<-upa+DA(pfxderiv)
 3	240402	sahopapativeSman	saho@papati-veSman	m:f:n	saha+upapati-veSman	DONE	srs2
 3	240403	sahopamA	saho@pamA	f	saha+upamA	DONE	srs2
 3	240404	sahopalamBa	saho@palamBa	m	saha+upalamBa	DONE	srs2
@@ -216738,7 +216738,7 @@
 3	240528	sahasragodAnapadDati	sahasra-godAna-padDati	f	sahasra-godAna-padDati	DONE	cpd3
 3	240529	sahasraGAtin	sahasra-GAtin	m:f:n	sahasra-GAtin	DONE	cpd1
 3B	240530	sahasraGAtin	sahasra-GAtin	n	sahasraGAtin	DONE	gender:n of sahasraGAtin
-3	240531	sahasraGni	sahasra-Gni	m:f:n		TODO	init:parent=sahasra
+3	240531	sahasraGni	sahasra-Gni	m:f:n	sahasra-Gni	DONE	cpd_stemderiv:Gni<-han(root)
 3	240532	sahasracakzas	sahasra-cakzas	m:f:n	sahasra-cakzas	DONE	cpd1
 3	240533	sahasracakzu	sahasra-cakzu	m:f:n	sahasra-cakzu	DONE	cpd1
 3	240534	sahasracakzus	sahasra-cakzus	m:f:n	sahasra-cakzus	DONE	cpd1
@@ -216951,7 +216951,7 @@
 3B	240722	sahasraSIrzA	sahasra-SIrzA	f	sahasraSIrzA	DONE	gender:f of sahasraSIrza
 3	240724	sahasraSIrzan	sahasra-SIrzan	m:f:n	sahasra-SIrzan	DONE	cpd1
 3	240725	sahasraSfNga	sahasra-SfNga	m:f:n	sahasra-SfNga	DONE	cpd1
-3	240726	sahasraSokas	sahasra-Sokas	m:f:n		TODO	init:parent=sahasra
+3	240726	sahasraSokas	sahasra-Sokas	m:f:n	sahasra-Sokas	DONE	cpd_stemderiv:Sokas<-Suc(root)
 3	240727	sahasraSravaRa	sahasra-SravaRa	m	sahasra-SravaRa	DONE	cpd1
 3	240728	sahasraSruti	sahasra-Sruti	m	sahasra-Sruti	DONE	cpd1
 3	240729	sahasrasaMvatsara	sahasra-saMvatsara	n	sahasra-saMvatsara	DONE	cpd1
@@ -217309,7 +217309,7 @@
 3	241116	sAgaranandin	sAgara-nandin	m	sAgara-nandin	DONE	cpd1
 3	241117	sAgaranAgarAjaparipfcCA	sAgara-nAga-rAja-paripfcCA	f	sAgara-nAga-rAja-paripfcCA	DONE	cpd3
 3	241118	sAgaranemi	sAgara-nemi	f	sAgara-nemi	DONE	cpd1
-3	241119	sAgaranemI	sAgara-nemI	f		TODO	init:parent=sAgara
+3	241119	sAgaranemI	sAgara-nemI	f	sAgara-nemI	DONE	cpd_stemderiv:nemI<-nam(root)
 3	241120	sAgaraparipfcCA	sAgara-paripfcCA	f	sAgara-paripfcCA	DONE	cpd1
 3	241121	sAgaraparyanta	sAgara-paryanta	m:f#A:n	sAgara-paryanta	DONE	cpd1
 3	241122	sAgarapAla	sAgara-pAla	m	sAgara-pAla	DONE	cpd1
@@ -218743,7 +218743,7 @@
 3	242689	sAyAhan	sAyA@han	n	sAya+ahan	DONE	srs2
 3	242691	sAyAhna	sAyA@~hna	m	sAya+ahna,sAya+Ahna	DONE	srs2?
 4	242692	sAyAhnasamaye	sAyA@~hna-samaye	ind	sAyAhna-samaye	DONE	cpd1
-3	242693	sAyodBidura	sAyo@dBidura	m:f:n		TODO	init:parent=sAya
+3	242693	sAyodBidura	sAyo@dBidura	m:f:n	sAya-udBidura	DONE	cpd_stemderiv:udBidura<-ud+Bid(pfxderiv)
 2	242694	sAyaM	sAyaM	ICF:sAyam		NTD	init
 3	242695	sAyaMyAvan	sAyaM-yAvan	m:f:n	sAyaM-yAvan	DONE	cpd1
 3	242696	sAyaMsaMDyA	sAyaM-saMDyA	f	sAyaM-saMDyA	DONE	cpd1
@@ -219837,7 +219837,7 @@
 4	243906.41	siMhavyAGralakzaRa	siMha-vyAGra-lakzaRa	n	siMhavyAGra-lakzaRa	DONE	cpd1
 4	243906.42	siMhavyAGralakzaRaprakASa	siMha-vyAGra-lakzaRa-prakASa	m	siMhavyAGra-lakzaRaprakASa	DONE	cpd1:*
 4	243906.43	siMhavyAGralakzaRarahasya	siMha-vyAGra-lakzaRa-rahasya	n	siMhavyAGra-lakzaRa-rahasya	DONE	cpd3
-4	243906.44	siMhavyAGralakzaRI	siMha-vyAGra-lakzaRI	f		TODO	init:parent=siMhavyAGra
+4	243906.44	siMhavyAGralakzaRI	siMha-vyAGra-lakzaRI	f	siMhavyAGra-lakzaRI	DONE	cpd_stemderiv:lakzaRI<-lakzaRa(gen)
 3	243906.5	siMhavyAGrAmizIkf	siMhavyAGrAmizIkf	VERB:K		NTD	init
 3	243907	siMhavyAGrIya	siMha-vyAGrIya	n	siMhavyAGra+Iya	DONE	+wsfx1:Iya
 3	243908	siMhaSAva	siMha-SAva	m	siMha-SAva	DONE	cpd1
@@ -221898,7 +221898,7 @@
 3	246113	sugfhin	su-gfhin	m:f:n	su-gfhin	DONE	cpd1
 3	246114	sugfhIta	su-gfhIta	m:f:n	su-gfhIta	DONE	cpd1
 4	246117	sugfhItanAman	su-gfhIta-nAman	m:f:n	sugfhIta-nAman	DONE	cpd1
-4	246118	sugfhItABiDa	su-gfhI~tA@BiDa	m:f:n		TODO	init:parent=sugfhIta
+4	246118	sugfhItABiDa	su-gfhI~tA@BiDa	m:f:n	sugfhIta-aBiDa	DONE	cpd_stemderiv:aBiDa<-aBi+DA(pfxderiv)
 3	246119	sugevfD	su—ge-vfD	NONE		NTD	init
 3	246120	sugezRA	su-gezRA	f	su-gezRA	DONE	cpd1:gezRA<-gezRa
 3	246121	sugehinI	su-gehinI	f	su-gehinI	DONE	cpd1
@@ -222043,7 +222043,7 @@
 3B	246271	sucetas	su—cetas	NONE		NTD	init
 3	246272	sucetIkfta	su-cetI-kfta	m:f:n	su-cetI-kfta	DONE	cpd3
 3	246273	sucetuna	su-cetuna	m:f:n	su-cetu+na	DONE	cpd1:+wsfx:na
-3	246274	sucetunA	su-cetunA	ind		TODO	init:parent=su
+3	246274	sucetunA	su-cetunA	ind	su-cetunA	DONE	cpd_stemderiv:cetunA<-cit(root)
 3	246275	sucela	su-cela	m:f#A:n	su-cela	DONE	cpd1
 3	246276	sucelaka	su-celaka	m	su-celaka	DONE	cpd1
 3	246277	sucezwarUpa	su-cezwa-rUpa	m	su-cezwa-rUpa	DONE	cpd3
@@ -222239,7 +222239,7 @@
 3B	246471	sutrAman	su—trAman	NONE		NTD	init
 3B	246472	sutrAman	su—trAman	NONE		NTD	init
 3B	246473	sutrAmA	su-trAmA	f	su-trAmA	DONE	pfx1:su:trAmA<-trAma
-3	246474	sutrAvan	su-trAvan	m:f:n		TODO	init:parent=su
+3	246474	sutrAvan	su-trAvan	m:f:n	su-trAvan	DONE	cpd_stemderiv:trAvan<-trE(root)
 3	246475	sutvakka	su-tvakka	m:f:n	su-tvak+ka	DONE	cpd1:+wsfx:ka
 3	246476	sutvac	su-tvac	m:f:n	su-tvac	DONE	cpd1
 3	246477	sutsaru	su-tsaru	m:f:n	su-tsaru	DONE	cpd1
@@ -223069,7 +223069,7 @@
 4	247359.4	supadmazawkArakavyAKyAna	su-padma-zawkAraka-vyAKyAna	n	supadma-zawkAraka-vyAKyAna	DONE	cpd3
 4	247359.5	supadmasamAsasaMgraha	su-padma-samAsa-saMgraha	m	supadma-samAsasaMgraha	DONE	cpd1:*
 3	247360	supanTAs	su—panTAs	NONE		NTD	init
-3	247361	supaptani	su-paptani	f		TODO	init:parent=su
+3	247361	supaptani	su-paptani	f	su-paptani	DONE	cpd_stemderiv:paptani<-pat(root)
 3	247362	supayas	su-payas	m:f:n	su-payas	DONE	cpd1
 4	247363	supayovin	su-payo-vin	m:f:n	supayo-va+in	DONE	cpd1:+wsfx:in
 4	247364	supayoDarA	su-pa~yo-DarA	f	supayo-DarA	DONE	cpd1
@@ -224115,7 +224115,7 @@
 3B	248388	sumitra	su-mitra	m	sumitra	DONE	gender:m of sumitra
 3B	248389	sumitrA	su—mitrA	NONE		NTD	init
 3B	248390	sumitrA	su—mitrA	NONE		NTD	init
-4	248391	sumitraDas	su-mitra-Das	m:f:n		TODO	init:parent=sumitra
+4	248391	sumitraDas	su-mitra-Das	m:f:n	sumitra-Das	DONE	cpd_stemderiv:Das<-DA(root)
 4	248392	sumitraBU	su-mitra-BU	m	sumitra-BU	DONE	cpd1
 4	248394	sumitrABU	su-mitrA-BU	m	sumitrA-BU	DONE	cpd1:*
 4	248394.1	sumitrAtanaya	su-mitrA-tanaya	m	sumitrA-tanaya	DONE	cpd1:*
@@ -224649,7 +224649,7 @@
 3B	248953	suvaha	su—vaha	NONE		NTD	init
 3B	248954	suvaha	su—vaha	NONE		NTD	init
 3	248955	suvahni	su-vahni	m:f:n	su-vahni	DONE	cpd1
-3	248956	suvahman	su-vahman	m:f:n		TODO	init:parent=su
+3	248956	suvahman	su-vahman	m:f:n	su-vahman	DONE	cpd_stemderiv:vahman<-vah(root)
 3	248957	suvAkya	su-vAkya	m:f:n	su-vAkya	DONE	cpd1
 3	248958	suvAgmin	su-vAgmin	m:f:n	su-vAgmin	DONE	cpd1
 3	248959	suvAc	su-vAc	m:f:n	su-vAc	DONE	cpd1
@@ -224852,7 +224852,7 @@
 3	249184	suvfdDa	su-vfdDa	m:f:n	su-vfdDa	DONE	cpd1
 3B	249185	suvfdDa	su-vfdDa	m	suvfdDa	DONE	gender:m of suvfdDa
 3	249186	suvfD	su-vfD	m:f:n	su-vfD	DONE	cpd_verb:vfD<-VERB:V
-3	249187	suvfDa	su-vfDa	m:f:n		TODO	init:parent=su
+3	249187	suvfDa	su-vfDa	m:f:n	su-vfDa	DONE	cpd_stemderiv:vfDa<-vfD(root)
 3	249188	suvfSc	su-vfSc	m:f:n		TODO	init:parent=su
 3	249189	suvfzaBa	su-vfzaBa	m	su-vfzaBa	DONE	cpd1
 3	249190	suvfzalIka	su-vfzalIka	m:f:n	su-vfzalI+ka	DONE	cpd1:+wsfx:ka
@@ -225500,7 +225500,7 @@
 4	249929	suvarRamuKarImAhAtmya	su-varRa-muKarI-mAhAtmya	n	suvarRamuKarI-mAhAtmya	DONE	cpd1
 3	249930	suvarRamuKImAhAtmya	su-varRa—muKI-mAhAtmya	NONE		NTD	init
 3	249931	suvarRamuzwi	su-varRa-muzwi	f	suvarRa-muzwi	DONE	cpd1
-3	249932	suvarRameKalI	su-varRa-meKalI	f		TODO	init:parent=suvarRa
+3	249932	suvarRameKalI	su-varRa-meKalI	f	suvarRa-meKalI	DONE	cpd_stemderiv:meKalI<-meKala(gen)
 3	249933	suvarRamedinI	su-varRa-medinI	f	suvarRa-medinI	DONE	cpd1
 4	249933.1	suvarRamedinIdAna	su-varRa-medinI-dAna	n	suvarRamedinI-dAna	DONE	cpd1
 3	249934	suvarRamocA	su-varRa-mocA	f	suvarRa-mocA	DONE	cpd1
@@ -226002,7 +226002,7 @@
 3	250470	susaraRa	su-saraRa	n	su-saraRa	DONE	cpd1
 3B	250471	susaraRa	su-saraRa	m	susaraRa	DONE	gender:m of susaraRa
 3	250472	susarala	su-sarala	m:f:n	su-sarala	DONE	cpd1
-3	250473	susartu	su-sartu	f		TODO	init:parent=su
+3	250473	susartu	su-sartu	f	su-sartu	DONE	cpd_stemderiv:sartu<-sf(root)
 3	250474	susarva	su-sarva	m:f:n	su-sarva	DONE	cpd1
 3	250475	susalila	su-salila	m:f#A:n	su-salila	DONE	cpd1
 3	250476	susava	su—sava	NONE		NTD	init
@@ -226329,7 +226329,7 @@
 3	250846	sUkaradaMzwra	sU-kara-daMzwra	m	sUkara-daMzwra	DONE	cpd1
 3	250847	sUkaradaMzwraka	sU-kara-daMz~wraka	m	sUkara+daMzwraka	DONE	cpd1a:last:daMzwraka<-daMzwrikA
 3	250848	sUkaranayana	sU-kara-nayana	n	sUkara-nayana	DONE	cpd1
-3	250849	sUkarapadI	sU-kara-padI	f		TODO	init:parent=sUkara
+3	250849	sUkarapadI	sU-kara-padI	f	sUkara-padI	DONE	cpd_stemderiv:padI<-pad(root)
 3	250850	sUkarapAdikA	sU-kara-pAdikA	f	sUkara-pAdikA	DONE	cpd1
 3	250851	sUkarapAdI	sU-kara-pAdI	f	sUkara-pAdI	DONE	cpd1
 3	250852	sUkarapreyasI	sU-kara-preyasI	f	sUkara-preyasI	DONE	cpd1
@@ -226539,7 +226539,7 @@
 3	251096	sUcIpattra	sUcI-pattra	m	sUcI-pattra	DONE	cpd1
 3B	251097	sUcIpattrA	sUcI-pattrA	f	sUcIpattrA	DONE	gender:f of sUcIpattra
 3B	251098	sUcIpattra	sUcI-pattra	n	sUcIpattra	DONE	gender:n of sUcIpattra
-3	251099	sUcIpadI	sUcI-padI	f		TODO	init:parent=sUcI
+3	251099	sUcIpadI	sUcI-padI	f	sUcI-padI	DONE	cpd_stemderiv:padI<-pad(root)
 3	251100	sUcIpadma	sUcI-padma	n	sUcI-padma	DONE	cpd1
 3	251101	sUcIpASa	sUcI-pASa	m	sUcI-pASa	DONE	cpd1
 3	251102	sUcIpuzpa	sUcI—puzpa	NONE		NTD	init
@@ -226656,7 +226656,7 @@
 3	251235	sUtranyAsa	sUtra-nyAsa	m	sUtra-nyAsa	DONE	cpd1
 3	251236	sUtrapattrakara	sUtra-pattra-kara	m:f:n	sUtra-pattra-kara	DONE	cpd3
 3	251237	sUtrapattrin	sUtra-pattrin	m:f:n	sUtra-pattrin	DONE	cpd1
-3	251238	sUtrapadI	sUtra-padI	f		TODO	init:parent=sUtra
+3	251238	sUtrapadI	sUtra-padI	f	sUtra-padI	DONE	cpd_stemderiv:padI<-pad(root)
 3	251239	sUtrapAWAnukrama	sUtra-pAWA@nukrama	m	sUtra-pAWa+anukrama,sUtra-pAWA+anukrama	DONE	cpd1:srs
 3	251240	sUtrapAta	sUtra-pAta	m	sUtra-pAta	DONE	cpd1
 3	251241	sUtrapAda	sUtra-pAda	m	sUtra-pAda	DONE	cpd1
@@ -227085,7 +227085,7 @@
 3	251718	sUryAgama	sUryA@gama	m	sUrya+agama,sUrya+Agama	DONE	srs2?
 3	251719	sUryAgnI	sUryA@gnI	INFLECTID=m1d,STEM=sUryAgni		TODO	init:parent=sUrya
 3	251720	sUryAcandramasA	sUryA-candramasA	INFLECTID=m1d,STEM=sUryAcandramas	sUryA-candramasA	DONE	cpd1:*
-3	251721	sUryAcandramasO	sUryA-candrama~sO	INFLECTID=m1d,STEM=sUryAcandramas		TODO	init:parent=sUrya
+3	251721	sUryAcandramasO	sUryA-candrama~sO	INFLECTID=m1d,STEM=sUryAcandramas	sUryA-candramasO	DONE	cpd_stemderiv:candramasO<dual of candramas
 3	251722	sUryAtapa	sUryA@tapa	m	sUrya+atapa,sUrya+Atapa	DONE	srs2?
 4	251723	sUryAtapacCinnadfzwi	sUryA@tapa-cCinna-dfzwi	m:f:n	sUryAtapa-Cinna-dfzwi	DONE	cpd3:+cC
 4	251724	sUryAtapaparikzipta	sUryA@tapa-parikzipta	m:f:n	sUryAtapa-parikzipta	DONE	cpd1
@@ -227610,7 +227610,7 @@
 2B	252347	sevya	sevya	NONE		NTD	init
 3	252348	sevyatA	sevya-tA	f	sevya-tA	DONE	wsfx:tA:w1237
 3	252349	sevyatva	sevya-tva	n	sevya-tva	DONE	wsfx:tva:w1239
-3	252350	sevyasevakO	sevya-sevakO	INFLECTID=m1d,STEM=sevyasevaka		TODO	init:parent=sevya
+3	252350	sevyasevakO	sevya-sevakO	INFLECTID=m1d,STEM=sevyasevaka	sevya-sevakO	DONE	cpd_stemderiv:sevakO<dual of sevaka
 2	252351	sevyamAna	sevyamAna	m:f:n	sevyamAna	DONE	noparts
 1	252352	sevaka	sevaka	m	sevaka	DONE	noparts
 2	252354	sevana	sevana	n	sevana	DONE	noparts
@@ -228827,7 +228827,7 @@
 2B	253659.7	sOmya	sOmya	NONE		NTD	init
 3	253660	sOmyakfcCra	sOmya-kfcCra	m:n	sOmya-kfcCra	DONE	cpd1
 3	253661	sOmyaganDA	sOmya-ganDA	f	sOmya-ganDA	DONE	cpd1
-3	253662	sOmyaganDI	sOmya-ganDI	f		TODO	init:parent=sOmya
+3	253662	sOmyaganDI	sOmya-ganDI	f	sOmya-ganDI	DONE	cpd_stemderiv:ganDI<-ganDa(gen)
 3	253664	sOmyagiri	sOmya-giri	m	sOmya-giri	DONE	cpd1
 3	253665	sOmyagola	sOmya-gola	m	sOmya-gola	DONE	cpd1
 3	253666	sOmyagraha	sOmya-graha	m	sOmya-graha	DONE	cpd1
@@ -229317,7 +229317,7 @@
 2	254233	skanDila	skanDila	m	skanDila	DONE	noparts
 2	254234	skanDIkf	skanDIkf	VERB:K		NTD	init
 2	254235	skanDo	skanDo	ICF:skanDas		NTD	init
-3	254236	skanDogrIvI	skanDo-grIvI	f		TODO	init:parent=skanDo
+3	254236	skanDogrIvI	skanDo-grIvI	f	skanDo-grIvI	DONE	cpd_stemderiv:grIvI<-grIva(gen)
 2	254237	skanDya	skanDya	m:f#A:n	skanDya	DONE	noparts
 2	254239	skAnDin	skAnDin	m	skAnDin	DONE	noparts
 1	254240	skanna	skanna	NONE		NTD	init
@@ -229801,7 +229801,7 @@
 3	254809	stoBapada	stoBa-pada	n	stoBa-pada	DONE	cpd1
 3	254810	stoBaprakfti	stoBa-prakfti	f	stoBa-prakfti	DONE	cpd1
 3	254811	stoBavat	stoBa-vat	m:f:n	stoBa-vat	DONE	wsfx:vat:w1233
-3	254812	stoBAnusaMhAra	stoBA@nusaMhAra	m		TODO	init:parent=stoBa
+3	254812	stoBAnusaMhAra	stoBA@nusaMhAra	m	stoBa-anusaMhAra	DONE	cpd_stemderiv:anusaMhAra<-anu-saM+hf(pfxderiv)
 2	254813	stoBana	stoBana	m:f#I:n	stoBana	DONE	noparts
 3	254814	stoBanasaMhAra	stoBana—saMhAra	NONE		NTD	init
 2	254815	stoBita	stoBita	m:f:n	stoBita	DONE	noparts
@@ -230720,7 +230720,7 @@
 3	255959	sTURAgarta	sTURA-garta	m	sTURA-garta	DONE	cpd1
 3	255960	sTURAniKanananyAya	sTURA-niKanana-nyAya	m	sTURA-niKanana-nyAya	DONE	cpd3
 3	255961	sTURApakza	sTURA-pakza	m	sTURA-pakza	DONE	cpd1
-3	255962	sTURApadI	sTURA-padI	f		TODO	init:parent=sTURA
+3	255962	sTURApadI	sTURA-padI	f	sTURA-padI	DONE	cpd_stemderiv:padI<-pad(root)
 3	255963	sTURABAra	sTURA-BAra	m	sTURA-BAra	DONE	cpd1
 3	255964	sTURAmayUKa	sTURA-mayUKa	n	sTURA-mayUKa	DONE	cpd1
 3	255965	sTURArAja	sTURA-rAja	m	sTURA-rAja	DONE	cpd1
@@ -231561,7 +231561,7 @@
 3	256892	sPuwaboDa	sPuwa-boDa	m	sPuwa-boDa	DONE	cpd1
 3	256893	sPuwaraNgiRI	sPuwa-raNgiRI	f	sPuwa-raNgiRI	DONE	cpd1
 3	256894	sPuwavaktf	sPuwa-vaktf	m:f:n	sPuwa-vaktf	DONE	cpd1
-3	256895	sPuwavalkalI	sPuwa-valkalI	f		TODO	init:parent=sPuwa
+3	256895	sPuwavalkalI	sPuwa-valkalI	f	sPuwa-valkalI	DONE	cpd_stemderiv:valkalI<-valkala(gen)
 3	256896	sPuwavivaraRa	sPuwa-vivaraRa	n	sPuwa-vivaraRa	DONE	cpd1
 3	256897	sPuwaSabdam	sPuwa-Sabdam	ind	sPuwa-Sabda	DONE	cpd1:+m
 3	256898	sPuwasAra	sPuwa-sAra	m	sPuwa-sAra	DONE	cpd1
@@ -232591,7 +232591,7 @@
 3	258032	svaBakza	sva-Bakza	m:f:n	sva-Bakza	DONE	cpd1
 3	258033	svaBawa	sva-Bawa	m	sva-Bawa	DONE	cpd1
 3	258034	svaBadrA	sva-BadrA	f	sva-BadrA	DONE	cpd1
-3	258035	svaBavas	sva-Bavas	m:f:n		TODO	init:parent=sva
+3	258035	svaBavas	sva-Bavas	m:f:n	sva-Bavas	DONE	cpd_stemderiv:Bavas<-BU(root)
 3	258036	svaBAjana	sva—BAjana	NONE		NTD	init
 3	258037	svaBAnu	sva-BAnu	m:f:n	sva-BAnu	DONE	cpd1
 3	258038	svaBAva	sva-BAva	m:f#A	sva-BAva	DONE	cpd1
@@ -232998,7 +232998,7 @@
 3	258460	svodaya	svo@daya	m	sva+udaya	DONE	srs2
 3	258461	svodarapUraka	svo@dara-pUraka	m:f:n	sva+udara-pUraka	DONE	srs2
 3	258462	svodarapUraRa	svo@dara-pUraRa	n	sva+udara-pUraRa	DONE	srs2
-3	258463	svopajYa	svo@pajYa	m:f:n		TODO	init:parent=sva
+3	258463	svopajYa	svo@pajYa	m:f:n	sva-upajYa	DONE	cpd_stemderiv:upajYa<-upa+jYA(pfxderiv)
 4	258464	svopajYaDAtupAWavivaraRa	svo@pajYa-DAtu-pAWa-vivaraRa	m	svopajYa-DAtu-pAWa-vivaraRa	DONE	cpd3
 3	258465	svopaDi	svo@paDi	m	sva+upaDi	DONE	srs2
 3	258467	svopArjita	svo@pA@rjita	m:f:n	sva+upArjita	DONE	srs2
@@ -233377,7 +233377,7 @@
 3B	258858	svAdurasA	svAdu—rasA	NONE		NTD	init
 3	258859	svAdurAti	svAdu-rAti	m:f:n	svAdu-rAti	DONE	cpd1
 3	258860	svAdulatA	svAdu-latA	f	svAdu-latA	DONE	cpd1
-3	258861	svAduluNgI	svAdu-luNgI	f		TODO	init:parent=svAdu
+3	258861	svAduluNgI	svAdu-luNgI	f	svAdu-luNgI	DONE	cpd_stemderiv:luNgI<-luNga(gen)
 3	258862	svAduvAri	svAdu-vAri	m	svAdu-vAri	DONE	cpd1
 3	258863	svAduvivekin	svAdu-vivekin	m:f:n	svAdu-vivekin	DONE	cpd1
 3	258864	svAduSudDa	svAdu-SudDa	n	svAdu-SudDa	DONE	cpd1
@@ -233808,7 +233808,7 @@
 3	259312	svarRaja	svarRa-ja	n	svarRa-ja	DONE	cpd1
 3	259313	svarRajAtikA	svarRa-jAtikA	f	svarRa-jAtikA	DONE	cpd1:jAtikA<-jAtaka
 3	259314	svarRajAtI	svarRa-jAtI	f	svarRa-jAtI	DONE	cpd1
-3	259315	svarRajIrI	svarRa-jIrI	f		TODO	init:parent=svarRa
+3	259315	svarRajIrI	svarRa-jIrI	f	svarRa-jIrI	DONE	cpd_stemderiv:jIrI<-jinv(root)
 3	259316	svarRajIvantikA	svarRa-jIvantikA	f	svarRa-jIvantikA	DONE	cpd1
 3	259317	svarRajIvA	svarRa-jIvA	f	svarRa-jIvA	DONE	cpd1
 3	259318	svarRatantra	svarRa-tantra	n	svarRa-tantra	DONE	cpd1
@@ -234115,7 +234115,7 @@
 1B	259670	svAminI	svAminI	f	svAminI	DONE	noparts
 2	259671	svAmi	svAmi	ICF:svAmin		NTD	init
 3	259672	svAmikArttika	svAmi-kArttika	m	svAmi-kArttika	DONE	cpd1
-4	259673	svAmikArttikAnuprekzA	svAmi-kArtti~kA@nupre@kzA	f		TODO	init:parent=svAmikArttika
+4	259673	svAmikArttikAnuprekzA	svAmi-kArtti~kA@nupre@kzA	f	svAmikArttika-anuprekzA	DONE	cpd_stemderiv:anuprekzA<-anu-pra+Ikz(pfxderiv)
 3	259674	svAmikArya	svAmi-kArya	n	svAmi-kArya	DONE	cpd1
 4	259675	svAmikAryArTin	svAmi-kA~ryA@rTin	m:f:n	svAmikArya+arTin	DONE	srs2
 3	259676	svAmikumAra	svAmi-kumAra	m	svAmi-kumAra	DONE	cpd1
@@ -234394,7 +234394,7 @@
 4	259979.1	svarodayavicAra	svaro@daya-vicAra	m	svarodaya-vicAra	DONE	cpd1
 3	259980	svaropaGAta	svaro@paGAta	m	svara+upaGAta	DONE	srs2
 4	259981	svaropaGAtin	svaro@paGA~tin	m:f:n	svara+upaGAtin	DONE	srs3
-3	259982	svaropaDa	svaro@paDa	m:f:n		TODO	init:parent=svara
+3	259982	svaropaDa	svaro@paDa	m:f:n	svara-upaDa	DONE	cpd_stemderiv:upaDa<-upa+DA(pfxderiv)
 2	259983	svaraRa	svaraRa	m:f:n	svaraRa	DONE	noparts
 2	259984	svaras	svaras	NONE		NTD	init
 2	259985	svari	svari	m:f:n	svari	DONE	noparts
@@ -237080,7 +237080,7 @@
 3B	262922	hitAhitA	hitA@hitA	f	hitAhitA	DONE	gender:f of hitAhita
 3B	262923	hitAhita	hitA@hita	n	hitAhita	DONE	gender:n of hitAhita
 3	262924	hitAhitIya	hitA@hitIya	m:f:n	hitAhita+Iya	DONE	+wsfx1:Iya
-3	262925	hiteCA	hite@CA	f		TODO	init:parent=hita
+3	262925	hiteCA	hite@CA	f	hita-iCA	DONE	cpd_stemderiv:iCA<-iz(root)
 3	262926	hitEzin	hitE@zin	m:f:n	hita+ezin	DONE	srs2
 4	262926.1	hitEzitA	hitE@zi-tA	f	hitEzi-tA	DONE	cpd1
 3	262927	hitokti	hito@kti	f	hita+ukti	DONE	srs2
@@ -237974,7 +237974,7 @@
 3	263851	hfdayodvezwana	hfdayo@dvezwana	n	hfdaya+udvezwana	DONE	srs2
 3	263852	hfdayonmAdakara	hfdayo@nmAda-kara	m:f:n	hfdaya+unmAda-kara	DONE	srs2
 3	263853	hfdayonmAdinI	hfdayo@nmAdinI	f	hfdaya+unmAdinI	DONE	srs2
-3	263854	hfdayopakartin	hfdayo@pakartin	m:f:n		TODO	init:parent=hfdaya
+3	263854	hfdayopakartin	hfdayo@pakartin	m:f:n	hfdaya-upakartin	DONE	cpd_stemderiv:upakartin<-upa+kft(pfxderiv)
 3	263855	hfdayopalepa	hfdayo@palepa	m	hfdaya+upalepa	DONE	srs2
 3	263856	hfdayopasaraRa	hfda~yo@pasaraRa	n	hfdaya+upasaraRa	DONE	srs2
 3	263857	hfdayOpaSa	hfdayO@paSa	m	hfdaya+opaSa,hfdaya+OpaSa	DONE	srs2?
@@ -238562,7 +238562,7 @@
 3	264523	homakalpa	homa-kalpa	m	homa-kalpa	DONE	cpd1
 3	264524	homakAla	homa-kAla	m	homa-kAla	DONE	cpd1
 4	264525	homakAlAtikramaprAyaScittaprayoga	homa-kA~lA@tikrama-prA@yaScitta-prayoga	m	homakAla+atikrama-prAyaScitta-prayoga	DONE	srs2
-3	264526	homakAzWI	homa-kAzWI	f		TODO	init:parent=homa
+3	264526	homakAzWI	homa-kAzWI	f	homa-kAzWI	DONE	cpd_stemderiv:kAzWI<-kAzWa(gen)
 3	264527	homakuRqa	homa-kuRqa	n	homa-kuRqa	DONE	cpd1
 3	264528	homatattvaviDi	homa-tattva-viDi	m	homa-tattva-viDi	DONE	cpd3
 3	264529	homatarpaRaviDi	homa-tarpaRa-viDi	m	homa-tarpaRaviDi	DONE	cpd1
@@ -238772,7 +238772,7 @@
 3B	264734	hrasvANga	hrasvANga	NONE		NTD	init
 3	264735	hrasvEraRqa	hrasvE@raRqa	m	hrasva+eraRqa	DONE	srs2
 3	264736	hrasvodaya	hrasvo@daya	m:f:n	hrasva+udaya	DONE	srs2
-3	264737	hrasvopaDa	hrasvo@paDa	m:f:n		TODO	init:parent=hrasva
+3	264737	hrasvopaDa	hrasvo@paDa	m:f:n	hrasva-upaDa	DONE	cpd_stemderiv:upaDa<-upa+DA(pfxderiv)
 2	264738	hrasvaka	hrasvaka	m:f:n	hrasvaka	DONE	noparts
 2	264739	hrAsa	hrAsa	m	hrAsa	DONE	noparts
 3	264742	hrAsAnvezaRavat	hrAsA@nvezaRa-vat	m:f:n	hrAsa+anvezaRa-vat	DONE	srs2

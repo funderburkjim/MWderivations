@@ -18,6 +18,12 @@ from partition import partition
 
 hwcpd_dict={} # module global
 
+# --- H8948: stem -> derived-member index for cpd_stemderiv. Each maps a
+# compound MEMBER to the base(s) it is a derived form of:
+stemderiv_root = {} # member -> tuple of MW roots (deriv.txt + participles.txt)
+stemderiv_pfx = {}  # member -> tuple of 'prefix+root' strings (pfxderiv.txt)
+stemderiv_gen = {}  # member -> tuple of substantive headword bases (generated)
+
 # --- Precompiled patterns: these run in per-record loops over 220,248 records;
 # string-pattern re.sub/re.search re-resolve the re module cache on every call.
 PART_DASH = re.compile(r'-').split
@@ -504,6 +510,120 @@ soft_consonants = 'gGNjJYqQRdDnbBmyrlv'
 hard_consonants = 'kKcCwWtTpPs' # sibilants too?
 all_consonants = soft_consonants+hard_consonants+'zSh'
 
+def init_stemderiv():
+  """H8948. Build the member -> base indexes used by cpd_stemderiv.
+
+  - stemderiv_root: derivative forms of MW roots, from auxiliary/deriv.txt
+    (Whitney root -> MW root -> verbal derivatives) and
+    auxiliary/participles.txt (root -> participle stems). Roots shorter
+    than 2 letters are kept out: they matched by accident (AyukA <- i).
+  - stemderiv_pfx: derived forms of prefix+root units, from
+    auxiliary/pfxderiv.txt (ati+kup -> atikupa).
+  - stemderiv_gen: generated stems of substantive headwords in hwcpd_dict,
+    with the same form generators the pipeline already trusts
+    (gender_form(), feminine_forms()) plus the regular ifc patterns the
+    MW compounds show: drop-n +'I' (BedI from Bedin), taddhita 'ka'/'ika'
+    (goqaka from goqa), genitive plural 'Am' of as/an-stems (aNgirasAm
+    from aNgiras).
+  Deterministic: all evidence strings are sorted tuples, so the notes do
+  not depend on hash order between runs.
+  """
+  for line in open('auxiliary/deriv.txt',encoding='utf-8',newline=''):
+   if line.startswith('#') or (not line.strip()):
+    continue
+   parts = PART_TAB(line.rstrip('\r\n'))
+   if len(parts) < 3:
+    continue
+   (wroot,mwroot,derivs) = parts[0:3]
+   for root in PART_SPACES(mwroot):
+    if len(root) < 2:
+     continue
+    for x in PART_SPACES(derivs):
+     old = stemderiv_root.get(x,())
+     if root not in old:
+      stemderiv_root[x] = tuple(sorted(old + (root,)))
+  for line in open('auxiliary/participles.txt',encoding='utf-8',newline=''):
+   try:
+    prec = Participle_rec(line)
+   except Exception:
+    continue
+   if len(prec.root) < 2:
+    continue
+   for stem in prec.stems:
+    old = stemderiv_root.get(stem,())
+    if prec.root not in old:
+     stemderiv_root[stem] = tuple(sorted(old + (prec.root,)))
+  for line in open('auxiliary/pfxderiv.txt',encoding='utf-8',newline=''):
+   if line.startswith(';'):
+    continue
+   try:
+    wder = Whitney_deriv(line)
+   except Exception:
+    continue
+   ev = '%s+%s' % (wder.prefixes,wder.root)
+   for x in wder.pfxderivs:
+    old = stemderiv_pfx.get(x,())
+    if ev not in old:
+     stemderiv_pfx[x] = tuple(sorted(old + (ev,)))
+  for key1,r in hwcpd_dict.items():
+   if isinstance(r,list): # participle stems have no record of their own
+    continue
+   lexparts = PART_COLON(r.lex)
+   forms = []
+   for lex in lexparts:
+    g = gender_form(key1,lex)
+    if g and (g != key1):
+     forms.append(g)
+   if key1.endswith('in'):
+    forms.append(key1[0:-1]+'I')  # f. ifc: BedI from Bedin
+   for f in feminine_forms(key1):
+    if f != key1:
+     forms.append(f)
+   forms.append(key1+'ka')   # taddhita: goqaka from goqa
+   forms.append(key1+'ika')
+   if key1.endswith(('as','an')):
+    forms.append(key1+'Am')  # gen.pl.: aNgirasAm from aNgiras
+   for form in forms:
+    old = stemderiv_gen.get(form,())
+    if key1 not in old:
+     stemderiv_gen[form] = tuple(sorted(old + (key1,)))
+  print('stemderiv index: %d root members, %d pfxderiv members, %d generated members'
+        %(len(stemderiv_root),len(stemderiv_pfx),len(stemderiv_gen)))
+
+def stemderiv_member_base(member):
+  """(kind,evidence) when member is a derived form with an attested base.
+  Returns None when member already resolves by the existing resolvers
+  (headword, VERB:V record, restricted inflected form), so cpd_stemderiv
+  never re-analyses what an earlier step already solved."""
+  if member in hwcpd_dict:
+   return None
+  v = verbdict.get(member)
+  if (v is not None) and v.lex.startswith('VERB:V'):
+   return None
+  if inflected_substantives(member):
+   return None
+  bases = stemderiv_root.get(member)
+  if bases:
+   return ('root',','.join(bases))
+  bases = stemderiv_pfx.get(member)
+  if bases:
+   return ('pfxderiv',';'.join(bases))
+  short = None
+  if member[-1:] in 'AIU':
+   short = member[0:-1]+member[-1].lower()  # lengthened member: tvizI from tvizi
+  if short:
+   bases = stemderiv_root.get(short)
+   if bases:
+    return ('root',','.join(bases))
+   bases = stemderiv_pfx.get(short)
+   if bases:
+    return ('pfxderiv',';'.join(bases))
+  if len(member) >= 3:  # 2-letter members matched by accident (RI<-Ra)
+   bases = stemderiv_gen.get(member)
+   if bases:
+    return ('gen',','.join(bases))
+  return None
+
 def compound_pairP(parent,x,y):
  """ 
  """
@@ -916,6 +1036,101 @@ def analysis2_cpd_longvowel(rec):
    rec.status = 'DONE'
    rec.note = 'cpd_longvowel:%s<-%s'%(firstpart,matched)
    return
+
+longvowel_final = {'a':'A','i':'I','u':'U'}
+
+def analysis2_cpd_stemderiv(rec):
+  """ H8948. Last step of the per-record chain (after cpd_longvowel).
+
+      A compound member is a derived stem of an attested headword or root,
+      where the derived form itself has no MW record:
+         aMhu-BedI     BedI is the f. ifc stem of Bedin (BedI <- Beda)
+         AvftI-SayAna  AvftI is a derivative of the root Avf
+         amalo@darI    udarI is a derivative of ud+f (udari 'belly')
+         tvizI...      the member's final vowel may be lengthened
+      The index is built once by init_stemderiv() from deriv.txt,
+      participles.txt, pfxderiv.txt and the in-house form generators
+      (gender_form()/feminine_forms() + the regular ifc patterns).
+      A split is accepted only when BOTH sides are attested: one side
+      matches the parent (exact, compound_pairP sandhi, or the parent
+      with a lengthened final vowel, as in cpd_longvowel), or is itself
+      an indexed derived form, and the other side resolves via the index
+      as a derived form of an attested base.  As a fallback the second
+      member may be an attested headword + 'O' (nominative dual of a
+      dvandva: agnA-marutO, candramasO).  The note records the member,
+      its base, and the index kind, so every row is filterable.
+  """
+  parentRec = rec.parent
+  if not parentRec:
+   return
+  parentKeys = [parentRec.key1]
+  for r in parentRec.childrena:
+   parentKeys.append(r.key1)
+  parts = PART_DASH(rec.key2)
+  candidates = []
+  nparts = len(parts)
+  for ipart in range(1,nparts):
+   firstpart = SUB_CLEAN.sub('',''.join(parts[0:ipart]))
+   lastpart = SUB_CLEAN.sub('',''.join(parts[ipart:]))
+   candidates.append((firstpart,lastpart))
+  # hub candidates, as in cpd_hub: '@'/'~' mark a boundary the '-'-split
+  # never sees (amalo@darI -> amala + udarI)
+  for m in re.finditer(r'[~@]',rec.key2):
+   i = m.start()
+   pre = SUB_CLEAN.sub('',rec.key2[:i])
+   post = SUB_CLEAN.sub('',rec.key2[i+1:])
+   if m.group() == '~':
+    candidates.append((pre,post))
+    continue
+   if (not pre) or (pre[-1] not in presandhi_hash):
+    continue
+   for (end,beg) in presandhi_hash[pre[-1]]:
+    candidates.append((pre[0:-1]+end,beg+post))
+  for (firstpart,lastpart) in candidates:
+   if (not firstpart) or (not lastpart):
+    continue
+   # first side: the parent, or an indexed derived form
+   firstKind = None
+   for parentKey in parentKeys:
+    if firstpart == parentKey:
+     firstKind = 'parent'
+     break
+    if compound_pairP(parentKey,firstpart,lastpart):
+     firstKind = 'parent'
+     break
+    if parentKey and (parentKey[-1] in longvowel_final) \
+       and (firstpart == parentKey[0:-1]+longvowel_final[parentKey[-1]]):
+     firstKind = 'parent'
+     break
+   if not firstKind:
+    fb = stemderiv_member_base(firstpart)
+    if fb:
+     firstKind = 'member'
+   if not firstKind:
+    continue
+   # second side: an indexed derived form, or headword + 'O' (dual)
+   lb = stemderiv_member_base(lastpart)
+   if lb:
+    rec.analysis = "%s-%s" %(firstpart,lastpart)
+    rec.status = 'DONE'
+    rec.note = 'cpd_stemderiv:%s<-%s(%s)'%(lastpart,lb[1],lb[0])
+    return
+   if firstKind.startswith('parent') and lastpart.endswith('O') \
+      and (len(lastpart) >= 4):
+    # 'O' may be the joint vowel of stem-final a/A with the dual -au
+    # (indrO = indra + -au), so the stem may need its final vowel back
+    stems = [lastpart[0:-1],lastpart[0:-1]+'a',lastpart[0:-1]+'A']
+    stem = None
+    for s in stems:
+     r = hwcpd_dict.get(s)
+     if (r is not None) and (not isinstance(r,list)):
+      stem = s
+      break
+    if stem:
+     rec.analysis = "%s-%s" %(firstpart,lastpart)
+     rec.status = 'DONE'
+     rec.note = 'cpd_stemderiv:%s<dual of %s'%(lastpart,stem)
+     return
 
 def analysis2_cpd_rootderiv(rec):
   """ uses parent.  The parent is a root record and the first part of the
@@ -1871,6 +2086,7 @@ def analysis_all(recs):
 
  wrecs = init_Whitney_sfx('auxiliary/wsfx.txt')
  wderivs = init_Whitney_deriv('auxiliary/pfxderiv.txt')
+ init_stemderiv()
 
  zipped = list(zip(options,functions))
  for rec in recs:
@@ -1918,6 +2134,11 @@ def analysis_all(recs):
    continue
   # the first part is the parent with a lengthened final vowel
   analysis2_cpd_longvowel(rec)
+  if rec.status != 'TODO': # we solved it
+   continue
+  # H8948: a member is a derived stem of an attested headword or root
+  # (BedI from Bedin, AvftI from the root Avf); LAST step of the chain
+  analysis2_cpd_stemderiv(rec)
 
 if __name__ == "__main__":
  option = sys.argv[1]

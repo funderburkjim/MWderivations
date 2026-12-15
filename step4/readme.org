@@ -490,6 +490,18 @@ Measured and NOT shipped (same oracle, so a future session need not redo them):
 Each remaining row needs a linguistic decision, not more code: the code has
 no cheap win left in this pool.  The morphological design is H8948.
 
+* TODO analysis, after cpd_stemderiv 16-12-2026 (5068 left)
+H8948 shipped cpd_stemderiv (364 rows, the section below); buckets from
+todo_report.py on the regenerated oracle:
+ 1328 tail_absent
+ 1058 no_parent
+  868 hub_no_parent_match
+  795 parent_not_substantive
+  454 stem_variant
+  393 hub_tail_unresolved
+  170 boundary_mismatch
+    2 tail_verb_only
+
 * analysis: cpd_infl (2026)
 Runs after cpd_hub, as the last step of the per-record chain.
 The second part of the compound is an inflected case form of a substantive
@@ -519,6 +531,44 @@ substantive or VERB record).  The note records which parent key matched.
 Caveat: the relation is a lengthened vowel, not a sandhi the engine can
 verify, so a few of the 49 are the parent's plural/dual rather than a true
 compound member (dEvA-vfD).  The note makes each row filterable.
+
+* analysis: cpd_stemderiv (2026) -- H8948
+Runs after cpd_longvowel, as the last step of the per-record chain.
+A compound member is a derived stem of an attested headword or root, where
+the derived form itself has no MW record:
+  aMhu-BedI           BedI is the f. ifc stem of Bedin (BedI <- Beda)
+  kzudra-pAzARa-BedI  pAzARaBedI <- pAzARaBeda
+  AvftI-SayAna        AvftI is a derivative of the root Avf
+  kzetra-sADas        sADas is a derivative of the root sAD (sadas)
+  udgAtu-kAma         udgAtu is a pfxderiv form of ud+gA
+  amalo@darI          udarI is a derivative of ud+f (udari 'belly')
+init_stemderiv() builds the member -> base index once per run:
+deriv.txt and participles.txt give root -> derivatives; pfxderiv.txt gives
+prefix+root -> derivatives; gender_form()/feminine_forms() plus the regular
+ifc patterns (drop-n +'I' as in BedI, taddhita 'ka'/'ika' as in goqaka,
+gen.pl. 'Am' of as/an-stems as in aNgirasAm) generate the substantive stems.
+A split is accepted only when BOTH sides are attested: one side matches the
+parent (exact, compound_pairP sandhi, or lengthened final vowel), or is
+itself an indexed derived form, and the other side resolves via the index.
+Fallback: the second member is an attested headword + 'O', the nominative
+dual of a dvandva (agnA-marutO, agnIndrO); the joint vowel may absorb the
+stem-final a (indrO = indra + -au), so the stem with a/A restored is tried
+behind the plain strip.
+The note records member <- base (kind), kind in root/pfxderiv/gen, so every
+row is filterable; duals say '<dual of'.
+  364 DONE cpd_stemderiv   (TODO 5432 -> 5068)
+    by kind: gen 172, root 124, pfxderiv 58, dual 10
+    by todo_report bucket: tail_absent 247, hub_tail_unresolved 104,
+      stem_variant 6, parent_not_substantive 4, hub_no_parent_match 3
+Caveats (each row filterable by its note):
+ - short roots still match by accident occasionally (kirI <- kF): the
+   derivation is Whitney's, the compound reading itself is not verified.
+ - for '@' hubs the pre-sandhi pair is ambiguous by construction, so a few
+   rows may pair the wrong vowels (cpd_hub already has this property).
+ - the '-a'/'-A' dual reconstruction is a pattern, not a sandhi check.
+Verification: check_analysis.py OK (regen byte-identical to the oracle);
+old-vs-new line compare TODO->DONE 364, same 238569, bad 0; canaries
+AhutIvfD, antaHpade and kama-dyU unchanged.
 
 * analysis: cpd_rootderiv (2026)
 Runs after cpd_verb, as the last step of the per-record chain.

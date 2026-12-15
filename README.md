@@ -44,8 +44,9 @@ readme with the full method, field definitions, and data provenance.
 Current data sizes: [`step3/analysis2.txt`](https://github.com/gasyoun/MWderivations/blob/master/step3/analysis2.txt)
 and [`step4/analysis2.txt`](https://github.com/gasyoun/MWderivations/blob/master/step4/analysis2.txt)
 each hold **238,933** records; [`compounds/compounds.txt`](https://github.com/gasyoun/MWderivations/blob/master/compounds/compounds.txt)
-holds **12,586** entries. In the step4 analysis, **5,432** records remain
-unexplained (`TODO`).
+holds **12,586** entries. In the step4 analysis, **5,068** records remain
+unexplained (`TODO`) -- `cpd_stemderiv` (H8948, 16-12-2026) resolved the last
+364 by deriving compound members from attested headwords and roots.
 
 The committed data files were last regenerated on 14-12-2026 (H8966) from a
 pinned `mw.xml` snapshot of the Cologne MW digitization
@@ -55,7 +56,12 @@ from the `mwxml` source repository) plus the in-repo
 and
 [`verb_step0a.txt`](https://github.com/gasyoun/MWderivations/blob/master/step4/auxiliary/verb_step0a.txt);
 [`redo_all.sh`](https://github.com/gasyoun/MWderivations/blob/master/redo_all.sh)
-read the same inputs into the same files.
+read the same inputs into the same files. The step4 analysis oracle was
+last extended on 16-12-2026 (H8948): the new `cpd_stemderiv` rule (364 rows)
+is part of [`step4/analysis2.py`](https://github.com/gasyoun/MWderivations/blob/master/step4/analysis2.py),
+so the committed
+[`step4/analysis2.txt`](https://github.com/gasyoun/MWderivations/blob/master/step4/analysis2.txt)
+reproduces from the same inputs plus that rule.
 
 ### Output format (`analysis2.txt` / `analysis.txt`)
 
